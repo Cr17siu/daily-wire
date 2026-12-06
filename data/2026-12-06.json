@@ -1,0 +1,935 @@
+{
+  "date": "2026-12-06",
+  "dateLabel": "Sunday, 6 December 2026",
+  "builtAt": "2026-12-06T14:31:27.769428+05:30",
+  "standfirst": "45 stories across 7 sectors · consolidated from 121 reports of 457 collected",
+  "sectors": [
+    "Consumer",
+    "Energy & Industrials",
+    "IT & AI",
+    "India & World",
+    "Markets",
+    "Pharma & Healthcare",
+    "Startups"
+  ],
+  "stories": [
+    {
+      "id": "ai-models-from-anthropic-openai-find-weaknesses-in-how-data",
+      "lead": true,
+      "sector": "IT & AI",
+      "title": "AI models from Anthropic, OpenAI find weaknesses in how data is protected online",
+      "dek": "",
+      "why": "",
+      "source": "The Korea Times",
+      "also": [
+        {
+          "name": "Belga Share",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlhNTmVzVmlhcHc2NmNUVDZCcmxzcVh3VEhyZnlpZVVXQXBIeVFSaWdZcFlxZEwzUjUwZkhGcXRiRU9TeDc1dVJCNUc2ZlhIWk1ZcmRFZzdRa3A1ekYtTlVFU3NSdmVicmZIeThyaVZ1T2hsRnNXYjdwaDhCaWFQQk8yN1JmaFVQZFpEVG9SWGJqZFZPcS1nMEs1T1ppdU9FX1lENVBSOHlXZXdZdHJYVWNDOVM?oc=5"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeWlNMWwxcTBDeWd5S3FLVkZOamM1NnZlaktHejRLQjdpM0VGWTdBb2RCWGdubThQR2RZUXh6blVHeUNnNG0xaUV2SVVobGk2VlhsM1Z4THhyWV9HSGg3aTk3NVZOalVUQU1EQWExcWNKcDlkRWNuUmhwbXVTNjd3M2xscEpVSkpCMmI5RHJCZ0l0S19La0dvTXo2YWRlYWVfSk9fNklRMGJmM1hNeXJaMEs4dzF5eldsckpwNG8ySldUT3A0dXptM202Q1d4MmZSNWdQNFlpLW1KcU9XU3JNZEZWRjFYRFHSAecBQVVfeXFMTXlpTTFsMXEwQ3lneUtxS1ZGTmpjNTZ2ZWpLR3o0S0I3aTNFRlk3QW9kQlhnbm04UEdkWVF4em5VR3lDZzRtMWlFdklVaGxpNlZYbDNWeEx4cllfR0hoN2k5NzVWTmpVVEFNREFhMXFjSnA5ZEVjblJocG11UzY3dzNsbHBKVUpKQjJiOURyQmdJdEtfS2tHb016NmFkZWFlX0pPXzZJUTBiZjNYTXlyWjBLOHcxeXpXbHJKcDRvMkpXVE9wNHV6bTNtNkNXeDJmUjVnUDRZaS1tSnFPV1NyTWRGVkYxWERR?oc=5"
+        },
+        {
+          "name": "Chattanooga Times Free Press",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzVxNEVDblVuVEtRWUlQbmM2RWR3cU9fdFhHN1J4M3VVNEFVY2RMR2J0a1ZObkplc0hMMzQzVk5mWEJvdDd4MEYyOHFYaUFRWkYzZ0plRDZNMnFZcUFSY3FRQXdCU3RHU2gzbVVQU2IyS2tRQzBIUk1UVlhtSDlERzc5UUw3N0o4dWVqdldZLUhEUHZlZjhPUW9tQk84Z1NSdldUdHE0MjkzMnZhZkN3alNVUGFXV3J4Y1Uza2JjUDZqVGxKblB5b2tUdTZPMW1pN3BHX3NKYXNLU0o4UXVv?oc=5"
+        },
+        {
+          "name": "Наша Ніва",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95Z0NBekxKa3BDT0ZRb1VOOTVneEZoMi1hYmdKekd0LW9IWURtYnpVOWJHb2RmbXVHdW96Wi15RGxNWm9sMlHSAUtBVV95cUxNdFdGQm9sY3prNWV0STBnVHpoM3pFdWthUHlyX1pvTVIwY280MzBma2hXUjBmc0ljVlVwa29YcjZqUlJKejJSTDBqdGM?oc=5"
+        },
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4WTh5MjJRYy1vbVZUR19peHczMmRrMk5PMGlzZkhpbk5HNlpaUDdMNFBFa25wckRra0hxSW1yUG9XSXE1WXNmU1V6RkhsZ3lnSDVj?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmhfUzRZMXFYUU1rRzl5V1hOdlpiWmd1eXdyNHNQS0xyLTRsSUZ0YWViMEx0c054YUZGUnc0S1ZfTlVpcERhUjdQdzRNZHVTY0drWks5SXBYQm1QZG1tOGRfckozSDRVT3BUblZPME5heTJjOXJJTnAtVWhVUmZLalR2Tm42UUVhYkVad0pPa0RwLUdFZjFKSXkwNms5RFpseVJwb1FKRzMzdzNlSFlxUWh5WDhrb3Z5cEFuX3pFLWpPaW9ZNHfSAcYBQVVfeXFMTlJoX1M0WTFxWFFNa0c5eVdYTnZaYlpndXl3cjRzUEtMci00bElGdGFlYjBMdHNOeGFGRlJ3NEtWX05VaXBEYVI3UHc0TWR1U2NHa1pLOUlwWEJtUGRtbThkX3JKM0g0VU9wVG5WTzBOYXkyYzlySU5wLVVoVVJmS2pUdk5uNlFFYWJFWndKT2tEcC1HRWYxSkl5MDZrOURabHlScG9RSkczM3czZUhZcVFoeVg4a292eXBBbl96RS1qT2lvWTR3?oc=5",
+      "published": "2026-12-06T01:17:03+00:00"
+    },
+    {
+      "id": "india-flagged-oil-tanker-targeted-in-projectile-attack-near",
+      "lead": true,
+      "sector": "Energy & Industrials",
+      "title": "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe",
+      "dek": "",
+      "why": "",
+      "source": "The Times of India",
+      "also": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGYwQkVCdW1EOHVac2dBdVNFQUZZVkFkRDI1dXY5M2NmNjRVXzJXeGlkSTljYjJPRFRjaXFPUEhyd0kzZVZFc0JRT3Q1amtrVF9OYVE4Y0ozX1hmYnJ0ZkdPb295Q1VPN1hQNlVRMFRrLXRZLUJoY3k5ZlFNTnUxUGs0NzRVS3FmMDBvR2pVaERnS0FDUExSc0ZJTk5qTktpMXZmLUVwOA?oc=5"
+        },
+        {
+          "name": "DNA India",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTUJyRDdrLVk4UV9YYWZDODZlakxUd1NpMjlaRHZNU25pWE5wQUhDUHBkdll6Q2VyLWF4dkl6VkRoalU2X3R4TkQ2TGJLVHVmb2xjU3FTNHltNE1xVUkyTk56UE5nRmhvVVBsQW1wOVd6T2g3ZVB2VnNXLS1yenVLYkxfUzhSZ2pNY2VfZlp4eTdfT3pnckhORUdOXy1ESk85bVpyeTdkdlVjb2gwMDZYeHJsYWlxV3hLR1FzdmVDVGZMdWNw0gHKAUFVX3lxTE9Rb2lKTHB0R19DdnoxNkUtX2JpSDBOT043U2ppTHNtZ0JDdFhsNWdjVDN2QUo5Q3NwV3BFVHY4elo1ek9EMUJjblNVVDhaeU1RVWd5RXl4YzBmVm0yVlU1eU10NlNyRG1oRGU3RkxoRUZXeE8tLVRfTFF0a1V5bmR6eHhueWZ6SG9VeXhNRUtLbHdpTFh0a0Q1ajh4V0UzbWlkR2xGNWJMdW5NVlRkVlRoNzBUVWJWTW1HNmNDLVM4U2d3d0xpaHVDUnc?oc=5"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY2NkVE9jQl9rTkY3SnZtNm5scDRwOEV3S1hSNFphekhjN1pBRXBUNDhtLTh5SUZjU1d5SnVoaEZZOWdsZjJNTXFoZmtDazhoNm1SUFhMUUd1QWw2UnBEU1ZpcnRLU21PNVZub0tnV01UYVVza3FfdlItYk1zdXdycEk3REwxanhad0gyalRyMUxSX3d5N0lRWlhFY0JxLVVBRldxOGRPUmo4elJwdUlod1N5ZjJaM09FWDRIY0pCTGZlUQ?oc=5"
+        },
+        {
+          "name": "Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXYwaHAzaF82Y1dUSndOUEVIV3BVa0VoVVV2ckpIbHJqNjhlLXRkbEJEcDhha1FkOEVIQWVGZGZpWWZEZzhLdFhUSWZ6ZU51akVrM2dXVHF5Ymt6VTBTRlEzUUlwcXdkLVk2bXdOcW83eTBYdlhVSkRRc0owSlhHeTJiaVU0Z0tnREgzWVV0LTZIeW1ueUhkdWx3UjkwU1lpdW1KZTl4aG9CLTNnSnfSAbABQVVfeXFMTThnLUZVUVJoYUs0TGQyTkZWU3pTdE83eElkU0JSVmN5T0lwUVBIM3IyUDF3MWV5dU9ITVV1cmRVV0lOOVVJbUFad0lqTkpiODdPdVlLQkFTckRUeGpVSFZ2LWtDVVdONWJIUDNUVWE3ZHhtNF8zRTBMdDgwd2toVFoxWkd4ZkNFWnVvVkd2QWV5M3dzRUZDVWZRT3RvV2NERi1lVUtmeTZHS3ZxVmlCdU4?oc=5"
+        },
+        {
+          "name": "The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORDNxb2R0US0wQTN3M2dTRnJhTTloREIyYzNJbEtKODFKLURlU25Oc3FSNzlsemZDcEs3dUVTNGhjek5KNlRtNFp6aVBlQkpzd29oUXpFMnV3VlJNM000bXVGNzY0dU1JeGtJTnZqSGtQYUJBMjYtVjMwWkd4eGxWczdiQkVrMk1IYndYV0pJU2pHeGNNNjY2amhEczZaX0JEc0d5QmNOb3hnY2x1Mm10czJwa1NTeVRMd0dCbjdWRTZHdDN1aEo3OTJEcGpyTlZsNm1j0gHYAUFVX3lxTE9Xal9VdFBZcTBBVlo0NTZWb2ZYRnBxa1RSYk9fMWlQUHZKRFZ3NnZqdTViMExWYmFzNUNhT3RQaDdVVjlrNWM0Y084OGF6Q01fV0kzUk9sWDdXV2NYc1c2MmtsT3ducnJtUm95RkJOU29GZnVHcnhaMFpQcF9LSllSNXlfTTVZUXNlSGhRZkEzQXRBbFdPbHNMdzAzc1RyNkNqTE1zVW8wYkZVMHp2endUM3lQWHNPQnhyd2J1OVlsTklzRkVoQUFLTEdXWTA5cGlaeXJ5c0NISQ?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMzVpTm5hS2p6cFo0em84WGUwYzdKeTk0azYteXVaYVVremVVOU1NVUFkNVF4RXh0TnZlOFM3dmlDSFhPRjNZNVkyMmc3LTVrYXVTeW5VQ2pOTWRFSHZLLUlYaXFGZ2xGNkRvZzBEU3NhZFlTblkyWnVBUjBYRVB5SDJzdkp3dzJhVEFZdE5sRV90djk5WkppN2pSdXRBbk5XR3YxcTlCMmZGcXM1NUZtRTduMi0tT3BpRHUwSjZwcnhiem5mMEw4aS0zMVlRb1pkZlJMNHl1S1dBRFJOSHBJeW51aXlWVGRQT3Vkb2tNUWVPLUZvTUpkMEN30gH_AUFVX3lxTE5zQk1RbWNHTmY3NHRJNWRrNDlvZzRRRlRiMXpVZEluWmFqUFlXcGM0MFN5eENNU01lTGFkVGZYT0docThlZFlTdEJrOHFvQjBidXJ2MTR5clhCTmFSOFZHOWNJTDhtcWxhdFk0LVgyd25PVW1JLXQ5S0FoY29vZ1ktNFVMUE8tbHFiYkdVeXYyeEZ3c2E2TXV3Q0hVNVJvd3lwSXlQbHQ3UVJsZ01oQWgydUNhN0s0U1NtNnBieEdZbmdpdnpSMFVqX2JlckNuY3Q3cExsZTRZQjBzd1Jabl95WDctRGFncDAwY0pzR1Z6eXhjaFE0MGppdGlzSGZPMA?oc=5",
+      "published": "2026-12-05T09:15:00+00:00"
+    },
+    {
+      "id": "top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal",
+      "lead": true,
+      "sector": "Markets",
+      "title": "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
+      "dek": "Top dividend yield stocks to buy: Brokerage firm Religare Broking has listed out top highest dividend paying stocks to buy in December 2026, based on their fundamental strength and selected 10 stocks.",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms"
+        },
+        {
+          "name": "Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTlPLXRLdlFhNUdoXzB0dGpjZHZ0YWFaRW5MeFV5MHFrSTZYZk1LNHNkVUxVeGJZZDhuS2JpTC1zcVFWb2NnWVVuNmNRRjJZT29rS3lQNXoxR1pwY3pxVVp6RkNyODJvNC1hVW1lSjdYMnNZWUp4bnVIZktNb2t0a2dLenRNOG9LWkVjZ3N5TjN5bHFnZjBCVzI0UGxISDRvVkVQTVVlX1EtZw?oc=5"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNXhkSDh2LUdEa3Q2ejgzUU9XZWl0czg5cHlDR1V1YnI3NmcyVGVUNFNiaE00ZHVUam1zc1BzbldDaEhxQm9Ya3pyWGxpalFNUjNZWVJkQnRzZ0NvTGFPTVBYQ3FlbWNYVWV1TzNlaEpDYTBWUVRyaWRDb1EyaUU?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html",
+      "published": "2026-12-06T06:07:44+00:00"
+    },
+    {
+      "id": "openai-and-anthropic-confirm-ai-found-crypto-weaknesses",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "OpenAI and Anthropic Confirm AI-Found Crypto Weaknesses",
+      "dek": "",
+      "why": "",
+      "source": "findarticles.com",
+      "also": [
+        {
+          "name": "BitKE",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjZNTUhHTjJaMlpobDJpaDJpdnZ4RzZ6a2w1c1VrREEzX1hHN0E3VkVYdWpQVTRNbEJRTDF0eEFmcmFoSWt4ZHdOR2gwQWs0UGcwQTlaMW9CUHJOMFZJOWtaNE1xTmJiVF9LdmF5M01PeW5sSHZNZS1FTEpEU013WE9VRG0?oc=5"
+        },
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcEJ4STg1QUtlUExoUFdIRDZMRVdIT3VlZ0h1T0RsVFpuYXNwMUZSMTN4M0M2dGd3YXZiaXhYd0Y3RWNjUUo5X2MwZjJmNWxxMnNwaTZsSjdJT2RKM2JsR0ZwdG1WV0RlNjBuSkM1VzNOSnhLa3RLS1padU9lQTV6T0RaU1JIdDlzZkJBancwQXhEUllZaGFHenNkUnFXdzQwTVpUSl9BQm43RTdZZUtFRVYza2tfYTRfMUtLN2U0UkhmNElMdVMxZGpiNGIzRF9odTE2b0pjb1F0SDZXSFRjMThoY3NBYVdO0gHvAUFVX3lxTE9XWUR3Wkd2Y1RxX0lkbl9VUEdHUzN0eDVZRzRfbDlhVEFhZVRkSTY5cmVoT2lwSXJiV3VUWGdrR0VORVBmUjdVRHlYbk56RUx2cy1CTmE3ZHQ1OTVsemZCa0dmUHlLSUJMeDVURzNBbk9PT0g4UnJUTUNoc0w0RTlfbEtwOTdWNFlJa1Rya2VfSHdZU0pGR3JsRkJicWNBZmNySzgydHRuSUJHOUE4cDJ4WmlEdjgtNEkxNVJMVDdEYy1maXhweTd2VDBNWU4zQ1diZ2lDQWw4VzF2OUJrZlNpczlVSWdHU1RVd0RPTTVv?oc=5"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5"
+        },
+        {
+          "name": "TelegraphHerald.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFFQSHVhWlYteTFLTEVrel8wbk1kcGRDUjFNWHdzT0NHc0RqcUNWdEt1MWFjVW5WOXFfc0R6algzbUNNY0pmY3dEVGt5NXRJWW03SzJRQS02ckVBbzZEb1FndWVBcVp3eWRwLXZHREtuZEF6MkJnMU5vVm9OckMtXzJUVHl3V3M2WFh5TzFrZ3N0SllSTzdsX054TEwzbjJwV2Rj?oc=5"
+        },
+        {
+          "name": "www.trendingtopics.eu",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VaDhBN2ZaanZ6eFR2OHgyTURqNjFlRTNXVTVUT05sbW9IdnA2RTJvTng3TkNaMTB6aU1aR3FpQjdYRU9kbFlpVnBKWU51T0ZVN2txVHpqRGFOWWJHeHhkQ0R1THRxNV9XSkl0OWhlTDlzR0l3bVEyRHhXcDA?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXlvTGVvSF9yN3ZjbnVZTnNMQUROVkFyZjJiaE5yOUVlUE1GSVFaYUZsSlFrTVJWZ1plbkZ1Z3cwTDJ1YmZzX3NQZ2ZZaUZNbTFUQTNGZHJEd09nOFllMGpTSlpmNmJNbzVqNUI0UV9MLTZhRW9WUU5HQWt1bEVKT25CTEJWaEVY?oc=5",
+      "published": "2026-12-06T00:23:26+00:00"
+    },
+    {
+      "id": "openai-and-anthropic-detail-cryptography-weaknesses-no-publi",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "OpenAI and Anthropic detail cryptography weaknesses, no public risk seen",
+      "dek": "",
+      "why": "",
+      "source": "Ticker News",
+      "also": [
+        {
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQlJVMHRiRnFEYlhRSDFwa19wUUp2ejRRdUt1alZRV0xhOXlWc0hGZWNZN2VuSTljRkoxSWM2bmxhVHZFYWpac2FhTE9zUDBHTUh6dGNHRHh3ZTBZRnBZZzcyX2FNTXpfa2V1bkhaV21LT05PdW5rMWMtdExOZ2RHNjFWRkMwekdJZ2p5V2pWLWVxZXF5XzdqRG5HTjlzdnR1ZVpVUU5kNnZLdmZIalQ5bFBscUoxVldGVkdsM2cxQUlINXRESlBLcFNzYlV0Q1hKZExJ?oc=5"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORnI3MGNBM2ZhS0hUQXUxVUU3Vi0xRnpydnpuVi1rREowLWRUTmFVZFEzNzlJd2NCUlBiLTc0Z1J5aHJIdXBzWjI1dVl4TjdTRllrZGJrTy1uc1h5LUtJWllSVXhuVVZGUkFOLTNsNXJlYXBCYjdzOHljd3F0TjZNcTJSZ0tVSldSUUFpSlc4NmZDYW1sZFRDX0RETjktekJDbW5Ma1BDQzlia0ZfZDRhZ25nWlplX29FMUZ6cUZqQ0V4S0dfUjMzSWszSmxBRUpBN0ZzMDcwMlhVYUFwLVl1N042UmNIM1Yx?oc=5"
+        },
+        {
+          "name": "Storyboard18",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMG5zSTNzMzBZQzJudEdjbkdfalEzYk1JakRDQnRPZXBYRVhLOGdkTng2NlVZNlFwVzViWTB3MXlvdDZsS0oyZUJRTTNoMnlkT3ZjRV8xWjkzOTdHeWtNbjRCLU5GclNGTUN0clhoc0diTDhCSDdFR0RTdGxpdHdzMW5pS3RvVWhpQjQ4VllpSzgtSVduQmdsY0ZpNklZZ0NUU0RIMXZWUFhSYVhKdUkw0gG0AUFVX3lxTE12Rlg2VVpzS2pqNzZOMm1VX3RhWG5paTRSV0FQVUZTbGxTZHRxXzlDWTRZbEh2MzhpWXh4Wjk0RUxDMXFCeVpYcHZfQ202dVhmaEFLTkFsRlM4cGt2Q3ozblZVeGVpSi1LSEUxVG91N0ZlUFA4S0VVR25ERHp2SVhLNXNvcGpaVVl2ZWRzbGZXTVRPdFZLZFZiemM3TkxJMUxtbVdVQjBGNDVBWFQ0d0h6MWpqWQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJHOWxqdE5qVVFiNms0QmZuQjFSNkoxV0JjYjFVaGhkU0tYRVNDSGx5U3Q4VEl5eFQxTHE4V21NVG5sOXY2V3ZjLTJubUl0d2RaeXVIdjNqSmpfcUYyTHhWdkI1OEp4dGpZZDV5S2xQR2p1QlF3c3o2Yjl1czlPaVZGb0x1ZlZudkxqZ3R0OS1fSnhaYS1fT0RTS1dNQnBBYjB4WE1QOVY4aGZicGdJTjQ2ZGxCQ05nOHNrbUxsWHY2WFRVNTlLQWd4NWNkRmhzdG1UMG8yajN1UQ?oc=5"
+        },
+        {
+          "name": "dev.ua",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQ09iZURlUFBxbnIyaFZQYjNWbTFJWmlfNHVacGwzRmNKTVZzRnhqUldmZzhLN1ZvQ3RYX19ueUs3a1FfWjJNdEFoS0hZT29RX0FxVWFGS3RsRTJtOGNjOHd4STI0LTFBYVlOOFM2czNJcGVtdWhwSUJiN0pQRXluSktQdDBYMlFsUUo5RWkxdVY4NzEzcnBJXzVBUXRyVVF5bXZCYVJGdjVIbzlrQ3lBV0pnWXdCUzdDQlE3OFdGdmJRUUttejQxVm5jdVA5OGJwdGdWU1BTU1d0Q20zd0prV1BxNHUzV25uR212bkJKSUR5aHNsaHNwWERfS09Cdw?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaG5QclBJNnE5cFJXUDdUUERPa2Q4bU5TazdCME9CbUZUTThQSWg4TVVZSlFkNmtYb1RodDJhWDNLYUlRbmRRR2plYlBWNzJhVjJXbjV3aUtoSE9tWEQ1WnotZUpDU1hHWlRLNndSb1gxMnJWY2dLR0IwQXVZQ1p2d05fS3N3SkZkVHNkWEVMZVFhb0xBNXBMSERn?oc=5",
+      "published": "2026-12-05T23:24:34+00:00"
+    },
+    {
+      "id": "openai-and-anthropic-say-newfound-cryptography-vulnerabiliti",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+      "dek": "",
+      "why": "",
+      "source": "TechCrunch",
+      "also": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdWlTd1FmV2c0QUo2SVhRNnlWbmQ4ekZzdU1sM3YxVUNtdTZoQzhJVjVCR0ZmMDBkSmxzN2laZzVLdS1OX0UzYk1XdjVwSHJBQnRaUHBaSE1oUktRaTdPWVVTV21pQ1ZVZ1lwemNxa2VSZjBfM2htSDRKeFVuNENZWXRObm5JUVZ2dXd5eDNLNDJIRnBBa2FrVThBV2RZZTBLSWJwbXFvX3VHMUtEeGpuTWUxTC1vSGxsVnNFYy1QRWhHcTA?oc=5"
+        },
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11a0QxZGNZWGJBSTJrYjRYVHFXNklNWlFHWmZTRmJZdmdLcjBDZFhlSTExWWxiS2JxM1gySmZFeEhObWt6a2o3T01WN3pFLXVJd2NtUXF4QQ?oc=5"
+        },
+        {
+          "name": "Disruption Banking",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWDd4aG5DSFJSaXd6VUhPQTEyQzFMYVM2Y0FtcEtTV0lqSE15LVk2QUxYenAzNDNBYlpwa2toNm1YMzVueUhDZTV4em9SZVpoYklya21kdFpyTzBHcTlRWHJZMy1iQm4tV0dLR085N201TzVxZHhaYzdHa2R1WXc3aHJLWVFlVmcwU0lyVW45aGNlcEJ1Vm9TUlE5Y255bklkcHdEQnZDVXc1d2Jaa1U1OFBB?oc=5"
+        },
+        {
+          "name": "Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRFNlcm5EWkc4RUJZTUY3bjZCSlUwZEcxajJxbmJUTVNMUnRkcGE0OWVCemhUQkFXWHU0U0ZZWFQtN1RoNzBSNDJaeXRKNzBsN2dIWE9vS3Z1Wm9EalNyQVZ3Vmh4M2hxX09CTE9XdjFLR2dCMWVzaDZhbldjMHE4VTE2VHpocXpiOE1Ha09kR2UxUTRseDF4cDA1VGRFVGIxUmZzVHFoTWhfS1FGakVya1V4N09vdExreHc?oc=5"
+        },
+        {
+          "name": "OnlineKhabar English News",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mOUhNNU5nVTdpU1VTWE1TTm5nc3hwci1GVjdvU2FlM09EZVd3UmdSZXNCR3Y0dllPeDBEWFhJbHItZTd0ak5LYVZxZlZFaHp2T3V5YURGSXhKM3N3am5zWjBCbUJnMkhpSnRLNVlibzlSZnZWSVE?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW01N1BubkNRRHBqMVBmX001a0FmU1B1dFpFRVF1dHY2SHk5WkxMRjVTSkpTRDZLd1dUb2Q5WHg1cldtZk1BRHlESjdGMmxMeElmSkJIdE1mNXNvUTdHZ3R4ekJ3U0VUeFVWQWcySXhNY01CNnp6endfeWMyRVBsOTZxUWhPTUdCd3M1dGhKb0p6TnlVNUVSUk9lbllJN3g1WUMzQ0ZiMkdqTU4xNV83MHQxUlRERTBUeFZJMkl1RVk?oc=5",
+      "published": "2026-12-05T20:22:40+00:00"
+    },
+    {
+      "id": "anthropic-and-openai-say-ai-models-found-encryption-flaws",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "Anthropic and OpenAI say AI models found encryption flaws",
+      "dek": "",
+      "why": "",
+      "source": "Investing.com",
+      "also": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTN2QlVXa1JqTGY5NEMwamhDX2c3U1l2cTJ3bFJZekF3TkhOZjVabVlzTExxVUxRazZ6aC1RUEZYel9zMnFwdDhvSWUzdDZMUU80dnJTSExDTmgyOU5uaHpNc050T0xTd3kwLXlUNGJiSnRsRW9lS0JoaWNJb2lHX1Q2N2dBZkY5emQ3N3kwX3AwUUNvOW43Wnk4M2MwV01STFNKT3Z2Z9IBrAFBVV95cUxQZ0FMSWhMSVlWRzR0WkUxWHBXTEJCanBTWFVJdW9tRVVkT0d2TFdBUXp6R2FWamZ0ZFVQNWw5STBFVGd6bWlwTDNsOWRLX2d6ZWNKOUtPei13SUNUZV9LNlBld3ZwSFpKSE53d2F1LURyLU5UR1BCeGR4MGdFelFWTFhQZzBodC1tcnJwMWNycEtDaGUwU3ltOGJJNmpIaXBKa2J0VGF2cnF3dDA5?oc=5"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUwzTGdhSWNYaDRfektoRm4zSFZoaDZpUHRmQjl3R0VZT2tIcG9XTnVzajNYRE4wNkYwcE5aTWo4WVFCMEREVXcycTV2aWI1QlpLTXJGVkdiODdjWHV0MVNlMXRTSVZmOU9Vb1RFc3VkYWN5Vl9rRU5neFNqY1FBZ3o1YkoxZUFEVTNXVg?oc=5"
+        },
+        {
+          "name": "CircleID",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEg0Y0dDNTEyQXlrM29fZHIxanVySU9ndEs1bGFyTUdYb2JDQjdLaWNuT1RlV0FmQWNGeFNDel9oek9JaEM5UUg2bWhCS09xZUV1MTNsSUNvNkttMDNVb2EzaUZHQWQyUWdpNHpTX2RtaFFKZVlhOU4xVGY3WG9BWWJ0cW1lRG9STW9IU09NYloydGV0dzBtcUNvZjQzTjMzaWtKa01HOVNkX0RuM0E?oc=5"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTy1TbjBORE9NVEVFUVpfVl9fVjZMX2Q3WDlPd3g1d1ZmWmVKRzR5WmpEeG5SWUFMUWN2SFVmRDFOUHU1WmZmd3NkSHlkYURyWEEzdUVaLU1oUWo1YnlVd0ItdWYxNVVvTEJ1RzJBTGpRdWx5T0tZX00yZ1ZHbFVBbXRiemJib0I3aWFma0ROaVFNQ1BmeWF2bnNQWC1LSWxTMy1SOFdWaUt4VmVHTVhGVmZQLTk0RDZMRnBIYg?oc=5"
+        },
+        {
+          "name": "The Block",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMGtfWmN4OG5ncmRNZlpWeHRWWWdyY2JRVjRIdkhidFRnMDQ5Z3hrSkltTE9wMHd4OG5SLWZnTG9GckYtc1NaNFJMVU5rV2djRGU1X0FoSVNnVHVFeGg3bFRuaExvcE44cGN4QzVqUkZ1dFZXUjV5WTJnTkQ4Z19tZGxEV1I5b2ZZdFZTNUEyRWUyMk8tLWNvSjVyY081eHZHalRVM3RVMUFmcXQ5aWI3bzVpRU1mT2F0TXpRdFR4SWE4QkhDQzVqclEtSWZ2dGI4elJGM0VaSUxZZHA5RGVvNE9NakZsU3lJRUVDLW1sNmdlOUszbE53?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlRaZ0x4akJfcnBWRXcxbEhRa2plVVF3Z2lQWTRwSGJBTG5CRWFvNUxPVTZuS1RQYUxnajdhSXJiQXhSRlhBLUk1am1FYVJiSUJaRk9MRGVkenlhUVFUZUUtRGYtN2Z2QzdiWEE2MU5ER2lpeXRGSlhjRkdQRlJSNjBpczgwYkVBQ0YzZGZtalRlNWkwSjg0SWpRVlBtUldCU0VQMWdLME93NmU0Yl9UbkozMUQ?oc=5",
+      "published": "2026-12-05T18:18:15+00:00"
+    },
+    {
+      "id": "anthropic-openai-to-finish-post-quantum-migration-by-june-20",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027",
+      "dek": "",
+      "why": "",
+      "source": "Bloomberg.com",
+      "also": [
+        {
+          "name": "Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHJ0cXhva3FxSllpVUpUV3Q0X1VDN0ptTHBTVmZXR200MlRSTldNcE9DRGdqYU5fQmNtYllvbnZaRV9TU2tBZlJQTGpDMDhhLWFfd2lkc0ZITWhtcFVPSjhsWE5ZSUFSMG1OU29VX3RFekF3a2xaN0U1Yk92WlU0VA?oc=5"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWR3T1ZiNmxuRHBudTRHeGNGelZoN3FkWHNmV0lCaUh5QWdtYkt5OEpUQ0F6S2ZFV3VHd2x4d3JkMEgzX2lXbGtkMlNkaW5sUk1fV0NJVlV5U3R0TmlBazhxMURxeGRXUUxORGlrY2V0cXhLZm5ET2kzMDdpd1poUWtoaDBMMXB5aUIxM05TUFUwN0xHSTNBbmtrcUVRb185Xy1lalZPaF8?oc=5"
+        },
+        {
+          "name": "CTech",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZREp5dEM3ZlBOd1MxSC03clRCc2VzX2pMdl9CNGpPTFJWNDhuVTU4RW1wMW93SU5RUnJEaXJ1N3R2cWdrYzAxTVFIR2pBSDA2OWdOUXNxYWxLem5QRFRtQ0VqVTNFNVZP?oc=5"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFhTZjVrdHpPTE1ycF9NTldSUl9nOUhXbVJXYlNnYnZoSnc4WkdaSVpYY1ZnSnVycFk5SjRPajNqS2JfWFhmdkVIajhoaW1MNkJkNlJBZEd3Q21yRXhjS1A3OE1VXzFFVkZvdGFjRXJuSXV0aGhvR0lhYllyNk9CU1RtdTBSRkhaS1hJLUZlNDNRQzNVNEZCcDRDNWt3MVFSYzQ5ZG5xbzVWaGI5VHVWenFJY2dVQQ?oc=5"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPenpZUnhaQ0ZwVUJLa1AwVjJsM0V5SFBXRTlyb3JmbFozUlpBV3k5SXJYa2x0TlpiVjhiNE04X0dseHk1Z1Zud1dDRHE1RGVWbmxXYlRla0I4VUdRZTNXeG1RWEZ4clBCWEc2VUUyN3lPY1FyZmxIbHpZUmRPSGZ5b1QwVGZmM2psMmJOVEFJMGpEcnlNVkFzR3RiMGd3cDNlMVJ5d2xmZjdVdUpiMWlZZFRRZ0xiV2ozTDdOTXJxczAzbEh1NHNJQVpfdGlia2toSEgxMlQydUxYLW1WcUlSeVpmWWx5ZUdVdDhDWG5sb2xLeDhYYjNv0gH8AUFVX3lxTE52TFFob3MyREFwc3pIUTk1ZFNiTHJJakRtenlGdzVhWnZtQzRLeTQ3RXRXUEtMSzktZ0NIaTBpOXRZN3hmTTRHZHc0enVOTzJ5X0FwMHVHUDRyUzZMV3Y3Q21SNE1uc3p4T3BuQUk4SU05d3BKQ0FUTEM5eTBSZFBXT2JPOUk5RnJXN3h0aWRhdVZfQVVyUzJpOXRDYmxwVHo4VHhsVjhyZ0IxWmpjd1d6LWRPVlpGUVVuSmFrQUhZY1ZuTmo5cFdaQmw0Yk0zQ2lHT2M4czk5MkxCcEl3aUJvUklKMERIVkNQR3NEUkpGaE1sQnJhdHJDNFRwbA?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGkxQnJhblpGQUFJTVpNSUh2ZDJFZ0lyOThvSmJmanlMcXRoR043dncxQmRMVnFUU21aQjl0amZ3am9BbkVzY1NDRkc2M2ItZmVFMVVRVVNVTmVZbF9ZSEVQTWdRNW1TeE9lWDk0aFFCcnJmNWFVNzNhWHMxcW5YQWFfRjRERG9EYkh2UmgzazBQU2NMem5aQzFIVGUwZmZmbzQ3a1RKbjljbUM4UFlDMmMyYw?oc=5",
+      "published": "2026-12-05T17:56:29+00:00"
+    },
+    {
+      "id": "joint-statement-from-openai-and-anthropic-on-recent-advances",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "dek": "",
+      "why": "",
+      "source": "OpenAI",
+      "also": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWRfdHhOaHdoNHNKUUJjTkVsM1dZTjFVQy13ZmVEc2xEZGhOaUtqdlBiNkdPSFZTbDMzN3J6VUt1QVJIVjZhdHREMVVqRHVqYmt2eEJVWVIxWmwtdURFS3BpNUxMeTVqUTFQeGtvYm5DY3FHMVhKNzgyLThtMXpiRTBVRGZXOFNiZVRwWE9jZ0Q5UHp6M3Izc0NLSFh0MlVndm5RbW9RUmVPdkRfNjZ6ZWdVWHRsY1k?oc=5"
+        },
+        {
+          "name": "RuntimeWire",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGxsMHZ4dnNxUzVocUZlbVJGNDlDQzFUQk5haHlLT0wyelBWS09GQzZfWFNUVUN3WU5ETlZSVmRqSDhmU3E1aWlGOXVuWjdZaTBHUjJrb1NPcEIydVAzLU5EVEhjdm53RkVBd1VQeThOcDUxRC0wd1dWbjVuZjQwc2FMYjdybG9EbXozZ0YzVUlLT0tGNVYyWDkyQ2F4MGlLbW5ZOXNteHFiaDd2ZlNJZQ?oc=5"
+        },
+        {
+          "name": "Sky News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUlBTWmxkMy1rZURHc0gybk1uSl9DR0VzRHFDNERuaE1Wd29xN1ZBVm9SRG1VdHZvY3N3NnhCLWhCb205aUhkTlJrcTdkYVRYR1NxMnhFQVJ0WUxyQmY5ajRCVl9KTlVGUjRYNnVteThnUmJZaFh1WmhOc1N3eFBvU2paZFBxX3o1cUxpN0ljWWJRLUpXaU8wbHZ5NkdrUldnY1Fkbnh6bVNRdGV4cmJWRHVJbUFfRW8?oc=5"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWxxVFFaYTUzRUdPSDBNZUdMZzFydllia3RpVDJhUEJCbmtHV251Y1o5WF9xUGQ0al9PLTBpVEdodFJrYzgxTy1UZmNZOXFKSDBQMXhjTU53NHJsS2dWdmJBQlRjT0IyY19ETWRhMUlLNHc4OUlPRzBWR3BfZUU1UWxTWk44bGhBSExJM3Q0ZWFJeDQxMGtFMnBUUUJWUlV5d05IeWRnbTdaY2oxQlE?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+      "published": "2026-12-05T17:35:04+00:00"
+    },
+    {
+      "id": "narayana-murthy-says-india-must-turn-ai-into-a-job-creator",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "Narayana Murthy Says India Must Turn AI Into a Job Creator",
+      "dek": "AI Jobs: Narayana Murthy Says India Must Turn AI Into a Job Creator theopenpress.in",
+      "why": "",
+      "source": "theopenpress.in",
+      "also": [
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTVNJUzJBN3p6Yl9DUEFlTXYzbnRyZms0RnphMVNWelpHUV9vVF80YklLb2FkeEt2WlRNR245dXlETC1zdVRxVVhra2V3OEtEVjU0SXY2Ymw2STY3UDU0RGJxc2M0MVE0RXNQSTVTc3h5SHhhRXh1aGFxaXRCdXgxSDVIbjBLY2R0THdmVEZnYlc4YjM1NW8yYl82eGJvTk9oQUZIMmNHaFRTVnJtamJMREliZzVYY2dnbTZSMkt5SzdTWk9IZ1pvRGctVFNrRHBnYzFOclp30gHbAUFVX3lxTE1tbGZPWVlrdEMyWV9PMmU2OTBUTnRDd01HUDhoV2NkckJBV2V1SFRGaXdjN2wzOTZtc3YyVVVPTUJlajVIMWxSZFo0Nm92MXFUQWZHSUNJLUNoZ1IxVXdKY21IblRfaDFiaUdra3ZOM3JjdlBTQTRoMTRmZHlDMlBNY0dHeWFxZXRpMjVNN0N1R2lWdmJLTGhWSkhRaGJyUlpBQTVFUWc4aC1QUTJhSGl5NnU4U3daOHdwQmN6eEVXY3Q4bUl1akZlS2dIYmNPT1duWG90YnFQVHhKWQ?oc=5"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX3dQUjI3Zk5mUHJfZlNUR3cyem9UWmozQlA1T2F3MGxfSTcxWWItTjVqZ2FfWjFDU0NQZmdURUJWSFBtX3ZNUmJ1WU4tLVh5aXpudW5jRU1QSTBuenpZR0lhZkd6TEZpbGNZWnhGRkNaTl9CcFhHLWJnQ3EyZndVYXNzdTFjeVk1X3hIaEVWSWtFUVhDV2hSSlVUaHlUQ2c4T0NwUG5IUXhFUUw3bTUzNnMwWnFNNlNrX0pzenM1eVRyTi12emZTbjQzM2diRE1LbWxsTWhsVW5Qdw?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZzNNWWFjVkxja2l4VUtJME5OTUlIOGRoaTZhNlY5MEY0T0RtUnB2QXRjdkFzOFhhYTVmVXF1UHVaQnZTMnA5MWE4WU52TmxjUWQ5R3Z1eFhkYkppV1VPSkFzTWt4WlVaYUtaNHZmVThtWVpCRVJJXzc2QVpBUUhOaUFqYlJkZ3JncUxJclpERmpzOFhyVndfcGpSdWxfdXd1NXc5S1Z0NFJaTkpXSExOOURtcEdLZTlZbWQ5clcyMkh4cjBQTVJ3UUVqWGRTVGRRU3JuWjA0S0hNMVF3YjF5S0V0VUlqYm9mYklYZDNEbmc2RTZFUDgyV0R4a9IB-wFBVV95cUxQZzNNWWFjVkxja2l4VUtJME5OTUlIOGRoaTZhNlY5MEY0T0RtUnB2QXRjdkFzOFhhYTVmVXF1UHVaQnZTMnA5MWE4WU52TmxjUWQ5R3Z1eFhkYkppV1VPSkFzTWt4WlVaYUtaNHZmVThtWVpCRVJJXzc2QVpBUUhOaUFqYlJkZ3JncUxJclpERmpzOFhyVndfcGpSdWxfdXd1NXc5S1Z0NFJaTkpXSExOOURtcEdLZTlZbWQ5clcyMkh4cjBQTVJ3UUVqWGRTVGRRU3JuWjA0S0hNMVF3YjF5S0V0VUlqYm9mYklYZDNEbmc2RTZFUDgyV0R4aw?oc=5"
+        },
+        {
+          "name": "The Hawk",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUREdHRuUDBxcXhGa0R2WkRfdkJObFhRREg0NGw2U2JaUDhkTmJncU1Ld1RRRk9hRlFPdHNHRHBaSlBzYS14LUVNZGdBNXhGdXY0YlNIS2tTMG11dkRYck5BZXpIVEQ3eTFhQld1UjItRkdVajJyN0RJQ3F3ZnM4ZGZkYXpvSWYxOU5VeU1qNmJ0VGtMclcxeGJGN2ZIbVFlUWJkWnZRVW95SmV4VjdWM3d4OTBGU0VoUXZJRnV5V05CUQ?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeUxBMXZFNmdfSEREYXBYUVJJbTBmd3l6Z29jVXV0VjRLX0FydlJiYmRXTVphTGVEemFoVTRHd0FZclpvSU9oMmJWNFF4cU5zcXVBeXZvc05lc01HNzZCZmtLXzJvU1gzSzNjUnJUTzd3blBiZXFrNnR4cVJzeVFaQmFQNUQyRUh2emNRSnBWaVNFZw?oc=5",
+      "published": "2026-12-06T08:25:38+00:00"
+    },
+    {
+      "id": "how-the-uk-s-whisky-trade-deal-with-india-unravelled",
+      "lead": false,
+      "sector": "India & World",
+      "title": "How the UK's whisky trade deal with India unravelled",
+      "dek": "Tariffs and blockades: How the UK's whisky trade deal with India unravelled The Scotsman",
+      "why": "",
+      "source": "The Scotsman",
+      "also": [
+        {
+          "name": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXRtT1JSX0Y1STJfUnZJMnZ6M0x6bU5NNTNKWUN6T20tTkpZWS14RkxrZUNJcGxWT1hSRUNQNk5oaEYyM3pKR25RUlZrVFNCb3BGUTdqVFpoUXlYSWlFWkU2ZXVNWGNINW5Ud2NadGxiWVo3WktMNGdYcFZiZWdjQlByV0l2MWhXVFM5aW9rSmt2UUQyOEtqVXoyQkhuTXhFbUlBVzR5TWE5dFRwOXFKZktVQ00yR05qY2Y40gHAAUFVX3lxTE4xSnhBaGQ2Z0NnUmo0MzJqRzdERGtKZjdIajd0T2VjckJWc0lmM0hpUjJwNHZVdmVVdGJNbk1NdVVRU2ZaS0ZQN3FxWEFzVnk1WXJFc1B5YmdzY1FWOXo0TmZZQWtIWHRJQ2tISkRRWG93cHhJUktSVnhzck53a214SG14UEdnOVJjTWNhX0o3SFQ0SE9scVZlOEhjd2xrRlBGWXdSRXhxdGFwMGY4QVFzS2I4al94YTlNN2Q2TVNvTg?oc=5"
+        },
+        {
+          "name": "News18",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRmtrQnZtVFVDZ0tuSEsxeEdiQlluM3NyX0oxRzdZalYyc3ZVZ0V0ZTBtdVd1VFVaaHg4OFhmbk9EbTNYNTVzWEZ0UzdYSnJIOG9wbEViWmZUTzdoSEEtNTl5TVk4SXFIakU3S2ZrOEhhNXRzQVJJcGlRZGR2eHdJbk1YNUs3YUFVWUxyTWZteVlMYnhsTzlqdWRrWlBkUU9RN2tHSDk4M25XZ9IBrwFBVV95cUxPeXRzOEUzWGU0SXhIckJhc2t5OU9fWV8zandycEJoWTZWNWxPNDhaR0N0cUNYcG1Rb3pnaEtvNG5TYkRqbFJ1cVk1QzE0aGEySU5Bd1ZZelI1VWItWXg1TWJsRDdLbXF4VVBZQjVncUU4cnBKb3E1ajlVVklJS0tGbVduNXMyamJSeVRUODBzc0hmUmV5WVcwSTM0SjFaeEtBNVNSVGtwdm9PN3hnOFRB?oc=5"
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVJSVUtCQnhUYmlKaUY3cllmYmNIUTZ6RVZrU05KV2pJSzQ0M09DYmUxUGV1UkV1WmVra2JNMW8wWTNLNEtxQzhjTlZxUkRXMWloeW8tX0JMUzAwcld5S0hxVDBGdEZqdGFRcFZrcFU4WkxOcjBuYnR3OURYalhPekVKZFNmZUp4b3VWa21YaEY3aUtRNS1sNFNVT25YTzZTWm9ZUGRRajNQSEZRVl85bkI2WVJySVF1ZFB5MFQtTi1aT0VLQnU4ZFlJLUxrWUVqZnVZNktfQlhJWVlO0gHgAUFVX3lxTFBnSUp2T0ttU3pqc2Zub1Q5bUw4aUV2cVVOVDhZVFdvZ01peVhzQko2d2hOOWlZTHc1dk4yb2o5WUgxVWVBMjd0QU1OZUk2N0pZV2JDZXNreEhmc1pWUXN5NUtmcXN3MDNvTjA1YlRleWN5NGs2VlJrNzBFSWx3QWIweHFqN24zOEhPOHFNaFhRSEtRcEhraHpyMzJxWGZwdUZ6ZllmN2RiVEdhNEU1aHloeHdyUmV3Z1FFMWZQc3JVZGRVT2Rrdk4yaGJUZU9GSGJDYkZmc2NST0pfN3lJVmZ5?oc=5"
+        },
+        {
+          "name": "ИФЗ РАН",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vb1JqcnZyZTV2YUYyX01KZkQxbVdHN2owUVo2NGFOSTB6TV9IYmVWbDc0c09vU2htWkE3aWZKcnZMSWg5Sm0xeVZHTzBiWGptcWpCYnJBMElSMjRJYWdKWnpTMHhkMzFzeFdiU3d4eFJxdVQtQUNkSGJ3?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnViV2pmcjZibzhmYWd3LTJIOTdrY2Z0cTBJN3haaDlqRC1OT1h6SDBsUndReFBoLUppeS1JMWxwWGhiQ1h4eXpuZEZwTUJjTThyLUYzWHRnb1F1STVadFFpRjlPc3JaUTB3XzRtOXg2R2kyQVJVQUVRTmNBT1lqY05hT19KUW1MRVJqbFBaekpNOFdKdEdwcm1sQQ?oc=5",
+      "published": "2026-12-06T06:00:00+00:00"
+    },
+    {
+      "id": "who-is-mike-waltz-donald-trump-s-new-white-house-press-secre",
+      "lead": false,
+      "sector": "India & World",
+      "title": "Who is Mike Waltz, Donald Trump's new White House press secretary?",
+      "dek": "",
+      "why": "",
+      "source": "Al Jazeera",
+      "also": [
+        {
+          "name": "Audacy",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdEJHVndfOWxGRERBd1ljeXhFSTVBbnFKU1oyRFQ3a3BKc0EwOXZPUTFnWS1XNkI3bmEyem10SU80UFhtRks0cDVIOU5idzBlUnp4WnNNb1BSQmtWRHBNU1FKVDNtQVFJOEJVX3ZsUms3OFMtZzZMYnVDUC0zbU5WUVpWM0NsUUZtVGg2ZVhkazQ5cS12blVyVVpRQ01RS0tLWGMzS2w0cnI?oc=5"
+        },
+        {
+          "name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMml6ajZYQUo4U3ZCOVNIVVNGSUFmWXdEYnIzZUltWW5PNzlGZ2V0X2k3Y0Ztck4yQmpkS1MtQU10RnVhQm1paWVOVGNmdDNXME5Dc1FxNnJ4Y0F6R0Qxb1dEOWY5OFZnb3VoWXoyaFdqclNJYzJfdTA3R1lJN2lvcjJZRDZ3cVcwX3UteE1vSG43LVBpaDgyNy12VnJjTGdfRy1IYU5sRWYtY2JYLXdOaFFaYVZRUWhGNzJoeWZqVHoxOXZuU3M0Nm1aUENuLUNUSjNuZWdSOXA4LURNU3c?oc=5"
+        },
+        {
+          "name": "JNS",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNmVMMFcxaFlrWjFBRW5QXzhqY1kzWTcxMlZCalN3ZkNQR0x1bTFmZlhEOFg5Z2xGOEtDUHZ6NkQxVlFIV204NzZiU2V5T1d0WFV2SlAtanJkSEtMTnY1T3pfQm9IbHJXUF9SZFg1QTdGTlN5QXF3Y3k1ZXdGWlM4RDB4ZGpCTHVMZW94dGVUTWJ5OU8tMUVBQmFCemFEeF9rNU15VkVsWlFDWk1yTEo0?oc=5"
+        },
+        {
+          "name": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSU41aXF5MDVqb1F2bUp6dDFjdWZYQXU4cVRvRjFZa0RfUF83M1RBbFBDUS1CcnJuSnZGNFBHc25jMkdBRUJlRnBWVktQandsa0xpdV85WEpxSTJ5Q19XNkJHTkVBT1NlYmhlTUZaWVY2cFA4a29COEt6dWJUZHQ2VDFJSnhQUTBQVUZz?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVXYwQnd3TEpuMUN2V3JaZzhVVmRNY01PUjhqazYzcTkwYS1kSkdnR29nWUJIQjc5Ml8yVUk0NVNjY2Z2bFk1S2dHX1lSRm51Q2dtR2ZTM0ZuRnliMDdsdmVsSlFaM2hfREZJeEZ2SlFLVTJlVEFpRWNvcFY2WmUwLXE5eHgzSS1QM1VZdVNNUk1JaER5N016Q3lPNjY1Q2xlTFYzT1NXSdIBrAFBVV95cUxOdkI3dG8wMkpDdVVsZWx2WExtVWpTaktSN1RXenlzODB4elEyRkVVTWVvOE4yOXkwZTk2NUZwNGdFMGtYdlZ6Vi13V3puWDM4WGxXWEtKSG5fX2VDNGMyMkN2WjBGYk5xUXhaMW1PY29uZU9mZVpPQ2dSM3IyVW1Vak5RRm9fTzRCSm9iNGNTaFdUOXNOZTRfTWh6bWtiYnVmdVoxb2lWUzEyS2pX?oc=5",
+      "published": "2026-12-05T21:59:26+00:00"
+    },
+    {
+      "id": "saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "dek": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf's biggest producers seek to retain market share by keeping their barrels competitive.",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWTJqYTJSb2ZWVDM1MjZ5N0MxMXNWalA4X3FDVTBLdkRKeVBURmJjOERuRW1sRk83cXhYRW00bm1SdW00ZFNlVXN2SEpDTkNvZ1JSX2tBaXF0elJkTGRTMWJZSDNNZG9YQXZrN2dsM3p4SlBmWXdONDhXUHVHc1g2MHkwdi13VTI0Z0VhaTUzemppd3l6b0Y1dVA3UGZNUXZaanYxamVuRWsxa2txUmhTX3k2YnV6MTdKR0RYYS0zMnZ4SWZnNG55MS1yMHlHNHctTmNpV0lNMjBrOUlvZmg3LUNWUlBDUGxHVXBvNWlMYjE0VVF5cXFiLWRocVZCVnB5bkHSAYcCQVVfeXFMTlJyRlZ6cU1aY3RlS0tKZGlMVldOLThkNFFpT0lkN2JGdm9YaDR6dWNhS3dzdXBCVUdJSUpEOHhoMUdUbWFIOHFFZl9OS0ExaTFHdXN5SzJxRjlHenh0UTJNUUFvOGF0VWRjQllJa20zdl9CWi03X2g1VFFuTV9SeUFsVXhaamJPVmx0UnRzYjhheGcyOEY1SXJ5RVlnVXNaR3J6U19VSHdoaFh3aGt6UFlTaVU3T2JiYUIxNVYxTkFObkVYcHdnSVRwRS1iWnJIREpmUEdkQ2tFZ2UzZkhnRXdPM3pzOEJZeHlqeTVNVkNwNWFqVGZmWVZFYXlTUDRiZlZSWXM0Q3c?oc=5"
+        },
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzcncxUVlpR2h0OEExa3dGaDhPZTB6WnJKVUh1cGtoUm83MHF3NGJaY2ZzTXVGdlN0MXQ2SVF2VDU3dUNYb0ZXbl9wUjRfUFR6NV9R?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
+      "published": "2026-12-05T09:03:32+00:00"
+    },
+    {
+      "id": "bitcoin-plunges-below-42-000-for-the-first-time-in-3-years-o",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
+      "dek": "Bitcoin plunged below $42,000 amid a broader crypto selloff driven by concerns over AI and quantum computing threats to digital asset security.",
+      "why": "",
+      "source": "ET Markets",
+      "also": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-standard-chartered-cuts-forecast-for-2027-11796538439922.html"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms",
+      "published": "2026-12-06T04:40:14+00:00"
+    },
+    {
+      "id": "brent-crude-falls-nearly-20-in-a-month-will-indian-consumers",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "Brent crude falls nearly 20% in a month: Will Indian consumers finally get cheaper petrol and diesel?",
+      "dek": "",
+      "why": "",
+      "source": "Business Today",
+      "also": [
+        {
+          "name": "Indian PSU",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WWC1SU3hxZVQwS3F5WEZZTnpvd1I0Ym13X1lQVXNIeHRGZ0tuN2lpRFVlSVAxS2Q5bjVkWE54RjRLTS1TU2V2ak1mUnB5QXlFRmxLX3ZTYm1FOFRUZVRN?oc=5"
+        },
+        {
+          "name": "theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHVXc2FqRF9IUGFTandBMUVjVW8xME5nNGk0a0h4UVFKdEF6QnNYWmhKVFdmbW5rc3hnUmJVWTgwa0ZnV2FnZDNLUUEwRzMzaElmY21tcHZXbHg4LXR3dHdWTE1wa1BVV29Ga1JiYUR3T3pQbGpHalVuWmplREhPUjMzbzlLU2hTcXhrUjR0Szgzdw?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNnlYTVMyTnd0SEVrNmdPQlNZWGVxdWUzVkFuZ3RkYXVSRlRQLWlCbDB6X1dMQnNIQkFsd2E1MTkyUjdsWVEtU0Q4R3p5VElFNm1iZFZIM0RBWGFMTnlLdHphVlJzWk16MFlFSVBOY3RoNnVtVUE5QTR4LWxWaFFEcUljdTNrcWozZURjd2I5T1ZKVUtPc1MtWVJ1ZTVwNm8tMWRXazlFNDJyaWwxZXJWUWhCYlQ2OVN4dGRWOVBoaUw0bURUWFhUUWR3WVdKM1FWY1lFRG5mSnZxdDFEeERWbXF4QnJreFNqUHhEWmFwSWtTV2JMNE9JbnVn0gH_AUFVX3lxTE55ZHdZa1JyNERKV2h4YkJoa3hOR0RUOTR2UFhQZEJGc1czRHFzeml2c2pWbFFjbjVmaHFDa2I2cmJ6djRDY1dvbjhCalF0dTF1ZXQ2LXRFNkZKbTM5bFVBcjRWUC15NkhEYjVnc0l0OHpncG9sQzB4b2I1NlNMdEp0TGJncVNNYzVHS1BCQndCdGhSMHlBb0pEQTBOM0tTc01GbnhwYlRHTzlub0VUYU15MEhYVkJfV2pYZmpOQ3BZMkUybTVRY0Q5TXRnbTVvVmNfaXgweEN2N0ZxVmViVDZNT1VYWEx0Mk9XU05tRFdfLWs2WXFkeXpoWlM1Y3JVRQ?oc=5",
+      "published": "2026-12-05T13:10:31+00:00"
+    },
+    {
+      "id": "indian-oil-tanker-attacked-off-uae-coast-all-33-crew-members",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "Indian oil tanker attacked off UAE coast, all 33 crew members safe",
+      "dek": "",
+      "why": "",
+      "source": "NewsDrum",
+      "also": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2RiblN1QTlIMTRqLVhfQ3VfVks4bjRRcVhodHVTRDNjUnZnZFZjNW0yX0dFc3JicnJEQ2dwdTdmdkFNeGQzaS1tX21tS1FET0hsMnI0aVkzS2FTcno1d0lUUXRmSm5zRVNRMTlEbmQyWFZlRWpOemU0SVRsdXRQQWdsS1pHbng3NVZ2WkdiRktWekUxS2dmVldHOW1WV21OQk92Wk94LThSNnUyNGphakNSOTZuckNuYk1BWXI5U216M2tEY0hJQ25DMm5oWlpsaS1aSjdB?oc=5"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW8zWFJSaWNGSVQ2Ti1wQUl6SVB4ZzFwYnBiNlZ4UGhVYVp4eE1oMHEwUnVrbnJ3Rlk4bnZoRm5rblhLYjByaS1zelg5ZFZIc25xY253MjliektEaTFGRFE3dTJQU2V4UkhVR1FENHpCQVNYQ0lwX2d0ZmMySjRwMVhjeEt5UW1mRWpJZ3drc1lWclU?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZjd0aFpOTXlteTc4MlRUeUV6QjMzMUJRb2U4akZRWWNWbVFCZDhHcVIzNE8xNGx3ZHM1NzNPc2o4U2JVZEtaZlhxVWpkVmNzek1JYm9vaTQ4UGNRd3o0SGdtVTFCd2JoXzA2X1NBWDhRd0V1RTJKcXY4YkptRnZOS1hERmJaeUt5ODV2by1ZdE40WDdRM1daUkY5em90NWpOY0NIblJFRTZ6R3hI0gGsAUFVX3lxTE9mN3RoWk5NeW15NzgyVFR5RXpCMzMxQlFvZThqRlFZY1ZtUUJkOEdxUjM0TzE0bHdkczU3M09zajhTYlVkS1pmWHFVamRWY3N6TUlib29pNDhQY1F3ejRIZ21VMUJ3YmhfMDZfU0FYOFF3RXVFMkpxdjhiSm1Gdk5LWERGYlp5S3k4NXZvLVl0TjRYN1EzV1pSRjl6b3Q1ak5jQ0huUkVFNnpHeEg?oc=5",
+      "published": "2026-12-05T11:59:46+00:00"
+    },
+    {
+      "id": "trump-defends-his-foreign-policy-at-reagan-national-defense",
+      "lead": false,
+      "sector": "India & World",
+      "title": "Trump defends his foreign policy at Reagan National Defense Forum",
+      "dek": "",
+      "why": "",
+      "source": "San Luis Obispo Tribune",
+      "also": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnpHWUF4Wm42VGVNakRIejFBcFBSMVJ1TmZmVmFtWF92dl81S3lxYUtGbXBGQUtFejhCUWd6SUdBbDFaa3hIQVdGSjlUWkhzc1FwV3hZSjZaOWVGR3Z6Z01pcURNR0ZIOEMzM01rdk1hWVlIaW5TbHpHYkVuMkt4V3pjOXRkRWJZTjZPcnlHZG55bWlzaWU1R3ZfTXVYNmdLWFY0OEhhUUhYTnJMZHJlUDdBSlh1SGVuYzlqVGl4ZVR0MjQzMWVaU1d1bWF0QQ?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKX01ONHhnWkdWN3ZXRGtXUmFWc0RLcVloeEk0M09oM1hDeFhKT0lRVDd0UFU2V1FxcDNyQVRmaUdGaEhta1VWcDh0TXM3SWRrZVdRRXB5OEs2WDBNMjJBNVRFSHRBeExTX2ZjMFlTYVdRSzV4QXc?oc=5",
+      "published": "2026-12-05T16:57:00+00:00"
+    },
+    {
+      "id": "pm-modi-to-visit-thirupparakundram-today",
+      "lead": false,
+      "sector": "India & World",
+      "title": "PM Modi to visit Thirupparakundram today",
+      "dek": "The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill",
+      "why": "",
+      "source": "The Hindu National",
+      "also": [
+        {
+          "name": "India News Network",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYktCcTk5X0Vkanp6ZnhiZTJMR0tMOEVqeU1ZdkVoS25md3NpNG9MdFZxVW1XVDVKX1ZVWnp2SGU1OVVVRG5BZUFzQzJLQlc0ci15QXY4dGxtT1UxUTg0T3RMdlVobEZMejhXQmRuLXc1VkxkYTlNb3FsU0J2eGotV01wemJONWp6bXU1VzRFRkxxVlF1a09JMk1BWVBkbnBvX0JQcWdwdHR6dGItWThVOTctSlM3VUtTcEpBSQ?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://www.thehindu.com/news/cities/Madurai/prime-minister-narendra-modi-thiruparankundram-temple-madurai-bjp-december-6-2026/article71783082.ece",
+      "published": "2026-12-06T06:31:52+00:00"
+    },
+    {
+      "id": "he-left-home-at-15-for-iit-delhi-today-his-ai-startup-has-ra",
+      "lead": false,
+      "sector": "Startups",
+      "title": "He left home at 15 for IIT Delhi. Today, his AI startup has raised Rs 615 crore",
+      "dek": "",
+      "why": "",
+      "source": "India Today",
+      "also": [
+        {
+          "name": "https://ascendants.in/",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjZ6cHIweXJKU1docjFGSmlUeTR4OVc5VmpINlQtWTdTN0t6Y3Qta2pmWHo4SmE5RndxSVViZUprMVRtei11LXV5TkdRNUxlNF82WWxwSkJBSG1MTld5dE9vZmlUZXNma05sSFRaVmhYX3VYTWQxMU5KdmxzUVluaHRuRHdQVU5LclpZcDl1QQ?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORllDb1d1YnFSQTBzLWZJcVhmVmFLQmQ4QUxialNMb0dUMEM1MzRTM2h3X3prU2VabFA2ZXJtX2dHeVJiZ1FlNW41V0NiQVlPMFF0SW95NXNtdHU2Z3l6R0dEV3RhekRwZWpiZXZuU3pMZmptVEhGanNuTmJNYXF5UW1vVkcyMHZRSWtnNHJzNF84ZW55LU96V0ZfdFJET3dWQkhfUm1QLXpWLVpXRjY4N2k1Z2pRRWNrU0hrOW51ejlRV1NJV2xRRjc4TjkzM0JVdDBhYUVITlhEOEF4dkdtem02M2tNREswcnRFMVNiZzdOTXFELVHSAfsBQVVfeXFMTVB6RVFON0hQQkdxcDFXVDg0NWFsUUlTcmRraHhpQlNaRVoxRXJvNzRrVWtsbnN5T3B1QlJMb2tiQnBmeXhEZW5aWVFiVU9aMVZZeXAtdE5FdHNiaTgzb0JUYkotZzE2ZUZSV20xamZJMjNKZXRpU08yWVFHSjZRUGF2Y2M5RnZqbkQwV0ZBYktoTzM5TmM5RjlXMThRbGdqclljX1JZQWJKd2sxR1k1dk1kYUROWU0zXzZoUkdtejZ1ZDluME4zR2dOd1NUNmFXX0pZclhJQkl3M3pxaldnRlFLQXg5VzFVeC02TDEzeUFwdE1sWm01TWRiQjQ?oc=5",
+      "published": "2026-12-06T04:50:59+00:00"
+    },
+    {
+      "id": "tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-st",
+      "lead": false,
+      "sector": "Markets",
+      "title": "TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia | Target, stop-loss, Nifty, Bank Nifty outlook",
+      "dek": "Stock market prediction: Sumeet Bagadia of Choice Broking believes that Dalal Street bias is improving as the value picking lifted the key indices from the lower levels on Friday",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa3NQSnRyUVBfbGhJbnVmM2Y1NmswTHJMOFdETldzb1hFa09qSk50UFVRcEVWWm9uZmZqOXZ0Smh5blgxT1ZobmttUHNsY0xxZFR4R1p6X3BNdEJ0WmR5ZENnQV9ZS1hsQjJ0WTVkQXp2bFNzeUt3SE11SFlyNHMyS3l6bEhfVVFKdUJoNS1NdVRxWDBaVUtaNHpxMW1HaGdKT1dGV1lfTkVybDNmZ0w3U3M3OFUyQ2FqMGpVcjA1MEVZNTc3dXBqWUgtTmdvYXFocjJaM2VGTTdnMmFlWTJMX0QtOVM3ZnFiWFNrUXZGRk5Bd1hIUXFhVURzLW9QOGVORzA0eVJfY1NNNEI2NHfSAZMCQVVfeXFMTi0zSE14TVlHYk5wNGdPN2FrMWxlbVVrRWpTRHhfUzU5OWRKRndCbzZVSkFSN29WdkN6TmZLRGdlZVhIenJXOUFvUDc4TnR4dDQ4MWRQcUs2OHR2TkdhNWRVX2pmOXB4QXBrNjBpSVNfcnFHc090NF9ueU1TaTEwUy1qVzhpM2hnSXJiUms1VFpSYTN0VG9tNHZUZWFCSWNBNEFOblZuVll6b2ZTa2lVNkhRakxrV201VUtzcjliMWtMQ3RDeUVUX2ptam10U1pQVG1XM1Y3MFBjdDlPLVRHcTc3ZWZ3cmh4Y0dfU1IxS3VSUy12X2VPLXVDRmZ2azE3TmRPMkVxb05wUEYweWlNUUl5YWM?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html",
+      "published": "2026-12-05T11:57:36+00:00"
+    },
+    {
+      "id": "biowin-pharma-india-ltd-biowin-bo-seasonal-returns-chart-yah",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "BIOWIN PHARMA (INDIA) LTD. (BIOWIN.BO) Seasonal Returns Chart - Yahoo Finance",
+      "dek": "",
+      "why": "",
+      "source": "Yahoo! Finance Canada",
+      "also": [
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yQnFpdERSa1JPX0Y0bTlSZDlxR1kyWUl1TEt6SzdSOF9vMlhwSThfUnVjUFNrUnRJdVhRTU1ueldaWURMVk41VC0yeFppSDl2QkZlV0ZKLTJJVTRPek9NSWNEanNydXhza1VvUA?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrNmxaMEp2UTIyM3ZhZ1JQR1lEZGN4TzJ6aVFmY2NZWTY5ak1tcVZLcEdybjRHZmIyWWxidWY2Z3B5TU9YNVVONkZ6enRwdkNrUHNyNVRkZlFsVXd3OVhXaDIyZUN0blNH?oc=5",
+      "published": "2026-12-06T02:15:54+00:00"
+    },
+    {
+      "id": "cognition-raises-3-billion-at-78-billion-valuation-for-ai-co",
+      "lead": false,
+      "sector": "Startups",
+      "title": "Cognition raises $3 billion at $78 billion valuation for AI coding agents",
+      "dek": "",
+      "why": "",
+      "source": "Daily Voice Of Asia",
+      "also": [
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQS05eVJ4cElOUHZXcGV6b2VTUXR5NVFaSkVRamtBXzc3SlEzZnJPOTFra3FzbFhHTGI5TFJtUWFxTFBFdjNJbXVhUlVkS0ZKOFlXSnhLS1RHSnJOQngtczdEbnhKWG9OZi0xZnZUcnBOUTZkM3dYUzEtbUhZZnJWcTY0NnVnYk5ZRXlneEhIOVhVUGtJUXVfdzV5b1dmMUJXSDZvSWFtU1dUclJYTEpkUXNZY2tINWxPRVA4b21keVZFWUU5cnNqR0JkU0d5Tzd3UmVQVUdnaHfSAd4BQVVfeXFMTmJrRHJxekJpX3d1a1NOMjNSRU1WWGh1OVFGeXl6T0lySGgxb3BUbnkxRFBPWmNTVTM5NmtlN1A2N18yZjNocjFBVmxwdjhDVktSaU92OUdmV25kRG5WcGREbG1RaFdkbEFUZkc1amFhWnVUb1U1dEh4QmlGNXBhUGgtbHdnbm14QnY5V1NWSHJ2OG90eVZiY2J6QlU5eGxZSUVma3ZUcUlkQ1VGdllfbFNqSzFuWDAxSVJrd0UzdVB1b1NLZEV0QTItNzlLbllIVVpoS05HTE16UHhRNkxn?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHRiWldmbHVXT1pMc0ZTSzNYVk91b0RETjRDWXVrRENvLTB4V3lWaEJnMDlfV0lCblVHdkFRaHpOZ3VsTWloVEFQT2NWQzl4U1c4dmMtOTJPcW8zTjdHVjA5OGk1VTNuLTJDY19uMXF1clp5MEpwMkRydWRwZ19MWUFDWHNVQ0xmQ0t2QXZ2T2tGUzU4NjIxdW5CUDg5dk9MSmpleVozSVA?oc=5",
+      "published": "2026-12-05T22:58:58+00:00"
+    },
+    {
+      "id": "wall-street-s-big-change-from-dec-6-how-will-23-5-trading-wo",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Wall Street's big change from Dec 6! How will 23/5 trading work for 5 US exchanges? Check new market timings in India",
+      "dek": "Five US exchanges plan to launch 23/5 stock trading on December 6, giving investors access from Sunday evening to Friday evening, with a daily maintenance break.",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html",
+      "published": "2026-12-05T07:54:08+00:00"
+    },
+    {
+      "id": "ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hd",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss",
+      "dek": "Stock market prediction: Overall, outlook for the Indian stock market is positive, says Ganesh Dongre of Anand Rathi",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [],
+      "coverage": 1,
+      "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html",
+      "published": "2026-12-06T08:54:59+00:00"
+    },
+    {
+      "id": "aurobindo-pharma-nse-auropharma-why-did-it-incorporate-a-new",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "Aurobindo Pharma (NSE:AUROPHARMA): Why Did It Incorporate a New Subsidiary in Zambia?",
+      "dek": "",
+      "why": "",
+      "source": "Kalkine India",
+      "also": [
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmtFRHo3MmFBLWNoa3Y3NlF5dzdsenFCYzNCTVpvSVVSdjJ3SXpBZGhka3RZWkxnRUFBRlNLWjhMalVHcGZoSjV3LVR1N1Q2Vm42S2tRaE1PZkl6YUpJNUw4aGM2anVvV280UXVKQ1I3SlM3WDJzS21kem5WU1lNdWRJNDN0Ty1iU25BSFpPSVdlX1ZWOEZEUE9haWtnejFvLXE2SFhLSURFdU5qRmY2bDB1R2h3dVlWOHc?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOajVKT1NqXzZvay1kM052X1lqZWpyMElHbHdNSFV5RTE2M0xpLXN0VHY0TFRuWDRqcnNNaFphTDEzOEoxLUEtNXNOTmlEWmFmOTJTeFg1dFNkQVBGLUJpaWd6RWRqeWxSdERuSTB2bmxqdUVDN3ktZXVEVXVZaTFjNTI1RlJjUm1idmZEc2VVSkdhZnh2VGtlUmpqcTZDY0R1c1N0RHVmdEdwdWpLT0lqa3oxUlYyRHhxeDRLd3FsdDh0Uk9QZEMw?oc=5",
+      "published": "2026-12-05T17:32:00+00:00"
+    },
+    {
+      "id": "raymond-vs-azad-engineering-vs-ptc-industries-which-is-a-bet",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss",
+      "dek": "Raymond vs Azad Engineering vs PTC Industries: Raymonds' H-1FY27 income of ₹1,311 crore is more than Azad's and PTC's combined H-1 income in the financial year 2026-27",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [],
+      "coverage": 1,
+      "url": "https://www.livemint.com/market/stock-market-news/raymond-vs-azad-engineering-vs-ptc-industries-which-is-a-better-defence-stock-to-buy-experts-views-target-stoploss-11796544376332.html",
+      "published": "2026-12-06T08:28:36+00:00"
+    },
+    {
+      "id": "spicejet-s-q4-loss-widens-to-rs-705-crore-fundraise-to-put-a",
+      "lead": false,
+      "sector": "Markets",
+      "title": "SpiceJet's Q4 loss widens to Rs 705 crore; fundraise to put airline on 'stable footing', says MD Ajay Singh",
+      "dek": "SpiceJet has announced a standalone net loss of Rs 704.61 crore for the March quarter. The airline's revenue from operations also decreased significantly compared to the previous year's figures.",
+      "why": "",
+      "source": "ET Markets",
+      "also": [],
+      "coverage": 1,
+      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+      "published": "2026-12-06T07:51:41+00:00"
+    },
+    {
+      "id": "project-himank-marks-42nd-raising-day-in-leh-bags-10-nationa",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "Project Himank Marks 42nd Raising Day in Leh, Bags 10 National Awards for Infrastructure Excellence",
+      "dek": "",
+      "why": "",
+      "source": "Indian Masterminds",
+      "also": [
+        {
+          "name": "DD India",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWZMZmtXY2hTVW9CQ0ZjendJV1VSczREM3FIREluX3ZVcDFJTUhGWE1rV3lZQ2xqNFNXV21qYlBteWJzT3BQY1oyVnR6Yks0WmpIczNPSkozNEZPR2dseDBidWJVS19Bem0yclIyZjU2WlIwWHNhVDlKTGU0ZWw1aTJEV1ZrNzA?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDFkTDBwaHVSblFmUnl6TktRcnUwUVFVdjNKUHVsUk82WENjb1ZiU241eVppZGtfNzZJUTVUUmFYbnZJaGxsWEwzT25XbjNZOWZIQXJZSkJhX2NIb0VIeG9FWURudklHWURiR2pFTnBJenA2N1NGWEp6UmZIM3VPTWVOaHVMTE94LWNfSHJqQ0Uyb2Q1eFY1YUVYWVVLa0p2RVBBaWZlOUQ?oc=5",
+      "published": "2026-12-05T14:39:16+00:00"
+    },
+    {
+      "id": "india-s-steel-production-logs-4-pc-growth-to-13-7-million-to",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "India's steel production logs 4 pc growth to 13.7 million tonnes in November",
+      "dek": "",
+      "why": "",
+      "source": "IANS LIVE",
+      "also": [
+        {
+          "name": "Swarajya",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdEpkZU9lS1ZVQWFkZE5fRVQ4Q2wxcnVsRHFZLU1DQk5CSG05Y0pyWFExYXN5OGlXNGtaX3lrYzA0LWlvdmV4NjliUkViTmZKUU9jeHZlVHVGVmFWazl3VWxBTEZrbmc2VHV3OFYwRjhSNjd2MXRkSE4wQXZOSkZKbjlBNGFnOHo4VzJPaGg3SDl2dVh2WHNzWlpPVnVLdEpDZEpyY0ktV2xoLWFwZG9UTnY0aWQ5SmVEdTRqLWdSM0dGZlNmS3dRcVQtSklLa0l5TXgzQkFWaGpxbkxmazNoTV8xam9Ib2_SAfcBQVVfeXFMTTEzckF4NVRRRlZZNVdSUkNnUk5hME50cjZDbGdQVFpyZjcyX3d5eEJXNkFqOGxiS09nSW1VUjRpcVFDZFAwQmpzUnQ0QXlReEl4U2djWmptMlRFbEY4MlFqUDVEQTU5RHhzUzBYOE1TdWdwNS0wMzgxbTFzakJQMFBtWmp6dzBJaS1UREtZTDhhU1Nhc0tYckJRNFdKZTVqR3h2bENUR2ZPZkZCb3o1OWpZdW1SNHV6VGhLYkphTUpOZW1KdXotajNSX2NrazFKcTgtdFZ6ci0zLWxHUDdkeGc5UGhFWUtVdzRudkJScnpMUFdyTnFCVQ?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGdfSEU3cDR6ZjdxOW5OdmdQRjh2OWJiYzcySEZEcXlTYmFuR3pKVi1mQVE3aTdkeVhrYndLc2t0WDNRY01feV9NbGs0d01fSGYzYjVHN01kT1QwNGppVE9ISTJsOElFOVVHOUNRNkpSOUJlUHFaZ2JBclV2MWs0S09UMDhneEZ3REFHMWoyVDFxZHZhRTFOc1d2Tk9DR2FmVjZMLUJhc3g3ZVd6WjA4?oc=5",
+      "published": "2026-12-05T13:58:00+00:00"
+    },
+    {
+      "id": "india-hopes-to-resolve-bulk-scotch-import-issue-with-uk-soon",
+      "lead": false,
+      "sector": "Consumer",
+      "title": "India hopes to resolve bulk Scotch import issue with UK soon: Finance Minister Sitharaman",
+      "dek": "Finance Minister Sitharaman mentioned significant discussions with the UK regarding Scotch whisky exports and trade negotiations with the US.",
+      "why": "",
+      "source": "ET Consumer",
+      "also": [
+        {
+          "name": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQmk2RFV5ZGhrMEVBazUycVFub1dxMlhjaTVRRml4RnhDZVNoVFdDU3NyaUpkMXZyS1J1Zm1GZXN1Z2sxZ2NVU2dTRXhlV1NFWmt6LVVmOU1QbGdtS2ozVEhONnRENnB5Q2swNU1lczBkdTY3V2tCX2ZyMk9uS2w3YndkYmxQLWVfRVFWQ0VKeW9MQUptbFotZFNHUXh2MFB5U2VNcUxGZWdpY0xtWDJMSHpzVnUwUzZWQjA5anY4WmVXNl9JNDBid1dWSTNqNkcteDdr0gHYAUFVX3lxTE4zY0JkYnFFXzFpMDlCbGlFQkFyd0FWX0JqV3M2MVJnYTVXU3l2cm01UDFib1B3U0VfX2wxUkhNb1RzV3MwSzJZT05GbnhjOHhsUDFnallqeXJoZTNYSVFpSFFvR2pnSXFnQVhQREtHRkx6OFVNaXlWeXE1cnE1dlZRUGJWU3RzSFdpU2c0NzNTMXFNdzBtby1CSlk4UVpWemN2OTVJVmdySEJxbzF2Zm9vcTV2QmpsWUJPZTFNTHVXZm04UU5GLVpUSlo5X0poaDZkeVVOd196Ng?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://economictimes.indiatimes.com/industry/cons-products/liquor/india-hopes-to-resolve-bulk-scotch-import-issue-with-uk-soon-finance-minister-sitharaman/articleshow/136482097.cms",
+      "published": "2026-12-05T13:42:11+00:00"
+    },
+    {
+      "id": "strengthening-data-driven-infrastructure-governance",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "Strengthening Data-Driven Infrastructure Governance",
+      "dek": "PAIMANA: Strengthening Data-Driven Infrastructure Governance pib.gov.in",
+      "why": "",
+      "source": "pib.gov.in",
+      "also": [
+        {
+          "name": "www.pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xRkxXa2VldjN4bFRCZUpfbGYwcWpDTWdlZ2l4RVlIVzdkQ3ZTNXdEZzNBM0tZY1dvTjgyOGZ3S0Q2RGUzN3pqTlFlVElORV9jZnJkWjZJMEhvcWFiNDJXd3pWdUcyeVZ2WDNFRVA1Sy1qQUF6bUE?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4cFZYNDI1dnJmazBGenk4ZUtYMWZNNjBMWHpINlg2b2UzcWQ4QV9kNXpselpZTHVvN2NVU3ZLbHVJWDFyck41VEx0NjFHd21FTjltdzd3R2FUUzZDMXo1djdhaTVBVjhELWloenBqc0NoLXE2S09v?oc=5",
+      "published": "2026-12-05T09:02:46+00:00"
+    },
+    {
+      "id": "very-close-canada-upbeat-about-trade-deal-as-pm-modi-heads",
+      "lead": false,
+      "sector": "India & World",
+      "title": "'Very close': Canada upbeat about trade deal as PM Modi heads to Ottawa",
+      "dek": "",
+      "why": "",
+      "source": "The Times of India",
+      "also": [
+        {
+          "name": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kRjh5c08zRlJGQUphS1lJdnhfbF9YUldMbVhXenlDUjNIaUk3dW5PYkFJVTBVVnloZTQyczNuYmRib3VKQ05fY2dRd0F0ejBhT1RTWl9Mc09DQQ?oc=5"
+        }
+      ],
+      "coverage": 2,
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQMnpKbDVVanNrRWlIaUpwTWR5SU5KbWN5RWNMSDZpY3BRNmtmWXFaa2tFVjZ5TTVvUWlTaFpiT0w1bFA1WEdFS2NZZnRMbkkzcURuT3U0bE56bms4RU1KZFVfUlhPcmxYSFZ1R1BHdlhvbF9ZTEQ2ZlBHY1E2XzdEWTJQeTNwWDRxU2FrWW04MHA0bUhrTFdGMWtmbU9SeU9CRnVERlFOMVNMcFdVN0tJaVBYOGh0clpsMlc0dmlaYTdTNU5mTnBDU0ZQZzdMWk4tRUk0aTVaSWxVaXZiR2JfRVd4TzNXNFFDTU9QTXlpeEFzX0ozazFkNFU3Z250cTM3ZlViRzRrbU9MejhQeXdJeFNSMFZGUEd5WXR4a0pLU1E4VGs2NmMyVVZVTGJDRHPSAbQCQVVfeXFMTTNNQUc5MmY5UFZkRm53LXdZM1Z0N0dSdVgwcUNxNnZ2Q3RYaHhKM2d5UzU5ZTZDa0ROSEZrcDBWYTJ4S1hjbW9tcjNJd2xrWjVuMkdBYjgwVTZqUUpvelY3cVZWaTBKOVNKRjczY0hZQzdwd2s0VGRuZkRWa0twUmtUcjdXTUdzbEZDc1ZjQmw5dTYyQzdydUJTS0t5OEVINlVHdFB4amNEc20tVFpqdWpFLUNhV3FTc0VWUVlGeFd4MERyTnV5X3ByZWJRZmF1Vmg2cjhXazZGT0txOEJCOEFQcVotY2pvclVxdnhYZUF6WUtoS3g2T0xGRWNyX3hHYnVEVmlEa3IwWGlaeVVIRVZtWHY1eHdnejdBX2lmY285SW8tbXVHemJBaTBCWVJzX191cUQ?oc=5",
+      "published": "2026-12-05T19:17:00+00:00"
+    },
+    {
+      "id": "government-approves-registrar-examinations-controller-and-de",
+      "lead": false,
+      "sector": "India & World",
+      "title": "Government approves Registrar, Examinations Controller and Dean appointments to KTU",
+      "dek": "Shereef R.M. has been appointed the Registrar, Remesh Babu has been appointed the Controller of Examinations and Suneesh S.S. has been appointed the Dean (Academic)",
+      "why": "",
+      "source": "The Hindu National",
+      "also": [],
+      "coverage": 1,
+      "url": "https://www.thehindu.com/news/national/kerala/government-approves-registrar-examinations-controller-and-dean-appointments-to-ktu/article71783298.ece",
+      "published": "2026-12-06T08:39:26+00:00"
+    },
+    {
+      "id": "french-teen-allegedly-raped-by-hotel-worker-in-goa-zero-fir",
+      "lead": false,
+      "sector": "India & World",
+      "title": "French teen allegedly raped by hotel worker in Goa; zero FIR registered in Mangaluru",
+      "dek": "On November 30, while the family was staying at a hotel near Palolem beach, a kitchen worker who introduced himself as Rajeev Kapoor allegedly approached the girl and obtained her social media details",
+      "why": "",
+      "source": "The Hindu National",
+      "also": [],
+      "coverage": 1,
+      "url": "https://www.thehindu.com/news/national/goa/french-teen-allegedly-raped-by-hotel-worker-in-goa-zero-fir-registered-in-mangaluru/article71783367.ece",
+      "published": "2026-12-06T08:34:01+00:00"
+    },
+    {
+      "id": "padayaatra-mammootty-s-film-with-adoor-gopalakrishnan-gets",
+      "lead": false,
+      "sector": "India & World",
+      "title": "'Padayaatra': Mammootty's film with Adoor Gopalakrishnan gets a release date",
+      "dek": "The upcoming film marks Adoor's return to feature film direction after 10 years",
+      "why": "",
+      "source": "The Hindu National",
+      "also": [],
+      "coverage": 1,
+      "url": "https://www.thehindu.com/entertainment/movies/padayaatra-mammootty-adoor-gopalakrishnan-release-date/article71783366.ece",
+      "published": "2026-12-06T08:29:56+00:00"
+    },
+    {
+      "id": "noida-international-airport-eyes-international-operations-ea",
+      "lead": false,
+      "sector": "Consumer",
+      "title": "Noida International Airport eyes international operations early next year: Vice Chairman Christoph Schnellmann",
+      "dek": "Noida International Airport commenced commercial flight operations on June 15 and has expanded to 16 destinations. The airport is currently pursuing CAT-III certification to enhance operations during winter fog.",
+      "why": "",
+      "source": "ET Consumer",
+      "also": [],
+      "coverage": 1,
+      "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/noida-international-airport-eyes-international-operations-early-next-year-vice-chairman-christoph-schnellmann/articleshow/136496168.cms",
+      "published": "2026-12-06T08:23:04+00:00"
+    },
+    {
+      "id": "big-pharma-s-consumer-health-exits-a-strategic-mistake-says",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "Big pharma's consumer health exits a \"strategic mistake\", says Bayer's Triana",
+      "dek": "",
+      "why": "",
+      "source": "Fortune India",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeXR2Q0NVM0pfOUt1b2FpNlhwVkgtRW1UX0E4Y2VXa2I1R21nVFppSTdBbTF0QWd5STY4WEtSelpJLVJsT2pGZF9wSnJ5X2EzVHNldjZHWTlyVmRUTHlKRGZkLS1HNW1YbllkdjBXYVo5X3Q5d2VUTWZ2b2pBbElUbXV3eVFlOGk4VFFZejVyWkM5X2Y2bXJrV1Z4eTVSTVlkS1hDUkdKQjQ5VEdqaTUyZ1dHTkxwVXBrRXQzeHRoMNIBzAFBVV95cUxQaHVTeXVrTDhGbVFibWkwb0tFY1FPQ09lUDJ2b0RGVWl3YWJiYTdLNmZmd19IRkZFaVZ0ZVVIZ19sRXd2SGo3S2J3N0V1MDdHRnlKOW42R2FUTHZsUE1XTXpQeDZnSjhUTnFzc1JKMWQydEE3c0t6d1otalpMYkdRVWVqdllGMDZ5QzZEOE56ZFBBQk5GY2VTMHV1ck55cTloTVJDd0tMd1lfMXNrSmpUdnBWblpxYTBNMlllc2xZekYzLW9QV1VrQjBKVnA?oc=5",
+      "published": "2026-12-06T07:34:36+00:00"
+    },
+    {
+      "id": "experts-call-for-integrated-approach-to-child-health-rights",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "Experts call for integrated approach to child health, rights, protection",
+      "dek": "",
+      "why": "",
+      "source": "Business Standard",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON2VaeUlsYWd6WlVaWmZZQ1pvbVFhRjY2dERMc0VPT1VNVE5IUk1laERDd202ZW5vYkFaWGNJVTVJWnUtZjBWa3lkSVBTTEVjZ2otRkF0clZZRG81SE9IUEtXTEFaYUZFNzRkNjI0ZXRrV0o1ckVuNWVIRUtBU25ESWxKR1Z2MUJSeHlTR251UUx4LXJNY09sN2Y4aUZNRGttR2dlNDU1NEJudjBWVmFCVWRRbVAyUnFGQm0tR3ZjY2x1UWk2UWp3MEdyOA?oc=5",
+      "published": "2026-12-06T06:49:45+00:00"
+    },
+    {
+      "id": "india-inks-23-000-crore-deals-with-uk-germany-in-auto-and-ph",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "India inks ₹23,000 crore deals with UK, Germany in auto and pharma sectors",
+      "dek": "",
+      "why": "",
+      "source": "ET Manufacturing",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbTZITERBZk1Fc1REeDJUbTd4V05rcy1aTHcxaV9QeFRrdHhkRW81cHJURmh4SnBPNWpkR3ZKZEZ3ZjdqZFRLcDd1TTZiNTRLRllRSTlMd1dnUl9LWE54T1VySUNBWl9tdHpmMU9rdWhXV3RkR1Y2WWFtb0hUdkN1VUZMU0lPemNwSXdkeEYyY2lLOTdOSVFGTEZIUUFjODMxMmVPRHV0ZVRCS3NLS1ZuY0NNQzlLSE9HNFFWMjJvZmhrUTFrZXkwZDBKSHotdkE4ZmhfWHktbE40cFVLanFV0gHkAUFVX3lxTE5qaTZTSjNBYkxDNGdoaUZpcDRjODZaSUFHRjNqY1lwU1hRWTJMSXl5QkdaajBVY2dVWHBlZ0FpR0REeld4UGl4ZmNPd0N2bnRjY3o3RXFNOXI3dzRnU3plQVc4UWxEcWcxZzFCRnV2RmVIWUxwYnA2Z0lOQkRJRXUtZnhSbF9MRDBOUGhNRTloTUZCRXhVR0dqdGdzQllMX1FFeTJ5ZzdiYzdOa2RwOVFRTUxEdnZ4V3N2V0dZS0xfQVZJOTFNZ2FtcmRRdXRpYkZONjZoYk1XUHozTzRod3FOV3RXYQ?oc=5",
+      "published": "2026-12-06T06:39:34+00:00"
+    },
+    {
+      "id": "teen-s-500k-missile-startup",
+      "lead": false,
+      "sector": "Startups",
+      "title": "Teen's $500K Missile Startup",
+      "dek": "Polemos Industries: Teen's $500K Missile Startup shattered.io",
+      "why": "",
+      "source": "shattered.io",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3RBenowWU1STi1LMmdmdjBQeUFOdDhKT2JYWjNDWTh3S0dSdjJ6SnBVRFNMaFo3Ynctc3N2aVlUc2pkSVJJdTBvNWZpWkZjekZyZUJKSU5SUEFXQXZLTlhBMk1ianJGUWk0aElnYTlUU1hOZkg0WDVGV0s4VjczMnRIb3NZOHQ3V3J6dXdBckpzMnVTQmV5Y3Frdw?oc=5",
+      "published": "2026-12-06T06:04:06+00:00"
+    },
+    {
+      "id": "ab-pm-jay-achieves-historic-milestone-of-50-crore-ayushman-c",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage",
+      "dek": "",
+      "why": "",
+      "source": "www.pib.gov.in",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XU0NtWUc3RFN1cGdxTGtoNjhTU2h0czVkWER6U1dwaWs4c0FsNmJVTVpkemRGS1dxbkhQeDdaQXk0c3U3Qy1NaEFkVmk1OHM1NXljNEZDaktRMnVHYWdERTdZemNnd1RQ?oc=5",
+      "published": "2026-12-06T05:18:00+00:00"
+    },
+    {
+      "id": "wowtale-global-weekly-7-cognition-hits-78b-baseten-raises-3",
+      "lead": false,
+      "sector": "Startups",
+      "title": "[WOWTALE Global Weekly #7] Cognition Hits $78B, Baseten Raises $3B, and a $1.2B Seed Bets on Automated Research",
+      "dek": "",
+      "why": "",
+      "source": "Wowtale",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRmtNMjRQUmVEUUtKMVBKb1hoNFAwVGVidzBzU1NqYkNIbXh4TFR3YUZ4QmpDZHBiWnBycjZ6OW5ocFdacFpaeU5RYmN4dS1fTDN3?oc=5",
+      "published": "2026-12-06T04:47:43+00:00"
+    },
+    {
+      "id": "crude-oil-prices-may-fall-to-70-barrel-in-2027-as-external-c",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "Crude oil prices may fall to $70/barrel in 2027 as external conditions improve: SBI Report",
+      "dek": "",
+      "why": "",
+      "source": "DD News",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5",
+      "published": "2026-12-06T04:07:51+00:00"
+    },
+    {
+      "id": "cbic-digitises-customs-warehousing-from-january-1-sets-stage",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "CBIC digitises customs warehousing from January 1, sets stage for major trade facilitation reform",
+      "dek": "",
+      "why": "",
+      "source": "ET Government",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUTBPaVNoNEMweVlxRE80QXFNZGhtQzgzTy1Oa0FjTTNqdElNazV0akVsOGc5V0tpYlp2dWtBUklqcUc3ZURnVVIzMUNkVTJFUzcyMXpfVER6TUQyT09wTm12ZnA5c3FVaVk3aFQ0UTJnRUxKQVM2MDJJUk8yOXBSS0M0RWlaOXVia0RTeml3Q0IzYlBMXzZZb2NDc0Y2VXJEME83VF9LQk4zMHJlVnoxZDlLcGFZbkNUaWpVODRkcERZSzhoQUl0YXVabHJfbGVheFRucG1EbXNkT2ZqRFQ0X0NCeVhrWkRoNHFLbW5nSkdzOHhpdXVrZ3ltZS1yd1EydGlF0gGIAkFVX3lxTE55Um84NV9YWmxELThmXzV1Zk1KYndPZzJYUnpPSkxod1FkUGVpbzFpMHYzaV9ud1ZqU1pLRTlOTVF0dEtETGRXNnVLeXV2TmJqWVFtV3JJXzZnd0FWY0lJN1dNNGdFMXhHQVg5Y2dQN3hBcFhqOS1KOGJBWll1X1FoMDhDNEllc2d2NFlTRXhzSmNRQ0o0MDBBcjRoMmNYeTFpNXNWdUljQ1hGYWtaX2R4OTNBNXFrRl9hWFZ1UXdrRm9nTkg1TU1sTGdvQ0tiVGtsa0lNU1V0ZWFXNi1laWtkVWpFbGFlYl8wUzk4ZzJqTzdFTGJqQ2EwR19kTU5DZlQ0clNaeHNHLQ?oc=5",
+      "published": "2026-12-06T03:17:26+00:00"
+    },
+    {
+      "id": "north-east-patient-safety-conclave-2026-highlights-global-an",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "North East Patient Safety Conclave 2026 Highlights Global and Regional Healthcare Insights - The Sentinel - of this Land, for its People",
+      "dek": "",
+      "why": "",
+      "source": "The Sentinel - of this Land, for its People",
+      "also": [],
+      "coverage": 1,
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPc1hFZ3o5eXYydmp2SjJUMDdhclYxaUNLOFFka1JSeURrdWpKQzJuNnlIM3JGSW1mZTRCVVZocjREc3R5b0dNQ2pBTjZ5X2U5NTg5WFdNeFBlVUFadG5NRlNxdkk3TE9hVmotcDFfMTRqem1KRkVxMnhwV1hmT3M2ZDhMZ0Nrang2VGY0UFctNFBva25KRU5VMTlRXzBXTDBtUXpTU1kwZEdLRVIxMlJCblhfTXp5VVJEVnVGd1hNWXRycW5SRGQyWDdKbEFUb1ZUanB0dG1VV2lJRlUzbXlrRERRckk2QdIB5gFBVV95cUxPc1hFZ3o5eXYydmp2SjJUMDdhclYxaUNLOFFka1JSeURrdWpKQzJuNnlIM3JGSW1mZTRCVVZocjREc3R5b0dNQ2pBTjZ5X2U5NTg5WFdNeFBlVUFadG5NRlNxdkk3TE9hVmotcDFfMTRqem1KRkVxMnhwV1hmT3M2ZDhMZ0Nrang2VGY0UFctNFBva25KRU5VMTlRXzBXTDBtUXpTU1kwZEdLRVIxMlJCblhfTXp5VVJEVnVGd1hNWXRycW5SRGQyWDdKbEFUb1ZUanB0dG1VV2lJRlUzbXlrRERRckk2QQ?oc=5",
+      "published": "2026-12-06T02:54:50+00:00"
+    }
+  ]
+}
