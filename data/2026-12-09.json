@@ -1,0 +1,1302 @@
+{
+  "date": "2026-12-09",
+  "dateLabel": "Wednesday, 9 December 2026",
+  "builtAt": "2026-12-09T18:30:49.204394+05:30",
+  "standfirst": "45 stories across 10 sectors · consolidated from 208 reports of 955 collected",
+  "sectors": [
+    "Auto",
+    "Banking",
+    "Deals & IPOs",
+    "Energy & Industrials",
+    "IT & AI",
+    "India & World",
+    "Macro",
+    "Markets",
+    "Pharma & Healthcare",
+    "Startups"
+  ],
+  "stories": [
+    {
+      "id": "carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo",
+      "lead": true,
+      "sector": "Deals & IPOs",
+      "title": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO",
+      "dek": "",
+      "why": "",
+      "source": "Bloomberg.com",
+      "also": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUR4RDNyWHJJNmFKUnVJMVJZdFFoLUxXcVJwdFAzem9hRmtrbnBqZ25KUG9vYmEtbFZHT1V3SnJHT05xT0FhVEpQWkFwQVBDSVJ2LXJ0X3ZOUnEzYVM1N1Fpa0NlYjlKYk9kcURHUlVpT1NSa0RrVTNDbWJLUG0wWGhoeDFETERfRnZFcnZrUXBJMVJuV05XNUp4MHFwRXZNZFNjdDRycEZDOGV1TXN3WlcyQkVvcDhzbGc4dWdQR0VqdWdQRUFDd3UzUk84OVXSAdQBQVVfeXFMT1YwWUxPMkVnZEttd1FTZDk4enFHQ1FKb2d2VDJXMVVLVXh5bW9DNEl5QXNfOS1XTmxXakJjY1R6QkxYRFplbnJRQmQzNUZqRVV4T2RSY3d5dmZYRkVXaVh4Y1RaZnRqY0FxaThDd01ILURLZkswbTM3cHFMMzV3Wk1oYk9lVXlGcndZQmxBeU8wYkUySjhMNW5ROEd3bk13U3pNX2VNeFJfTmFReEVzeTFpUFdxRzNNYUpnXzJHeTNJb0dGdERKQXQ4Rl83RFZ1X3pJeVM?oc=5"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYll3X0RhcUNrSWRJZ2lvUmF6Yk9GWWxwdUJNdUlBWkdQMGhZQkhFbkNoVHNfWm5Gd3RPYTN6dkFKNkpRNG9JNWJ2cXVqazV0M0pXby10SC10eTJVNGhDRnNiZFhHRlBydE9UUHVuSlo4SHFLckVGOW9EU3k4dFhyS0pDS2l2RF9WWWM5N3VnWUpheURwOXZjaXRWMEZmZENTTGQ1WXZQTU1mVHl4MnZOa25IcERzdnY0Y2hIY3NQcjlpV1RocDJ3emFPOA?oc=5"
+        },
+        {
+          "name": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlBQUUk1MnhPVEluTTRVZnltdW5DOG1IeTFES2RaRW04OVhIWFprbnhSa0RpcDNIUUVrRDMzc2tHVWZGWFliSjhCOGQxbDNralR5a2tSdHVuQkZMblZIaExKMWplRmtsSHUxVWRCbEpZUUcwTlNUU2s5b1EwQ0RQc3pwNTRCeXZLd0sxUVZ1d0dnQ0FsdWJrdXlJTURPWDFGdzc0SDJNN3ZFcVhNT1VCWS1EcHZLcnpUS1lYeGVKOFo?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcU8wZG1MdDB6bHpXMkxqQzNReGlXME5jQ3g3enp5Tm92aDhTYzhrVGxCT3BqU0tiZWN2TXd2aWVabmcyUmtlVkp1eTVDMzJzeF9kaWE1QVFoeFFPb3kwQlk2Z2VBaFMxNTNGeE1GbTMyS1dOcVZ5bC1ZaWZSQmIwZkx5c3VWZXZxTFR2U3NfX3hfVkxZV29FVG1vRlpDbzU0d1NxM1VNOUYyWFNVa1l1a08zZk82eGRqR0tIaDdFU3NJWXJQNFdOYVB0QzdhN3U1NDAyb2NhX1VqOFZPSFE?oc=5"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWmFuUEFtT1JJRzVuNFpnazVWWTRyUnRoMDI2SWFoS3FKNnJkQXVjRF9XeXR5WjdyNS1BWkQ5UW80ZmlaTUwyM0V4bFgyTk1DSlVna25HdHpoS2U3RTg3OGRBcXl3VGZLNHRxUXJaOXZTSnBDT1haaTBzTVFXTDBOZFplcnBfanJvellwaklCLXgwRjVURDlWam5lS3pHNjEzcG5xYmdVb0c2RnBDNWltdWo4RjJBc0JiNlhFYmdjS045WmpGT2Z2RFYxekFySFFGSlZBdHNLTWUxUlY5TjE5ZGZsbVBTUW8?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1JyRVlKdG9PeTNUdkRDN1hXSmNSQk1ESm55ZkpLWmxpTThjMG5INTZsZmV0TVVPa2Q3MkQ0WEVTTEh3QVE1QUxWMzM1dEV3d2RLMVRzUUZIR3d5NzJhalJTenRWaVIwV28wU25HWEptTDNxcUR0RW1CQnJBclRBTUpJeTNNdTVpR0lIOHdueG5QenY5STA2SWRDbXVxdTN4aDQyZ0d5eUhCUzR6dUZTaw?oc=5",
+      "published": "2026-12-09T07:33:00+00:00"
+    },
+    {
+      "id": "anthropic-prohibits-use-of-claude-to-break-encryption",
+      "lead": true,
+      "sector": "IT & AI",
+      "title": "Anthropic prohibits use of Claude to break encryption",
+      "dek": "Leading artificial intelligence (AI) lab Anthropic on Tuesday updated its policies to prohibit the use of its model, Claude, for breaking encryption amid growing concerns about vulnerabilities in current cyber security standards.",
+      "why": "",
+      "source": "ET Tech",
+      "also": [
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5"
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSXk0ZkRER25xNkpXR2NrakZLU2JMajNxQjlKR0Z6d0JibjdnQ0VUckFGQU9DUzJ6Z1UzTWZQNy1vaXMyZjduNUNvLTFrd2xCVFZkNWZZYTctcC1MLTdfQUVNWGZPWlJvQndRTld1Wm1QWkRHUThZZnZIOHVkYlVwSmR4X2x4MUtZRkxnWnhQUGQzMmZLck56bDZ0VWJlWTlqdEVnRENNUnVuV0hMZ0YwU3pVWDZId21hSFZJd2V0WUluXzFLVF9MTHlaZUZSWFJzdWRtMFY0R3IybzNZUElzTXI2ZFQyaDVnUWlDbzFEY2pYY01CVmtZSExqdEtLZ9IBgwJBVV95cUxQMm9faTdUa0hOUTlFVlhRa1p6RFVHbkNVSUtvZnBCX0EzdnAxWWVCdk5FTnpJbFdITE9CT3Q1bnJQekdOUGttazhxcHlXOGdrVE84OXNDTGF6U2ZiZ0ViWi1NalNERnVEYUdBcVZzd25zbl8xYWJxaDJ4MFhaWjQtZ0lQT3VlcUJ1VHMzS01raDR2b3NrQVF0OURYOEl0ZGVoUEx2VG5BeXVHWElKNjhtSmcwSC1LN3Q2X01UWjlmSW5kN2pzdmdzTUR5c0ZxNU1VeHBnZW1faWdHY1Q4ZnBQUjBGbVVKemFpc3oybEJWWWIwd2k1aDc4elNmdjJsNDN5Vy1R?oc=5"
+        },
+        {
+          "name": "Indian Television Dot Com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXhCelJqOEI4UDZubmkwcWwtOXVKVEoxQTI4QUNiVXJ6VXJDa3lxci0xMXloaTdYbUpKaWd1bEZEUU9mME9Wekd4YTB6QU5HZnNlRkhvajUyNWVUVEctZm5xcGppaEQwSFhtd1p3OXFucE0xV0xwWVE1U3FOVzRuOWpmbnpQU0Q2MGZOSGVndVNtcWQxY2M3Sk5oRmx3cXR0eXVpNXh3?oc=5"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2l5QVBfSnlYSE9qdWpJVGhscllCMTN6UUxvU2lRTzhJeTQ0Y1JqbGxNSU1kZFFsNzNBaDYxNEZEZTEzQVRrNGphVDNRWGlTS29ZeE9MUG9JOGV6dEdqN003d2tjVmRtRFFhTDhja2FidFpGYThGT3B0dlZ1eGY5UzNldGxOU3B0?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-prohibits-use-of-claude-to-break-encryption/articleshow/136577790.cms",
+      "published": "2026-12-09T02:16:47+00:00"
+    },
+    {
+      "id": "gorilla-technology-reportedly-seeks-1-7b-for-nvidia-chips-in",
+      "lead": true,
+      "sector": "Energy & Industrials",
+      "title": "Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
+      "dek": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout TradingView",
+      "why": "",
+      "source": "TradingView",
+      "also": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVCeFZ4cC1SNzF5VmdQdTg2QVFtTWI4bDlhb1FGSzF4V2QwWEROWFJhTl9OaXMxVXZ3NHp1UU5hUFFnWHByUXM4cWttVnJ3V3F4Yl96elVZbFg3TVNVRm1nU2t4cll6WDZnS2VIcF9pczFadUhTdDZIOWpmWHA3Rlg4WkJGZ2tocGFGd0Q1YVB4S0xuakZvX2hXSUhvVFZiSm9zdWpLbTN3cDR6dUNWazBR?oc=5"
+        },
+        {
+          "name": "PRESS Insider",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQODM2LUNFS0NyTndDenVsRmZidHpHSjRyYXVBdFMzYU9Yd0htcHZDelc5UjFweGJRbDRMS0lEMEZQRjhOb19zVE1KUmQ1Z1d1ZnUyVldRZlBGV0RaMGpER1NIVVdILUtHLVBtTEZCbGxLeUVOZ1JiSzhOQXNiZk43SU9yaVktSERocENROEpjTGMweWN4Z1d0WEZxdktLYVVleWc?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdDQ1QTFwTlU5TjFXNzlSUUpHU2hMZlVIZ084SF80UkVhM05vYnowWmRNWFhSUkpZTW8zWThCQTV6bEdBTXJmOExYSmlPZ1RkYlJMVmxxY1BvOTVlbWFiNWxKZG5UVG9sUVU0NWpqY2pBbFpwWm03WmxXNkg5S1VOQVNESUpnYXRSdkdjOW9zX2lJRVZsRmJlZnBtUVF4Wk9jNVJEMmNWS2FBMEJRS3RwUWEtU2k3R3hnZF9zODFCdlNrSV8xNUNib2xrRDVDM2hIakl1aHpndXp0Z1YzeXJ1c0t6c2ppNzM3dHJTMXJqeEF0QmY4cUHSAfYBQVVfeXFMTXQ0NUExcE5VOU4xVzc5UlFKR1NoTGZVSGdPOEhfNFJFYTNOb2J6MFpkTVhYUlJKWU1vM1k4QkE1emxHQU1yZjhMWEppT2dUZGJSTFZscWNQbzk1ZW1hYjVsSmRuVFRvbFFVNDVqamNqQWxacFptN1psVzZIOUtVTkFTRElKZ2F0UnZHYzlvc19pSUVWbEZiZWZwbVFReFpPYzVSRDJjVkthQTBCUUt0cFFhLVNpN0d4Z2RfczgxQnZTa0lfMTVDYm9sa0Q1QzNoSGpJdWh6Z3V6dGdWM3lydXNLenNqaTczN3RyUzFyanhBdEJmOHFB?oc=5"
+        },
+        {
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHpVdXlBUHBPOVF2QmhxX1l2U21Pc291eGNZY0VGUG1DajhjRzZlUDJJN29QM05UNElEQ2pIZmJzUU1xTVMzZGJfSFhGaUF2Y0pha09TX3I2Z19pT1hoeFdINWtsRUNad0F5dUdwN0RQcUhPekxkUDZaWWhheHp4dzVaNnJtczFfdWw0MHdyQzNOd2dvR0ZjYXk3clNvRTRyLW40NzdaYw?oc=5"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdTJYd1N5ME5HUlZuRlpDV1U1SnktbTBlQVZBZkx4T0FsVUY1cVNLX0NqZ1lqa2lnd1EyRnFlQjBmdm9FZldwRGo2aF94UW5ULUFJSHROM3pPS3RZcFpkZGxXU1liU0hoOElpdE1FS3JCdVgxUTJMV1RDOXh1YjBGOTJQbHFxMDkyYXNRcHloa2ZUSGVsVGdHdE9KUzBTdmZob2M4NE1veXNFa3lEZnNQYkpMMU94YTl2cy1fTU9GZUp0eVRnUFlOT2NUWEJFTGhfTWhpdDFB?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdUpTdWZBQ2stdEN5bWhfQ0JTNXY1Tlk0aEJPbkw4Mjl2YVZRalFsLWNVeTNhbGRFR3paOEJ1REJEbUdfQlZDTndpei1jWDIwSjNPbEhnSV9DczBrY1hTekhhLVM0aS1JMHQ1LVNvSkh2OWhzc2NVUjEyV0ltU2NEc05haEVOR1JIbWVtYlltSmJ2ejVDb2JnREk2QTk3YjVDOGM2RUgxRmVXM0MwMTFFd2pMbEx6MGdINndWYkY3eWNLOVVmZC1XNG1pVU5yVTJGTVdIQkVLYzBOdDV1WDZNNHZBZ1NKZVpXQzZZ?oc=5",
+      "published": "2026-12-09T05:53:04+00:00"
+    },
+    {
+      "id": "india-seeks-canada-investment-pledge-in-return-for-market-ac",
+      "lead": false,
+      "sector": "India & World",
+      "title": "India seeks Canada investment pledge in return for market access in trade deal, says envoy",
+      "dek": "A deal would mark the latest step in Prime Minister Mark Carney's push to diversify trade away from the United ‌States after U.S. President Donald Trump's tariffs hit key Canadian sectors and cut exports to Canada's biggest trading ‌partner",
+      "why": "",
+      "source": "The Hindu National",
+      "also": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTU1XOEg4MFQ3QkszV2htZkZkM0kzQzN3OTVCRzEtSG91X051dERFMjE3aU5OUGstQ2lLMVZyUU10VHZqVGluU3Y1RlVkSDVETVlLZ0phNWIySnlCWDhtWDZRUWF1YU9GUTM3bndTMlV6U2E5R0kzOWYwUXM5aFl3TDQ2RHBNRlNQUm95dWR3bm5wOE93dEx1OEtrS1hQX2NBQ0c0UGNuTEluRGpWQ054VldoSGZYN0xFUUpKNnJJYUM5Yjd1U29sZndGREZQaExxeE1LdVFR0gHbAUFVX3lxTFBCMlFuNTBSQVcwbFdqUG91VDZuRjk5RGRKbmhCbnpLN0pSV1NFXzRUalNZMGhiRE5MWXVXZUxnUzFGajhUQ3NFaS1kcU9yZTdjZ3hudDRnQkNsRm1EUVR3djI4eWtFMnF0Wms2ZHdkNDdXWlVTcllYR0dhR2pqQVF2cHRRVXdGejhjZjBzMGxqRWxrUlowSnJERkpySVdEWFBZMGJKTkxBanBUem81aWFTYm9PemoxYXhQdFhCYTZKM1hxNGN6MGcxenZRVmJiaUdkQlJwWlZjM0JTaw?oc=5"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDFHR0dsTk1tQktLb3huUk80a2dodmg4NjlIbzhaNFdkZEFqb0RYVmFXYmdSY1hyNzdvM0ZyMk52Nlh0Wk1UQ0FyZWRGUU1idDZrMXBRcThWX0dDSDdpS3FNbEMwMm1aN0QyZmtaZUZWVE9PN3lfT0pqcUY1dVNMVmRKMkx4TVltRjdyVnRCWFFqUWJaczRuTXdOdTQ0Q2NZ?oc=5"
+        },
+        {
+          "name": "ET Government",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWJfZDdtMGFXV2RzZVJMT2pXb0JTUmhLU2RacVRWTTFrdGJpV0dZVVJaN3lyVG5DUU9PeUZuSTkyTlFzejZqX1pBazlVTGpQZWdhRjROYmJNNWo5Z00zREZtUVdXSXBzYUJXZ3l2b1FKV25RQl8wbE1sSjFYeGhraGFNX21qb3VubkhOY3JZOTdLSEVJWGVPZk1jWWd5MkFobldMSHhqNjJiV1k5VjY2VXU4RmdwXzZTNl9XbGR1MWNndktkbHY5QXNQb3gxY0I4ZUdncnFVQkl6dk91X3RR0gHkAUFVX3lxTE5ORXRwTTJRa2pNNU9kckU0aWZBczRodk8zZ0ZHeTFXSUp2Yk1Ga1FGNFh5akpGaUNLQks3eVFaeHJ6NXQ1UUdBWWplTXFGWWpQYTFmSExrc2plamZUTjB1N25RNkF3WnEzRzJRWkhuUFdGcGJ1eGFIb2NRVmZ4QWZpTVNQcWdNWlB3a0dfZGR4UEd6a3BURHYzYnl4QVJRXzhCVkZ2WVlmWFMydFRFTGF3MUlhS1ZMOGNFZHpuLTdLSEI4UkdUVGRFZVlBa2dNWnRyWWJwZkZic3R6cDVWd2RFTThxRA?oc=5"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXpiYnZFM2o4NXB2VHNadW1VLUoyWFA4WFhyMEM3aHoycFpKWjU0VTgyUHhpWGN5ck9BcmhlSHZwSzRuTlFXcG9ENUVRV2FKX3lMb1dod0wzajhZMm9oVk9LLXZCX2RLN3V0V0M4UTJaelZVX1dOLXppeEhuenF4WFZ4X3Z1c0Z2REJkNDdhcDY2MXZnMnZjZTJYMlpuR2FkaXBPN2llbGcxSTdXUEJNdUNGZDM5TDFmVllwamloZ2J5dkJwZDNZ0gHPAUFVX3lxTE1Cam9OanAwN2FucXBFZWNHT2R6alVEMU1Ba19pMDN2SzN2OVRBdVZJY1NGdlVKcXFpUFBITVg2TjhZNDJ4dHI2dHhIM0htb25TOWQzRjRyTkNSY3NxYkp2cGZoTEhpUUVZazkyb0p2U0xoaUlKdEF2anJtTjRYYVBUYjM4dWU0d000cWt6ZkUwYlA2czg2SlNIc3RQdHo3emhRYTFFUHYzWTBqdTE2a2RFdGtLelhqVTdSTE5GbkJ2dVRiR3NIaXNINHU4UG4wNA?oc=5"
+        },
+        {
+          "name": "Nagaland Post",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFpUaVN3Q1pERWlPcXZ3UHNNUUp3eGVvdzFpMDVtSDZzSEp6Zk4yTTE2c2RnbTlwWDJkeV9tckoxOTF3bEY2cXIxTGJ1NUdfTnhHbHZMOU91UmtBNWpiQWJCX2FKeUF2MzVRVTQwbVNwYVlxbjdSTXlsTHFWMGpEekRzSlZZdTBIX0ItMlRTX05EVW8?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://www.thehindu.com/news/national/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-says-envoy/article71794391.ece",
+      "published": "2026-12-09T11:49:51+00:00"
+    },
+    {
+      "id": "anthropic-bans-the-use-of-claude-to-break-encryption",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "Anthropic bans the use of Claude to break encryption",
+      "dek": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption Euronews.com",
+      "why": "",
+      "source": "Euronews.com",
+      "also": [
+        {
+          "name": "Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZDNPNTNRZ0pJMnRaLWE3amlrdTRydnMzTGM5aGJjT3pXZGVkMFB2UDQ0NFZndmdSQ3otMXNsbFQ0NXlPOW1zTDVlYlc2cFQzcWM1V2RGX1h0enRLYkFGZElJdzNCZlBSN0x6aGttUmhVTkNNZnRlUWY1MG5BcGVrQThVWVAtbnlRS01XeDlIbVFkbkxMZHN0VVlTcVoyRTItcHlGZllycEhhUVBxOHdwMW4ydjYwMVdYMU83T0RuMW0?oc=5"
+        },
+        {
+          "name": "Mezha",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Wb2p5cDZwV0JzRW1iYnpJNkR4Y3dtVlVnaXhlenpyb2tjRGxhR0ozR05qQU5KYzRmbWI1WXlBSU82eFBHdDBkNFdxUHFvNDJCTWpBazh6M25vUlRJX3RDcE5jb0NUT2RNd3lpQ2haYjc4TmhUS0dfaNIBfkFVX3lxTFB0Nl9vX2ZjNFY0SkpFZHNPbXMwZzh0cHZsSm1paThiaDdZVXM5SEJkV3FJdk5kSGJGVjM1SmZTQ1hyZnh0Zk5Fd0ZjQUgweThqQm0zUnhER0ZYTDBOTmNlUktYb3VsNlVWRzJjMElHM3I3VGNFQ1lzNHoyeTR1QQ?oc=5"
+        },
+        {
+          "name": "PRESS Insider",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWmFDc3JLUW1YSVo5RTY1MjFXTUVUY0NnSjZWdzczV1BMU1ZCTWhIMjN0Sk9UNWRTQ3FQbU0yMkdrWVRGclFDc0JQdnZZSURoWC1ZNXR2cVEzUlM3d2xpTlJ3dXNtZjQ1YW41MmoteDRnWjA5VkFkcmdBNFFrT2sxbnpnUlVBT0hrbE9CU3dyTjRqYWRsUTNLanV3Wk1tOXlzajA4?oc=5"
+        },
+        {
+          "name": "Public TV English",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkdUOVRxdDdZdW5tSW1fNGJ2MFJrVVc4NUVPNW1XWTVOcHJZY1U5ZHZmdHVpSkJyVHJnNkxUVDZDVmVnUVFfRnRpWi1ELWMyQXBxVUFZaWZlZlhzSzRxNEJJajkyOVZDZ0lQUlpxQjE3SllXYzJIZ2J4bDZyMG1nVTZJd1lrejNDNW1TWjRCem93VmVoQVA0MFdTODB2VTBzb1JOTndXMm1icEE?oc=5"
+        },
+        {
+          "name": "UkrMedia News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzc5MGdFMHpWWUdzRUhxRnlHOVp0c2dvQmxvTUVTTFpqRXVFMXg3eWtNUEc2WmNXTmVHdDFDRlFmUHhoX3o4VHdKTkVlTms3ZUtPVHlyanlHaERsRldpdUhaNG91NTNLc0ZyMGtMdEg1R3JrTWVreFVtbnowWk5rTFk1bkEwVzg?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajNBR3lDNFpGZnk1dENMNm1Dc3pVZTdyUWZvU2RlLTJEOHAxeXRZWDZyekVibjAxTWttSUdKUjRqYUtQaGxib2pIXy1USzFXMWlPRkMyX21NYlkyMG55LWN6T0hUYU41VXhjWFVqUWtHOEk1Q2V2aTJ3VlYxY3pnM05UQjVmamR0d0Q0ckZfV3VJandWdFMwM2dNSUxaQ3lQb1ZITkl1X19xTkJ5aS0xYw?oc=5",
+      "published": "2026-12-09T09:48:18+00:00"
+    },
+    {
+      "id": "tcs-secures-deal-to-modernise-bureau-of-indian-standards-man",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "TCS secures deal to modernise Bureau of Indian Standards' Manakonline digital portal",
+      "dek": "",
+      "why": "",
+      "source": "ET CIO",
+      "also": [
+        {
+          "name": "Swarajya",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS05uRVN4Mlc4X2gtZkQ1M3pfT1NUdVdiZzBqazNuTGpxbUNVNUxNMmQ5Qkk2XzdjVU0wVXlIQWltQ3oyUVlIblVjRG92aXVXV2FxUE1hWGtyaG5GZ3gxREFjVmVzaWl3S1NMTG5lTlBwSmtHWkVnWWtzRWpNR0xQOTYxQmFnTnNNeG1SemluWjVlNHYyOUhJdTdzUk5mdkdzM1M5NW9TQk8zclRpcnBZYXZyblhDZXp1TkN0RnZ4dzl1R0oxQ0Y2ZEUwLUU0cGsxS3Y3dXJuNnBzN2UtN3fSAe4BQVVfeXFMUFhLV0QzS3YwWC04eEs3ZkwyRDlWZ3EySmJYV1BhLV9uQjRvZlFNOXVtS21KZTlYWnNCUWFCX1pfWm9wcXNnY0I2UXdvdDhWelcxNHZMSTFDUnVnS0ZUTVE5R1JLcEotRVpxU1gzMmFtcDdIWU9nYkVUQ1k5QVJjUTMxSVQ1dGZFaGJwNTloc3ZfcnhHVldzRC1obWV1WU5ybE1YemtmbmxCLXdkVWoycF9JN1BmbV9rOHJpeUNZcFBfVWlzNS1TZDdoTjU1V3JSRjNGY18yZlUxVVpxUmlINnBSTHNQaW5ocXBkNnVwdw?oc=5"
+        },
+        {
+          "name": "Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX2JzTnlxZXJKS3BmajJmTEZhUHc5eHE0ZVdjU0lDZmcxandCYTd2dXFfam9WVmU1N1VxZktuYl9lcG1IS2ZjZ2gxNGJibGJLby1MUFQtZ1NTV3hDRFp1eHpCWGhRQ0Y0LXdEZ0dXTTBjaFJKemtnamhJN2JiT082MU5LVHNHUGQyVnFhTGxqVTh6SUJMbmxfOWNac094ejJEY0lxNmw1c0w4QVZGSThOMFJQQklaRnhNY3lmUFlZNTJlelBMaGh5bGkxbw?oc=5"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdjAzZUhOenZPSThVTEM0RXZDOTUwem5KcDhGZHltY1RPYXpoTEJNd3Z6ZUtVMS1sN1kwZHdaZWJuSDVTLWRvaDZTS0toMTdaRGVnS0hVc2RiRl9KUm9KZjhVODJjYWQ2SmNWS3ZVM2k2WE9OVlAyT0xKQWdoRDBXRkgzV0IzZk83V1R2dlFmcHJYYmFuYjgxRzVSQlBJNlZndk9UVUhtazZPTGFKemRXZExneHh1eDJWZ3VyWjExOUx4X0VHdlRBRHBlTlJ6OThaekRuYkhDUzjSAd8BQVVfeXFMT3NYcHdac19NbEUtRWVFWFVBWDBuTGlzRDFXV19rN3ZtSGIxQ3RCc2RwUTZVeGhWbnV6b3NNak1aOG91VEhneUlnX09PNXpISkg3UlFjOTZTdkpFZ0plTXRLNjdkZzhjRlM2aHdpMGRPb0Q4dlc3cHZfSHdxS1liWENyMUl1cC0tVko2OXExNWNka3dmV3FNVHRDNnhYejRkclYxclV1X2FmMzJvR2hKZnZ0Z1ZWaTVoQkNKYmVYdzFoaEg1WU1Zek5RLTZHOHE2WTg4ZS12a3VWTmZPc1hmSQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ0FXdW0tUENCd1VrajQ5RU5YUFgtenlJano2NkRpaGVITmNFZzhHc0V6M2hxOGpfaWFyUHNkVkdaVDZuQWFrSWVvQUJDY3FOSzl2ZGUxbDBJeUYtcDdaMWhpU2JiQVd2TGRwUjJJMmZTSmRGYVlybm1Sems3R2tmdV9jOFRXTndLcGtHWTg4bVlLcW8wMWViUzJzR1VfZjM4S1RXWnhYU21hbDhhMGNwRlpxOWR4QVh2ak95UjVVdC1lQjZQRXpTYUVwNldpZzZNNmFUbmJ4bjdQWlhtVWExZTBwVQ?oc=5"
+        },
+        {
+          "name": "Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kR3ROd1lpZU1zT3VGaUFmWGdwczZnVVNXelk3bkhmNjNldGNpczdLdWktN0VZdW00dm1aQ0FadzFiSTNKNXFuUTJ1eV9TLVVKaFNfWkRVMGJldm1mbUFMaXJPc3ZxTnY0bDZWcUh6NUxKbGRqV2RKdw?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSTYtb2dqX1d0UlJXWGtIQTBYbkNhSk1hWGNrX2hQRXFQOW52TmEtUkd0Mm1LMTZVSjliRzlxcWtEQ3pYak9FTEh3RTZhQVdMX0dDbDVkdkFBWlZLdHRVQWQ3T0RrMHRQdmFDelZ4WTVUUDAtX2VwejM5NnV4WDJLRlk4V283VGs0US1xa2xmYUgxLTdLWW5xeWc2anRoV2d2ZTh2X3JReEsxajRJX2owSEVDMmhPaTBrMUlpTFNXbzVjUVdJTFBPdVh1YkdqcUJqMENCOUVESVFGWTB5LXFCS0ZINE1wdHY5Z3fSAe8BQVVfeXFMTWhvdTlNS3A0RU1ReVZZRVVab25BdTVVM1pUYU1leGpFbXFoZlBjX3h4SHNyR09LVlAxbHBHcjlVMlJ0RUs3eThBdUU1dHc4QWxYUlAwaThVWTJUZ0hxdFZnLU8tRVlkX2k5N0R3QkF6Z2xHX0RSQjNJZWhIX1gyWUFPc216WV9FNnVCTDNqRXlMNV8zbU5GTWpmNkFPdE05czhYUXhuaGx3eFp5NWx2dFR2OC0wSGlhNl90dUp1MUlVaFBhRXlncXU1aVIwZE9xcXBGYVJGdm16QTdDY01DV19HaGhqQzVJV1ozOU5UX2M?oc=5",
+      "published": "2026-12-09T07:30:00+00:00"
+    },
+    {
+      "id": "tcs-nse-tcs-wins-bis-manakonline-ai-platform-deal",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "TCS NSE:TCS Wins BIS Manakonline AI Platform Deal",
+      "dek": "",
+      "why": "",
+      "source": "Kalkine India",
+      "also": [
+        {
+          "name": "Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN183RWtMRGNKekViWjE0OTBuZnVVTjNEbmlvRE1HY2NONS1uYktETXNfUk9ubGV3THVERXdjZUhSbzJRRTFJZ2lWRkkxUjcxYzQwbENTSElEQkhjMHVBUXp5amtvcVQtVnNHdWctUE1IVXFpOVZsYXcwMTJVZmZld2VSU0JZTVFkNDU1aGQySEp3OG5XQlljSXVhOGNTdmpBdnROenkxeFZ5YnZ3NVVzVk9RVHdMTmpZY1R3QV9UOHhzREFHS29jYUZwYW9TWE9BUllV?oc=5"
+        },
+        {
+          "name": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZzBVXzZqbnFteE9RMXN3RkZIcldSYmJLQi1fQmduNm1VYmNzTkk3aXV4Q0xYaTdfTmln?oc=5"
+        },
+        {
+          "name": "Indiatimes",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORmFhTmFmNjZ3d0pnUTBmOTVXZzNJLVV6aTlPblZFbS1kbko3VnQwUXR6d2JDbDBrb0txRkM4aHhaSlQ5RDNsLVg0SHB4cVA3MlJhYUJNbDdOTUo0VzNDUnVQZjdySU92RUF5Z0lvbmNWcU4temZpVk50WGotLTloV0FocHFQaUZ2bWE4OVBJWUhpQWZVWnR4cldRSzJTWDNCWDNLZ1BCemhKMmp6a0J6aXVMU1RsckV1Ymk5Q1A3MUd2M3BUU1h0eEJ0d0haQWNCaHBob2dyWTRvbWc1ek9XNHlR0gHnAUFVX3lxTE1Va0I2MjVGOTd2OXRwOGRDZ3JkQlJpeW1hcTgybjZLRGs0UmNVR3pyV01nOU9Ud3V5YmJweEl3Xzk5emxOdzV4aGlOaEJ1UWNMNFViQ2VPNGMxZlpieHBlVGZjY2IwWlNxNktBYkJfTWxMd3B2cHFraDU2NWc3Q0lZem1KMXgzM1ktMklUaGloUjFsTEVtM1VobFplUTA2a1czUmFBbkpDSHdxRW9jbExIZXJHQW55VzR4aGxvNDhTZkhjZ3Vndm15Z3ZoUmRPdUZfeVpVd1ducW1GSE5zVG5KYzA2YUNlNA?oc=5"
+        },
+        {
+          "name": "Rediff MoneyWiz",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONnI3ZThEZHJaZVltTnFLdEFldHJoeEgxN25YQmNpY2xzSEFHVHhndk1nN1FOSHRRenJWZnBiWnFpQkhTOFFFZFpiV1phVUlXRXNzenJzcVlMeHotMDBTYnhvaTE1Y0NoemY2YVZ1X1FmSGtsN1NjRk56UGF2dTZVYUxMdnpFYWJsZlR5aTNtRi1MWFdqUE4zYThEeW11U3FoU1BFdmNkU21LT3JK0gGyAUFVX3lxTE9MektpX1JwTXFoVXJjc2pIN3ltcEFEYmJNZWFyalg4dUNuVldCRzdQcXQ5T1pSZ0p0NVgtaTd5d0tIRTNyVThrdFlLUzNOOEIwX1Awb296cFk1SzlMMXlQSFo5dWFCZ3pZVDJYalk4cVlqMEZzNkhyWUhQZHJlMGxKTzFTYjU4cDFYbk90aVVaWEdRTzdnWnVnQ3A1WXdIbTdub2dzUWFicjNrMTlTRHZaT1E?oc=5"
+        },
+        {
+          "name": "Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4dER6RUJ0NGRKRFpWSU10em0wMFVQektVenlTRzZWTXdyTGxXa2duMXVmY2Q4T1M1RGgxWTV3QUY1U2ZBQnpGV0dvamNncnFwZ1VxS0diXzM4QURTaGFsR05nUTVpSlVQallwR2hFMGFMbU1wUGdBbkRB?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNajhSRmRDQlVVNDJsc3psWGJEck55WXoxNUtwQ29jbGI4SWxYc2RRWDh0ck5EV1oyNUNDWC1TYUpHODFiZEVHOTZOeUdGWmtoY0lhclNaR20zaDB2a3ZNQXBhOTlUTkp2Q0ZnU2NTZEVvVTZsRmFiWW9sUkxnanIwLUpReVlUWkxBaFdibnI1QXlFUW1xcGJCUVBYdUVPRGI0d3JfWmx3?oc=5",
+      "published": "2026-12-09T06:00:00+00:00"
+    },
+    {
+      "id": "why-would-mcx-gold-rate-in-india-rally-despite-us-fed-rate-h",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Why would MCX gold rate in India rally despite US Fed rate hike? Explained",
+      "dek": "Gold price prediction: According to experts, the market reaction depends on whether the Fed's decision and guidance are more hawkish or dovish than investors have anticipated.",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmN6MUlqdXczYVdyQm01N0pPcFd4WVBXTkJBcnJ0WTl4aVRKZzlfNW9WOGhhNlc2aVdqcEs3XzkzZXk2Y1ZOcThveTR4dnROQUJHZDlTNjlRS28yWllpSkE2SlpNdHFVME53U0NtckNPTVFTYnZPQ0M5dHRRV0xSTW5OdUFiR0NvRE5VS0VyUUQ2MGlsbDhXdGxnQldvSXZYbW1vQTFaelJCdjd5bmJ6MFdodElZbzRsUVBMMnlhOEp3UUlzZUVYWHVpWFRiaUhjMlNfRWh6OA?oc=5"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHlYb3htTFU3S25VdEc5dkpLYTZ3aXdjUkpLTUhWa3Z2bEJRdVhRanVZdVhwMWJaUUVDQW5UbXI0RkZWdFBrajR2UjI4OE1aeEliTFNrSll1bFVQVVh5dWRqLVJpaGZ5WlZhTW1IellEM082eHNFTUlsdXU2bFlfcHlvNXhsZ2pZZWc4V2MydVhHckxaNE42dWdkVldkazgtWWczd284LVpWVl92MHJ4WWlvbnpVNFBPbE9DaHFzczFuOEFaSzlUU0JOZ2_SAdIBQVVfeXFMT1ZjdEplUTB5T1RCbE5ib3NtS0VyWlpyUVhlak03SmhOOGhsa2Y5ZTduX0RJcXlkX0FxUEVxeVNPd1dxZGVIeE5laVdkRWdNc3NOeks4NHFwZG5ZaC1nTjVUdmR5M0R5TWNBYzQ5SVl4VExtdDRfekdYeFd4cGhLM2hDSzFSNGY5Uzhhd1l3Ui1Lc2I2QVF1ejBUdXRPSHlzWENKcjlWVkFzNlQtamMxa29POFRVM1lJLXZNZm1JTDZzUUVBSlVEU3p3ZkdFa0JiSzR3?oc=5"
+        },
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTA?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://www.livemint.com/market/commodities/gold-price-prediction-why-would-mcx-gold-rate-in-india-rally-despite-us-fed-rate-hike-explained-11796815469155.html",
+      "published": "2026-12-09T12:53:25+00:00"
+    },
+    {
+      "id": "how-us-fed-rate-hike-decision-may-impact-silver-prices-in-in",
+      "lead": false,
+      "sector": "Markets",
+      "title": "How US Fed rate hike decision may impact silver prices in India: 4 scenarios decoded by experts | Explained",
+      "dek": "Fed rate hike decision impact on silver prices: Analysts said that higher US interest rates hurt silver twice: it pays no interest, and as an industrial metal, its demand tends to slow when borrowing costs rise.",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN09yNE1lb19QMTNuSDJmOU5IOEtaOGFLOGlFd3dXZ2RIRl9lbG1PVUpWRnhQWDA4dlRsT3VwYlp6eEZaN1pCSVl3V0tIcW9OOTZqOGdrNTZVc3gwaDU4dzh5WUE4c3pnbngxd0VpdHpCWVdGMW5QeEd4ZjV5WF9iQUNoMkRobTNTV0ZKNkIzX3g4NkhWbVBWcUUyTlZpNV9fU0drbEhodTJTUS1wZGZvU0s5Yw?oc=5"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms"
+        },
+        {
+          "name": "The Week",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3hyV3hNQzZvZFY0T2tqSXVRYUZvazJCbndyMHhCRGFoR05XUm9kX0RBcEpXQzR6Y251cklEVUxzUWd4aG9CdzBCUXo4R1Q5MG9UMmNBNGJHUlFDbVY2VGNmb3FDdlI3a3BSdHlDNEk4Z2FGWGxGTDZHQlZYMDFFMWd3NWNuaGFBVGw0adIBkgFBVV95cUxNbmFyUzlDUlg0SmlSX1VSVEVyRHplaWRobkdEZmdXOV9oN2loTWZ0OGRxMmNHY1FBc0NGbE0xNTlhY1lzLTNMMzE0UE5WbWdCTWJubUlONGV5TXJfYU10eXNqOWdhdElteTJFNDNGdTNIQkYxaUFRN0ljSnExVE41dlpnZjBVX3JFdldheF9pQlkzQQ?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://www.livemint.com/market/commodities/how-us-fed-rate-hike-decision-may-impact-silver-prices-in-india-4-scenarios-decoded-by-experts-explained-11796812451884.html",
+      "published": "2026-12-09T11:51:26+00:00"
+    },
+    {
+      "id": "nitin-gadkari-arrives-in-kathmandu-to-attend-nepal-infrastru",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "Nitin Gadkari Arrives in Kathmandu to Attend Nepal Infrastructure Summit",
+      "dek": "",
+      "why": "",
+      "source": "The Indian Awaaz",
+      "also": [
+        {
+          "name": "DD India",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSl93U3JyeUI0MXpJaG51dW92cWdZd3BBMHZ4aDRVbmFLdXJ5cGZVNnN5STc5cWh1SDNId1FodllxZmZpdWtNMHlJcldaNmpycHhab0I0WEs2S013b1JLRTBRd3hJenhXcnJGbkJJclcyY3dRTlNDQldUbnR0MnhqOHI3SE1iOXp3d2tTT1lEcE1wRi10YjIzT01CYm1nYWljam9yZWlYcUdDSms1TWRMMHdDZHplMFpwVkNPa3BFWjhmWlk0X2xxbG5B?oc=5"
+        },
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmYxUE9ibXpSeDJCZmkydWpKM3ZuT0FTa1JGRk1kbmtsclhQQlBVbjZueXBXNFRLVEhhaVdWS2U0NHh3SWxJblYxbmstOEVRWFFqaU5wdEluNHhndEJITFcyUk5pdVBONHpwQlh3S3J4VG50NUVSN1BrbHhsNUJiV2ROWmZoYUFoeUtJRkZoa0U2YjQ4TWdLWW0tLUhsazVhV2JfX241Q080T0hXQ3BUZlVaNG1laUcw?oc=5"
+        },
+        {
+          "name": "Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1ZqWFRsYjYxZ3ZXZW5SOXI0ekNqYVBDU3E1NmVPWEpMRTlpWXNPdkNlTzFIbnJQZTJMSEFtSjY1aUtjUXphUWtaemFRS28wMXJINGVnUHpwQ04yeXZyaE40dW90WnF3cDk1RW1YQlVSeTliZlJORDNHRkJ0ampJWEtOenBXYkF1aG5sdWhUaW5kQQ?oc=5"
+        },
+        {
+          "name": "Rediff MoneyWiz",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHRfeGUtbFZZcFltQU00dml2WnYxLUFHSWZtS0lIM0VYZFhrUG85TjlpOVhaNU95Rnpfd2p4dVQ3aGJNcEE2TVNWTTlpNzFDSkJUYUZlRHVwbDhSSEVJaFVvaGNFVlpBekZVSkt5ckJqYmF3a2JwX3E4LVd3UEVFel85cnYxWXpuX0tFRGlsVHY5YVFnWEhjbzFRSWVZeWxUS25INDV4RXVjaWPSAbABQVVfeXFMTnRaTktUOEt0dkszYVZKVEozVFc2djJidG9WLUVtdmNqYTBUQ2g1VTNIT2ZiQzNUcFBYZ0poeHNEV2Mtc2dabWxDT0V6LVg5RlU1MkhJV0dGMDc4eUFOcGtwcURoY0hHSXFkUmxhaDE5dG8xdGxxbV93Q05ieXVSTFdfaHlsZGFSVDc4WnJBeEF3ZHhNUlZWVzhQYjRVYUl0NHBpTUJKSEczaHRMR2p3VnA?oc=5"
+        },
+        {
+          "name": "Tripuratimes",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEpCdW9ENTJpRENsZXFsSG56MExiZjVJN3dScU1SUnBkclh1aWNBUVR5UXJqdGhYeFVuN01mNlk2LTZTS0s2MUZGS0FTeXpDZE4tMUdYOGZuLVRUQzROWFVJLV9EZlVNSFRFVHNiLXpSNW0zX0gxQ2xBRlpDMVQycVhobkp2dlVxTWxrc0p6VlI2NVZVRTQ0TW5odkhiUmlTZmRzT1VMTE5yNTkxeE11aWln?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2hxbUFkc21lanM5bWZiaVo4STdDYmx3SzZzVVFNRmg2OERsckY0Z1E1MzhUSlRKQkEzWHpxYVFjdW1iNG80Q1BLMjVKbEVxWE50Z0FWZXVpZ0NrUnBXWjhHYWtvTy1LSVFVc09DaWV0d05LS25RMDhaMkVaS2RCdHhHV1BlRnc3b0xOSmJhbEJFR2dDWTJpYWo5VTlxTEo2NEE?oc=5",
+      "published": "2026-12-08T19:09:41+00:00"
+    },
+    {
+      "id": "maruti-suzuki-s-ai-powered-app-crosses-6-million-downloads",
+      "lead": false,
+      "sector": "Auto",
+      "title": "Maruti Suzuki's AI-Powered App Crosses 6 Million Downloads",
+      "dek": "",
+      "why": "",
+      "source": "Motoroids",
+      "also": [
+        {
+          "name": "CarTrade",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlVvNDdCWkxKU19DQkp2TlFzUkE5dlJMYzNkZEhfaExicHhWUVNQZjRDUUdvUl9BU3dqZEdiWWxfZm50LTItckxtMU9jU3hsOFd3aVFJUF9zLUtDVjlGQWE2d21seVhKcTB0V3V3am1rX3hmdzIwS1M3N25wb2JQdWFhTDJlRzNnaHNNdl9B?oc=5"
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMXdZVGVCc1Z6aFplNkx1WDM0dTZIWHNoLWw1c2N2M1I5THRoYUZkaldOaGZaOHlYcjJkaFp2QUpLU3AyUndiZVJsX0dYUk5lRXJIUmk3TU1uSTZBdTdaMUh2TDhHaVJZeG5ZQ2pkd0g0WHNtam1NN0RuS3NISk13allidUhQTzFQZEVDZWpfMkFkeUdaXzdqVDlEaEJUeTFuczhlWklCM2JfV0d3UmtfMFE3MjNzNllkOUpmT3RpYlkyWl9XajA5aUpfWlBUTzNUZ3Fib19xTdIB1wFBVV95cUxQMXdZVGVCc1Z6aFplNkx1WDM0dTZIWHNoLWw1c2N2M1I5THRoYUZkaldOaGZaOHlYcjJkaFp2QUpLU3AyUndiZVJsX0dYUk5lRXJIUmk3TU1uSTZBdTdaMUh2TDhHaVJZeG5ZQ2pkd0g0WHNtam1NN0RuS3NISk13allidUhQTzFQZEVDZWpfMkFkeUdaXzdqVDlEaEJUeTFuczhlWklCM2JfV0d3UmtfMFE3MjNzNllkOUpmT3RpYlkyWl9XajA5aUpfWlBUTzNUZ3Fib19xTQ?oc=5"
+        },
+        {
+          "name": "ET Auto",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeVNSdkRfODNhYk9jVnVVOXV6WS1BTnNzYXA2bkZvbDg2N3VlZlFHbVdoYWhObmJpNHJxZkhGNVQ5RE5wTk5hYWlYQVg2VzdCWVhCN3ZKNk9xcG1TTnItV2xfZ0hnbVNMRzl3THJCZkhOYTJoLVpIcEdfMVQxZTdyY01ISE1aUklUcl9zbmZYMFc4Z01qcnFuUHlzQ29DZ2Z0ZnBLaG9aMFJYWXpHalVPbUdxR3FTMGFCX2thWDNTQ2tlVVpUOFoyRklMc1VmMWJSMGh4UHZ3ZHJla0hlVS1YX2ZOTFVTSWMzck1F0gHwAUFVX3lxTE5NYTEzYkZrQ3BwNF9EX1BkSVJfSlJRdjVCMGlWS0NGcnNHXzVfTmw0cnZJek1zblhfdDFnVURwS0V6TDNKV1R6ZzR6UXI0YkRmd29YeTRzcVR3Y3lsajM3M0I2a2R3VUFxUG1mejlkR0lvSVNDdUFMVU5fc1FXRkRhbFBsRnZWdHBON1JKd3FCWWJ5Sm1SelhxNnE0Sl9QQzZsLVNwRTdvY05EdURBWjBDR1hXdy1vV3lZVFFiY3d1RVZ5ZW16QWZsa1NZdU5Wc3dMS1BpTDljNk5WTDNfQ29CbzRpNFhPRW93OW43eXBTLQ?oc=5"
+        },
+        {
+          "name": "Industry Odisha",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcmhVeDdBZ25UUzAwdFpZMHhEbTZSOUNtWEpOZm1MNG9yLXBLeXpFU3Nnc0NyRUJJOFZhNVVYM0NYbzZzMkpjY1kyaHkway1VakpubVlCbXdsVnM4QkhtczZOdlhDQ2FOZ3hYQUstaDBjWXdra2J4TjZiNUFZTmloMlAxTHlfVm1WQ0JCY3NnVnd5U0ZRdEFLQnZ3Y1F6Z3ZGVHFBZ01zSXJIME8xMWoyZzJ1Yw?oc=5"
+        },
+        {
+          "name": "Telugu Times",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDlsRDM1bzRKUnlzNnFldjBhUG5mNlg4RnMtb3pMbEJ3a0YtaDRycEc4Y0dadkFmVGpHZGxjMm5pc1NQY1ZIb3N1U0NkYXFBMnVnbXd2UHdTSFZQVS1zeXJFaEJhd3otdW56bE5FeWpHOUQyWmx3T1gtQU5sQXNZcEIxdFc0YjBMSmNfR1hscWh1MjBIT3k0UEdtaVc2UlhQTDN4YnUzd2lMVU50VThIa2RzT3l2ODBpdExDZWh5X0hnZVVx?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFdRMnQ3UWc5Y0xlelozMzZFMWNNWWJhMkhOZXpnc3c4SUxBZTBLZVlTTy1hLTdFTlRMTk0wNUJMam4wUTluaDVNRml0RldMVXlMYmZEcHB1cko3MlFtYzF1cG1zNzQ1aHhyZllpSmRXQjZRSWtwNFpSVW5ZRnR5bWlzaVRsYlZSZGlxRnpybXBKaVE?oc=5",
+      "published": "2026-12-08T13:13:57+00:00"
+    },
+    {
+      "id": "nasdaq-futures-fall-as-ai-trade-worries-deepen-fed-decision",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Nasdaq futures fall as AI trade worries deepen; Fed decision in focus",
+      "dek": "",
+      "why": "",
+      "source": "ET Markets",
+      "also": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmNhRkNEdE04Ny1hWHlpWW1SVXdveFJNd2taVjZJNnZSaDM0STdJd2F3SkNWbnJxTGluNUYxZXoyTXlkdkFBTWtJeE92VUpYd1otcDBMUjR1US13dGxLNXo3T2Voci1MOWhGYnUwejBRQjAtTTJhS0x4Z3dUdzQ3Mnl1MHdJUQ?oc=5"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOTNlZFZsemFRNHNtZUdZOGJTMmw3cmxLUzVJSHk1UGdFZEdwUXU3bmVVeVA5LUJ5eGx5cUVLZmFlWE84aG9PX3lyZ2szVU5aQVZkNTRPWnc1eGxKOTRfMmNITXIwLW1oalZpS1VibE5MdmoyWmtsaTR0MkdQenJWbnVWTEhTZnJ1Y0RaYlpuc2xIN3dmeXQxSmI2dEZnb3FMWE9pOXA3b0kycENhMW9janR0UWctUTlXVVp1R1pEeDFoTkpic3VEeXRwUnRfeXdSNFRSSlpETFBoYUdCTXNvei1TT2VIMUpNTndiNEJPbw?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5"
+        },
+        {
+          "name": "XTB.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRVVWeTI4MHFGb0MySTNjTlk4Ukd2WTJ1WlhBeUJtZ2g4TjJYTGJNbEJ2SWNtV1NBdUktb2RSWGRxczVoZ0hQNTQtRDh6SkRHdlQ3Q3hZTHBpWlBnTDFVSHBHcDdDeVlNWXZXM2JFMTJUbjk4UTYyVExHQVlVYXZzQTd2TVh1cEtQVFVzb1EzZUNHNnFQbGN6emMyWnNXempuTDdBY3BqTFY3UkhuTm5hUmNXeDBmOGxQQ0s4THFhVGlrdw?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms",
+      "published": "2026-12-09T03:11:02+00:00"
+    },
+    {
+      "id": "us-sanctions-baransky-oil-network-linked-to-runaway-vlcc",
+      "lead": false,
+      "sector": "India & World",
+      "title": "US sanctions Baransky oil network linked to runaway VLCC",
+      "dek": "",
+      "why": "",
+      "source": "TradeWinds News",
+      "also": [
+        {
+          "name": "Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcE5lcFZVV2I3WHZmbWl2aUd1TjlscW11N19XOXc4Z0xfdUVLWTlwaV9CdG5BX2VfNlNMQ19JY3VhU3pqU0puZjA3WTFBS1ZZN3VjVGZtdGtXZFUtcDc4ZVlPdExmVVAtaUc0Znk4UEpKNVRyU2JIbnFRY2kxRzNZOEg0NjZFdFFvcy00S3hOaWVhdjQwLU1ob09oQTF6b1JXRHFTYXRKWGJBbW40T3p3OW81WWNvWWZEbU8wa3dZdEd0cnBoM3BpTllmMTJ4QjJqQThhcW16eDFLMFN2ZlZXci13SEJoMFE?oc=5"
+        },
+        {
+          "name": "Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHlXUHR2aVZvLU00dnByZHBxdHZ2dHFSaDhhdjUyQ0l2c1B0WTNRYlJrS3hLeXVOcVJsU0ZkRUlUNGFuZnB1aWlpMEdOMWc0d0hPNFY2ZDRqQzhTWkduektHRDJUX3hDdDZDZElzcEFYU3lVam4zVUM0Y0hCMjlFbi0xSFRsY1EwRWJjd0dEcS1BVy01dVlsaUpSMHJ1dWFZb0lyeEZLbWVnTGJ3ZWc?oc=5"
+        },
+        {
+          "name": "The Maritime Executive",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGxJOEM0dVR1TFB4bmhVaHg4WDA3Wk1BekVLVGhHNXVIdlRaX3FWWWVpV0Y3bThnYlVWbm1lSEUzTlZoYlUycy15aXNzU3A0MXdaa2ZSNERuUGJfcXFTT1FUWV9wTUo2cXpjRXdCZjNNRTUyclVEc0YxWlV6NU9BZ2dPdGxNc2Njekh1YjJiU3pyOThzdzRKUjYycy1qbGVjR1B4SFlXVG5ZdDh4U1E?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczRvNXpNWkhNeURBRTRmQXp2NFFSd0VxNlMwMzQyRVFrRjlqWWZraTRndmJuTEgwYmVHUlBPbHRkN2J3UWdxZjZSZjdsWkVGVllLSTZWT2tvRlBfM3c0eU1SR3NzZi1HR2FGU21naUpfcjFkOU9MbHEwMXFtZXp0ckh5OXk3dk9vblZQNzBfcERyMFRWTmQ3bGJ0YklxTm9E?oc=5"
+        },
+        {
+          "name": "سانا",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YWVhaWWFQOFN0Zl9hdGZ2UUVUZ2J0Q1lETGFWNEptZTlldDhBa1B1TUgyaGZzSTNZWF8zek5odVQwZmE5c2tFZTVIdEc?oc=5"
+        }
+      ],
+      "coverage": 6,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ2ktYU1ENlgyMGNRek8tcHlfdUU2VmFlYll2bFpGVDluanBwc0JRRjVBeS02cERxTE5zTlF5VHpxb1BSTzJzYXlORGw2RnFEOWlHYTI1NTNLT3hybTRyWXM2VWZlb3lvaWtveWhrU1lFREpSTXZJMlpVZWVxWm9rR0hsVU5DMHhIellkZmhxdHhqaTN0bTFNbmtNb1dCRnVBVFkzeGZWbEZXYnlHUDVDOXJsOA?oc=5",
+      "published": "2026-12-08T20:50:48+00:00"
+    },
+    {
+      "id": "india-s-financial-sector-faces-2029-deadline-for-quantum-saf",
+      "lead": false,
+      "sector": "Banking",
+      "title": "India's financial sector faces 2029 deadline for quantum-safe migration, RBI panel flags preparedness gaps",
+      "dek": "",
+      "why": "",
+      "source": "TradingView",
+      "also": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjVGWXR1LUNWb3BnWmE2TVRISlVnbVZONG4zZEs0Mk1SZnZndVdfaFoxRmZJdkVpQVdCNVRCMmRWUTBjbE9QZ1lneDl5YkNocUU0azJJb1JGbEl4c19ERmxvZmZfUVNpLXJWYnRKVlp0Q3B1XzJWYlMxYUh5dkxzNkFucDJMbFhHd0ZTcmtpT2NqREN3SmpnQXNPVG1uWjVyWWVsWklFOWIwNzZRX2c?oc=5"
+        },
+        {
+          "name": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdG9VVWhBNVN1a2VtLW1fbUZWOGxsbERrNmVpVENMUVRPUHlWZDJUX3ZLRXpyLVdPU18yaVpyY3dzczZNbGhBc0Z4NWRZVmxiU2ZTaktqbEpseGEzaUozeFg4UWdzTURqSzlaT1ByalVMVmU4OGw5czVmZmNRN01YZUd6V1U5WVhYMVo2Sld4S3pySFRUSWozR1YwNjFtX1d0X1NNT3NRUlBHV1RjQXlvUGZyNDRDOTVJaDBTN2RjdGxnbDUtS0czU3dMQnVJSjBiZzZlek45Y0VUMFdhOTVLeEhqZmVSbExGRFFMYWdn0gHuAUFVX3lxTE50b1VVaEE1U3VrZW0tbV9tRlY4bGxsRGs2ZWlUQ0xRVE9QeVZkMlRfdktFenItV09TXzJpWnJjd3NzNk1saEFzRng1ZFlWbGJTZlNqS2psSmx4YTNpSjN4WDhRZ3NNRGpLOVpPUHJqVUxWZTg4bDlzNWZmY1E3TVhlR3pXVTlZWFgxWjZKV3hLenJIVFRJajNHVjA2MW1fV3RfU01Pc1FSUEdXVGNBeW9QZnI0NEM5NUloMFM3ZGN0bGdsNS1LRzNTd0xCdUlKMGJnNmV6TjljRVQwV2E5NUt4SGpmZVJsTEZEUUxhZ2c?oc=5"
+        },
+        {
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYndybUtGdFhvLWUyUTk1TnpPOUtMLUZQMnFWTGRIV2lad1lrRzdDYWUzbjZKTzNvRWhKUFNtRHR3MDVsdEdFSVFKZDFOeEVwbGl3bFhlbmpBT2d2WEJOSUxQRS15bFZDNTlYRDBfbGc0dkYxRWJuSEVyTU5rMmFBazFIQjAtem52UkMzVDBCYmRnR0pkTkxWSWtjd2hac1hEUWFtYndUeGY?oc=5"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZDZWcWZFUnA0UFMySnZ0ZGtQS2dwS2d3MjBVRXBlcjk0Z04tbHc3eFJaWnBRZkZodGlzWlRXS1I3Y25jNVRScWRnSjlTaVhiZnhVWVg4azg5WUp4Y3hOZUlpRG9felB4MGxGbGZrTF84X2xtY0pPdFkyeTJ5ZktqVjN3bjZEWHZrTl9RSTJLV2pVOWx1N0dWS2V0SE1tc0lfWUpXNXdtQzlCY2NMbVVQUVk5ZTlzOXA1YzhIRF9FMUowYUh3b1YzcDZPcmxWUmctdS1CLUl0RTN2cUJSbDd6U3hCSlE1WUZpTUVsUXdGZzBDZGp4aU1r0gH8AUFVX3lxTFA3RFVMTkoxM09YLTlvOGdKN2c1S3p2VGN3VVBHVVJxd2drZXVHSUNjenBJY0pMdzd6UXNKQ3o4M1dnSk1QM2tzcWtHT29DbVBiWUJ3aTBqRGJnNUVBSjFhX1dXMUNYUGFBLWJSSkMwN2o2OHNhdzJXaWlpc2g1cm1kVlRINE54YmF2czBCSjI2ZnROZWc0Z0E1UkZTY2RGZUU5Nm5DWHQzTElBaWp1bWlxU2pMRHRqcFlESHJjSFNfZi11QlF2dzFCY2dtc1h5bjFKQ05pZDdHTkxLOGhrMkRvUUY3UmNnaWIwdGV6NGhMZmh6cjlnazZKOEtZYg?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaG5CaWVSYTBBOWxXRmp2XzVyZWZKS0hzVjRmSnhmQnRPc2ZQU0RqRmdNVTFZbDNoZjdPNVV4TEdXNW9NR1ZaOWRWcEtlbklTYmlqS1UxSW1ucnk1YjEyak1kM2hXb2tBRUF1VGxDd2czMXNZanZWbmF0SWt6dTI4LWdPLUtqaEJldHRPOW1BbTRzTEt2c2YxakRHeDNrc00tR2czS2ZhYzVXSFVfRUZCa1J5eEFRX0Y5cmM3SG5jNGpRQ3dEc2JCMWNFRjJHSjJEX2d3QklJYzgwQS16M2o1Tmw3YmNqQnFtckxYN3llSy1VcEFCb0FqR2QxYS0?oc=5",
+      "published": "2026-12-09T10:23:46+00:00"
+    },
+    {
+      "id": "how-many-times-has-the-central-bank-changed-interest-rates",
+      "lead": false,
+      "sector": "Banking",
+      "title": "How Many Times Has The Central Bank Changed Interest Rates",
+      "dek": "RBI Repo Rate 2026: How Many Times Has The Central Bank Changed Interest Rates Outlook Money",
+      "why": "",
+      "source": "Outlook Money",
+      "also": [
+        {
+          "name": "Industry Odisha",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYjNnTktMZVpyWGhCczBKN3puVXVFMXBYdWd2cXh6ajg2V0tTNG5obi03NU1RS080a0p4M3l1ZVM3S1lpc2xtRzBPdVo2TEdKa1Rhdko3VmVQY3VBclF2d1RRLWpJMVpPT0RMdHhGZ1cyTFdnVFRkTU1tckRvei1JUHp2LUhPUFNycmhjc2ROc3NmanQxeEE2NG1xWW5QOFZ0SzR0MHlmb1o?oc=5"
+        },
+        {
+          "name": "Magzter",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT2k2d0l5Y0hTWFQyQm5DRTFwV19FNFdCdW1rd3lkVzdYVENLbFZKajdpUjZYTmM0dkZiY1JQbkZJRWpQczZHNm5GWDJjRU0zNThHeDBhMkdJTjZjdVJoT0FVRGRyZGFfTHJ2bWRVZmpEVVhJeTlwR2pwOS0tWE5mNnhjTmhWUy1IWFd4MjQtMURjYnowczlYem1PY0NlQllnd2pMdmQ0Q1hKcV9IUjFPSGVrZ3dtZE1udmpSSUR4QnJkYUk?oc=5"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzYxYlR0aWxnbzZmOGkyRXNUNkNwS1ZwV0RiT214OFZqT0hyNTByNnVmeU5uMjNNSTVoVm5qUTNid21hMDh1czFXbTcxbHZDSno5UTU4dndLdWZiQkdyanc1d0tKRzlVc2ZsbGhFdVcyZlE3SFFlQ2xjLWpETXRsOWw1eGl0V25W?oc=5"
+        },
+        {
+          "name": "bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMjF1NjBFRnVSZExiODh5d3A0WHNMTlNTbU1OQXBxamRBM184ME1ldFhWSWEwUktNYXhibHgxN3JyajZFTXBvVW9QbGM5ckpBeGJUYWgtT25rWC10R01aRGZuMW5NRHlucUFFa282NXZmT2hyRGdUMXJZc2dfc1QxRVJwWnJYWm8xbGF4Y3hNSkYwQzJBYUFVWU5ad00tRU1PLXAzaW0tNUVGQ0U3Y2RBU3ZHX0dydVQzTXRvMGRWclJETUo4RHlvSnUwTG05dUd30gHWAUFVX3lxTE9wazBNZlFFdVVpU2pab2VnYkFQLVpHUi1XaWFCdjJ3OEQwUnFJLS1jeGJQOXVXcHRnbVVZNV9BaFNWTE96QXBidU9vOUg5SlMtTkpZQ1d4akdOalRTTGM1a1BRcDg1VFFMekI2QllFcFZ5QWpuTFZsWFhyZFBfTzZFTTNMVVZObU9mS0Ffc2NpS3hySTllV3dQVlh4bWt2aTQyR3d1dTE4Wml0eHhRNGhEcDI1SlJxY0JhS1JuV2x0OHVHdFdFZFBOVXQ3dzNSMV90bTNPNFE?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDJDYjFoVVY5OXFDSmV4dktUWkJKU3hjb0k4QjFhendIaEt1R2NpdWdiR0ZXNzlfSl9EQ00yenp6aVVtRjhFdjNLc2FhTnlMZUI4V1JsOHJHbEhnUHI4Uk8xT20zRURETDBwQllWSHVSRjFCcjN2RGxiTFl2Z09TdXNEcmsyRURIbGo0NXI5ZlE0OFQ1SFdoQ01sNzhCOTZHaEdjdHFBS2JyQmhaQlpzUXc1aE3SAcIBQVVfeXFMT21RWThXXzkxcG96aWZTa1hwY3c4WGhlcmhiTDZTYUhxV2NOTDIwSlpIZFJQcndWRGRYV3RZamNaLTBFRndZb01QVGIwV1FXMWwtenVvOXAzU0I2TkU3RGtCRWFCYmdWNnhXQjBIXzAxSUtKaXVhTVJ4VHBLRTZUOVBkVnpvVzRIN2d4QmxLMnk1TTVDTndJV0dkMHdIa0t3bFVKMHBSQTRXS1UyZlZwanNqYVJsbWYzYUdxR1ZLVlpPcHc?oc=5",
+      "published": "2026-12-09T09:47:39+00:00"
+    },
+    {
+      "id": "indian-central-bank-panel-proposes-framework-to-prepare-fina",
+      "lead": false,
+      "sector": "Banking",
+      "title": "Indian central bank panel proposes framework to prepare financial sector for quantum threats",
+      "dek": "",
+      "why": "",
+      "source": "Reuters",
+      "also": [
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTEs5bXl3SmVhLUd4Z3FHbmsxa1VjZTBIUnpfak1CMTl4S3pFdjVCakppZWt0UjJQTkVGbUl4aUswYUZsVndhT2JtWUY2YWxCQmlpSDhrRHZGZ1lJWmFobWlJcXkwODlkOWtmV19lcndGTk9QNkYzWW9kYnFTcVMwVWRsMlpZOTZVOW1KaVRfRVE3YlRsQTA5d1VGYzRwSzlXS1U5eWxSbTJ3dHRIMmRtQXA2UEZJczdjazdzcTd0OHhRdzg0c2RJdkpzamlPVm9DYWRjRmdRanY4WVpXQXhXZEZUU19pZ9IB7AFBVV95cUxOb2RPUl9aNGF1VjdoZHdSTmhRaVVGc2hrUDVvNVZ1WEdaMzdPR2pLQXBnd0RJWVhBRXd0ZmE3M3VsLWd3U2sxUWZhakJJZE5DNks5UFFGUXB0ZHFjdnNZdFJzVWxLSmFieVVtUDlTOUxkVll3SGtCa1J5QTZjNG5weVZyYXhoR3pZVlJRVlZDVDlhVlJaZnlmdGJ4ZjdmZW5NY1FuWVlTS3BIeXU1VkxfYWRNVU5YdzYyX0FGTzd2SnBQeGlhT0NVSlBuUlNxRFU5YTJQNzk3NWN5ME5vUUxQU0xOQ1dfMXJ5dUtkag?oc=5"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYTJQVm56NDQ4SmxZc0Jpdk45ZmZPbUFOUmlyN2p1dWpzMllBbzd0RHIybXRBVDFnYXp0WTg3bFpMR280SzhoTFpwSHVPNS1hcGlOdUdWMHVkOWFPTWZ5UVBDUkpLbGROb0h0ZUVhRFdRRkZlZmVJTEdGS196Y2J1RXFOLTNrSmlad0ZtLURRRk9rM3AxQWRoODJVcmw4dHhhbG81SnNwZkNKX2dBNzR0c2FZbXh0blY5cHJDbGtJeUNYd013YmRSeXM3SFPSAdIBQVVfeXFMTUNBckh1bENqMmp2Y2pzQUVPS3FKZmpTNmxyWjRDeGZUajJhUGVzeTk5MzZXbGZlSmVmLU9vR3dKQTRKMnpOWHhqOFRDUlRHRVEwb25ZUFVkdl9YQ1U2VVZTLXVNY1dpMjcwUHZibllmNmFCVHY0Xzd6dVFOQkVpb1p3b0RnYVZKSFUxQnplRFMyLWxiWFU3dFMxUWExcVQwZW5ubzBHVGFrUnZyYmx5Y0JjVjlfckYxRjUwOTFPWV9MSlREV3FLV1k2VGE2NVU4dEdB?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWtEVjdvQWxBZE83RlJIVXJpeVNFS0lRalpiU0dSLW1KM0FSNzBMVkUzV3EzZUJtX0dPVGRhZ3pqSG9UbjROTmN6QnR1eHN1bmtYZUJnN1Rnd0E1c3ZNM2hCa0pfRm96Y2E5SkRoZkZZUDM3T0VFYnVUTkJqWUpYN0E2NElBcURSNmw3RUtlX192dm9NYW5EWU01Q0ZkcjlLdDBucklHN2pVWHVtd3FyeTVIRVk5YXpMY25VV28tUTJKN2l1WFl3U0hwTWw?oc=5"
+        },
+        {
+          "name": "bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHR1Y0loSjF4S05OQTYwMEhlUWQ2WGJuSWItZzE0cHZpWDBlTEFjWG5DVkw3OFhjUTZXekUwemREdUx4aXZieWR3bzlzNFZxZ1JnUWFiZ0R5NXE0ZG03bHVqWVNBSWxrajdCaHNZN3pZYjN6d0pNcHJwYzJjbjlIc043THkwVGhRNzFEMDVEUVI3UkwyTjVtRkYxTkRtUjB1RkFrN1NSQ0UwUFlGSDlEZ3RQZG50VWw3NFRod0tubnZGbHVqRlM4ZHhBRklybW50Um5GM0poUW1kZUYtOW5IWdIB4AFBVV95cUxNOHR1Y0loSjF4S05OQTYwMEhlUWQ2WGJuSWItZzE0cHZpWDBlTEFjWG5DVkw3OFhjUTZXekUwemREdUx4aXZieWR3bzlzNFZxZ1JnUWFiZ0R5NXE0ZG03bHVqWVNBSWxrajdCaHNZN3pZYjN6d0pNcHJwYzJjbjlIc043THkwVGhRNzFEMDVEUVI3UkwyTjVtRkYxTkRtUjB1RkFrN1NSQ0UwUFlGSDlEZ3RQZG50VWw3NFRod0tubnZGbHVqRlM4ZHhBRklybW50Um5GM0poUW1kZUYtOW5IWQ?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdVktOWR5cHNlNnN0aDR0TEREQVNQWmIxbXJUT1RqZGRRTkZYTkpVNDRBREdHSzQ4U3NZOVdNa0VOV1AxRGxicm5YajFYZ052ZU0xUGczU1A3T2tzT1NhcXktTWJUcEo3U0NndjNqVVVkYkxQZUdVWldCS1ozOVd4ZVV5eGJiYlJ6bnZ3bElFUThIVXBublBjSHlLeFVQUEhCMlFvenRxSm9VdHRlT3hMU3E0WlRPNnhIRWdmcUJxemVCMTlzdWo4M2R3?oc=5",
+      "published": "2026-12-09T08:22:48+00:00"
+    },
+    {
+      "id": "adb-raises-india-s-growth-forecast-to-7-1-on-household-spend",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "ADB raises India's growth forecast to 7.1% on household spending, infrastructure investment",
+      "dek": "",
+      "why": "",
+      "source": "ChiniMandi",
+      "also": [
+        {
+          "name": "DD India",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdTIzMkZoTkFBM0lZcFJ6aFF0UWFPU3FySjFkM1BaREtRRWZKVVJmcGd4Y292T24wZ0g4d3AxdE9hMkxibjRjemtHNlo3emFZSGNKRmFLXzBLWlowT0liY1VzQkdpT1pxUXhZUG9XVjFOQ0Y1QXJEbGppbTVmaVMzb1dEMl9NWkJiWl9hOFRyVmxYb0JDdTNwUzBfaU0yOVdfcXlmcUw3RDkzbzhORm9GTW5Na0Zvc3VET2JQSHJ2MlRzZW5u?oc=5"
+        },
+        {
+          "name": "ET Government",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQmZZZXNhQ0U5Z1VfV1owY3FtRElQMXdDbFN5RXZMTjV2QnIxajRYN3diM25NUmMwZ3FkakFrMEQyNFN0V1V5SWRjSUs3eG1NaEpjcTMtempBb1c0YXlPV09teUlZTW1DNUtwcVliaWxLZk0zNTN5OGJyMlQ4aE9Fci1WaWxaQ0dzRGZJUjVXM0tNbnZfRmtyRDl6NW1wa0kxUWlLQmxoOHZoNlNLcHF5QXh2OEF3dEV3X2JMSWhKVkMtTVhoWHBLZG5xVFZFQi1ReGpZQzlqdTNiRXdCV3RqbkkzbXjSAeoBQVVfeXFMT2pycEthMjJ5TTUxTmFzOXRBNXBPWkN6ZkJhWXB4OXFLWTZnc2Q1QVdOWVBjOWRDSklHdVhRUU5iWmdKM2o5LWZiUWhUODJLQXVNVGs4SGZmMXNCSWZOSmxaNG93M2RmUVVuSm1PUVFCQ2tlQ1NaaklXQUVrc1FJRFFXUGJfam9OUWNXVTUtc2xIcE43MGZiU0F1RU5ZQW01d2czTHVDaElva1BObkxnc05wNjRzd2tYM2FvVEhZUG4tUEpaZ3ZDMTFQUFNTbVBPbl9zQVJFcGZjZ3c4RFp6VVJfM0N4cGU5T253?oc=5"
+        },
+        {
+          "name": "ET Retail",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQX3dmZ2EtMnZMZEJ0ZXdWYkcwQzdlY0hGTjNZWkdFMXJkNlhsUUtiRFh2WXFLQVRyRExmdzlrWS1RMDViM0E1VkRYdG9RdkM2ZWtzdVRxZUdJLXZ6T2JKQmZmcjZzMFQtaDhEVTFpc1VMaDRMMmZNcnE4NUc3Y0hoVUpGM2htWkJRamprems2Yl9sQjVpaWZuWlV0ZWRDX0d6dC1wXzQ2VFNIZmxCMkw0cXFlaE5OVlZxNEFDbnR1VWV1RWFSbWNYVl83SktqNUItM1lJY3RMc3dFbENSLVpzd3VQSWJLYnBVVWd5MGpnTkZpLTR4bGfSAfYBQVVfeXFMUF93ZmdhLTJ2TGRCdGV3VmJHMEM3ZWNIRk4zWVpHRTFyZDZYbFFLYkRYdllxS0FUckRMZnc5a1ktUTA1YjNBNVZEWHRvUXZDNmVrc3VUcWVHSS12ek9iSkJmZnI2czBULWg4RFUxaXNVTGg0TDJmTXJxODVHN2NIaFVKRjNobVpCUWpqa3prNmJfbEI1aWlmblpVdGVkQ19HenQtcF80NlRTSGZsQjJMNHFxZWhOTlZWcTRBQ250dVVldUVhUm1jWFZfN0pLajVCLTNZSWN0THN3RWxDUi1ac3d1UEliS2JwVVVneTBqZ05GaS00eGxn?oc=5"
+        },
+        {
+          "name": "News On AIR",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVJIVHJ5OVBRenZQUENtS1NUTDNwTDNrTUo0WFR1YVRwMVBrQnFndU5zcWdDNm9nY1VMbC1LWDNOdGFSQXVUZVJTU2hmNlFoSmhCcHBMTTRKVXdYcUtOdDJpeWVncnd0TWZLcU1VelQ5ejhWZlF4Wmlxdk15cjVPeVplT29XQW9VMzBKSmpsQnJ6RURHZ0lIcXNMOTdHUUNCQmRrLW5RZkRRcUV1dU5HWHdMeFgwWWlBbGh3cGl3QldIZElrdFE?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEhtMExWMDZSNEJsQm9VeDU3aEx2YUhtd19UNGg4QlhSOGg1Sm91bG9LaV9TRkppMUN5TkFERVFXTWd4cFI3bkZwWUk1bUJwb3UzeVExY2tVblFUWnNVdDl4enhYV1VYYTN1RjFHSVlMSDJtcFBXZE9HYmgxdjFjUGthdm9jZHI0cG9qc3lQa2JRZ3FuWlJpMUZfWDhHZ1JIdWJDSnpCTm94LWZVcFVIV0FRQjRnZXM?oc=5",
+      "published": "2026-12-09T05:57:19+00:00"
+    },
+    {
+      "id": "pm-shah-holds-talks-with-indian-minister-nitin-gadkari-on-in",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "PM Shah Holds Talks with Indian Minister Nitin Gadkari on Infrastructure Development",
+      "dek": "",
+      "why": "",
+      "source": "Deshsanchar",
+      "also": [
+        {
+          "name": "ET Government",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQktsNUd0WWFwTGlLeHBMbl9zbVZMSXlEaWg1YmdNbV9iMkFYU3dHMkZaNUdqREhoemNpN3pXdzdybUNTd2RXc1d4blBCNnRlaHRuVUNySUpxaWhVUnZKbnRsLTVQSmxxUVUwdDluanlETTdwVFVWR09YTjBycjNxUHRJU0pSSFBNTGZlSjBDRFRORDkyNzYtQmlvRFU5WFRtYUlkUGhKcXdrRzI2azJ6emQwcUVTMlJTNTB5clRJMEZadWI1Z1FoM1dsN0xLQdIBzgFBVV95cUxOQktsNUd0WWFwTGlLeHBMbl9zbVZMSXlEaWg1YmdNbV9iMkFYU3dHMkZaNUdqREhoemNpN3pXdzdybUNTd2RXc1d4blBCNnRlaHRuVUNySUpxaWhVUnZKbnRsLTVQSmxxUVUwdDluanlETTdwVFVWR09YTjBycjNxUHRJU0pSSFBNTGZlSjBDRFRORDkyNzYtQmlvRFU5WFRtYUlkUGhKcXdrRzI2azJ6emQwcUVTMlJTNTB5clRJMEZadWI1Z1FoM1dsN0xLQQ?oc=5"
+        },
+        {
+          "name": "Khabarhub",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XTEFRdy1mRVU0Y0hVcXVQU2U2LUtXeVhCV2EwNUJibloyWFVTZFBuXzdEN2VUby1Od19VbExUdkhpMmV6d1NSZXZRSlBLdFM5YmpELWF5V2w?oc=5"
+        },
+        {
+          "name": "Nepal Samaj",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMDRnbzVaTGVxZ3BBREVLbXJMN0ZSZWhKT191bGx6ckdobExJZG1HTS1RaWljdjZCNHppODdScUNsZnhUZFVSZEstTnc3Vzl5cnJVMHpDamZfWHJMcTJpX0VTeENqRUt0NWowOVF1UkVxc3R6UGtyR3pCanVVNjFXc1ZWYllVMURST05tRDRJaDlFMnA1LVktV0s2d05fdzNtRUE?oc=5"
+        },
+        {
+          "name": "Ratopati",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHl3ZFZaRFhIcVhET0U5cEhiQ3ptaHlwLXZyaE1LMnF2TUlRX0VoZXVXYmM5RHJmc2dXNV94VDBOeXpHYVhkdm9WOU9vOGtPRzNQNVQxbnE2cTV3SGF3dFV2T1N6MjJiMFg4cGNlcjFqblFaUmFxVW9nUDFUVzU5bVJ0aUhFMUJiODNGaElIS2xuUkxhZ0R5OHhJNTB0VmthdzA5dGEydDNWRXNXZUM5QXhOMWU?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnhpZGlYNEdrci1fbGZZMFc2Z2pRakZ5MWEtYmFYanF3VFpiLW1hQnREVTgzWkJjWjREa3JtOVBBcHkzaXlOYTRPLWNoSE5NSHFuUmhGd0xvU3ZVcXk0UzFlSEpsMWI5R2xnUWtlbE9RRHN2UzJSSWhRMDJ5MzMxT3hWb0pOZnQwYTZrYlBsNlZLbzFxM1ZUMnh6Z2JoQ1ZyS01MWUxHTnpSMlEtdDA2Z1ZJbUFhQQ?oc=5",
+      "published": "2026-12-09T04:49:39+00:00"
+    },
+    {
+      "id": "anthropic-prohibits-use-of-claude-to-break-encryption",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "Anthropic prohibits use of Claude to break encryption",
+      "dek": "",
+      "why": "",
+      "source": "The Hindu",
+      "also": [
+        {
+          "name": "BW Businessworld",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUNBSUxnRENSQ0tma0lodnFOdG1TY2NwcEgwNm1tV01tYmhQWFlxMmppcWNyaVdLRDZVd1k2LWNZcmxubmd6ODYzLWM3YjFVVWxYRVVMczhCdzZKeWdTUTFjSXZWV2F1R0diUEsyX1NJU2ZpeWtwQ0toR28yZV96TERKbGdoQzVUMC10V1Y0TGlJazhmRmIyLW1zclVCeV9QM25rMmZDYzM5NnJJMnc2emwxSi04ME9wcnp1NURn?oc=5"
+        },
+        {
+          "name": "CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSFZKcWRlNUdKTi1vY2pwSkthMDJ3WHYyb1NSYzQzYnZzZ2VpNU9MSHJuM0NQZ3N5OHdKVHE1QTlkazdMRmlKaThxM0JTTXFFYXJrUlBRT3BzbHdQSGk2WUFhMVVLTXdnVkloS0NmaGJXaGl4NnN3S25DeWpMSEpxTjJXdEdlREY2bFFqaFI2UkZZdkZ1MFhwaHFTNTBGZFJZRnhwM3AxZw?oc=5"
+        },
+        {
+          "name": "Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXlucGJtR1FiQ0RIZUJBNWpDdGJnWl9wXzJIZXE3dzJVTmd1SHBrdS0zUklSTEIwQlJpZTBfVXg0T1lWV1NTbUNnQ2g4X0JTNmppZ2c4NzRCbk5yV1hfU0RfTGRjMXZsbEJfZXByVEV3Q1FWS0phOVgzdE5fblVuUWpwMGNhYkhrZWpaOERTdHhYV0xWWTFtSTAwWTJFUV9RNjZOS19WN3k0X1QtZjRmZV9LekFSYkZkc3VHckdxWWliNXROaEHSAdMBQVVfeXFMTVlpV090aWFRbk4wVXhKenROa1dzeV9xaXRQYzR3RUhwbDBhaV82bFY0MmV5NWx0OUFVVXUtZzNDT3ZycHJjMWNta01nS3g3TmZMOE5kNkU2X3lJWlZkdkdPRVJUdkxUR3hMa1RmTWIxc0tCRklwR2MyWWN3TklWdTRrNlFJeUpiZGczNGVNMk5DaXIzVkcyZWpLMlc4czFkT013RHhnRVE3Q2d5YUtEWkxOYVhKNXM4RmtVNTBkREpxWXE3X1R4OTdOWGZ6eTJOSWhlVQ?oc=5"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lbFhpNzFpRFFkYkVXcy0zbjlZX3BGTnZ1N2tncUs5bDduVjlIMmFjbFJoNG53ZmlFQ0dTY0Ffd0JzOGpaOGV6QktUV3pRa0JHOGpGRHM0Q3BUTGNOSDhqZnRueUFvcUJyQkpYTUx1U2FCTjl0cDBSVHA4ZHBIUQ?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGJsZ3liS284bnctTVRJRU90YVpka3U2di1STnFJSnhXS2UxSUthVWJlX3ZNaF9NdXJMUTM5ZVFyNTYtbzltakpqZHljczZYampZTjFab2tLNHV6cmZGeElnRlFwZnZBYU5yWVJfUVdkdWM5ZXZabVZTTzhoNzlLTDAyRzBZYWdBVVJYcVpqSEhVTnpuX0tjU2JXTlBpcDY3M015eEwta0ZtUWJvT1c5c0xXUnpoRmtYRnc?oc=5",
+      "published": "2026-12-09T04:12:10+00:00"
+    },
+    {
+      "id": "india-restructuring-lifts-fortis-stake-to-35-4",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "India restructuring lifts Fortis stake to 35.4%",
+      "dek": "IHH Healthcare stock: India restructuring lifts Fortis stake to 35.4% ad-hoc-news.de",
+      "why": "",
+      "source": "ad-hoc-news.de",
+      "also": [
+        {
+          "name": "Bar and Bench",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTTlIc2YyYmVsZVg4ZElLbGhfWjJfVWo0TnRDSFZlOElTUGtBQUppMk9haGF1emVpM3h5MXlmdFdUclUtd1NHSWdVSHJiX0UxZ3NqVkh2SV94VFlwaGNPMURYUjhjdWJCLXpJX2ZUSmhFb2Jfb3FaN3JFOXpTdXJxeVBCelBWemt6cWh5cGhfUF84b1BaNzFEUE1XN1BzcG1DNWhLRWlmdnVLQTlpdVJTUFNRd29EQVBUeHVkYl9jWnNoSUZDVEYxUWtxbHpGTlhkMGFfeUhLUjNEVkNHaVdQVGt0Yjk4OHNUZENXUms4OG1yVHdIcU5TUdIBhgJBVV95cUxQdWRzZmVMV01WcEc2X3lpdHZ3QWJ6MjBmaWVYNmRmZ1pSV04xb3R0bDZKbDhnSnJETmpKSXRoWkFsZ1NWVl9Td1ZXeVprdTA3aGZ3eDhjX081Q256Skd0UVFRRXpmZDVaeUVCZmRhdjBuN1JqMEk0SERUc0k3Q0tZMVl5RUh2djUwRWFjTlUzQjlocXFjY0NJRlVHVWNGbWtUTUZnM1hiYWZEYTRjMnowWVIwaHVka1pzT2o2dm9EbEtWOGFKc091X1gwY2YyXzFOWW0wWTg1U2dkX2pSRHhZZzFLTTNLSWFfR0F1LUpUdFdsc3Y2TDYwVW90RkpQUW9PMFpjWENB?oc=5"
+        },
+        {
+          "name": "Equitypandit",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZDFrcXlYcG5DcWdQMDBmaVhOdXRCNTdscmtqQW15NXR1S1RwWjBlM2N4SmllNExhUV9RMnFkaUdsTnZPWkQwckdEWG04eVZkbFlGeVZZV05kai1LVnBBWlhDMVJ4LTBBdDhQVTRQdmtwN05QRHpCbGpySzhVTmZsMUdzamY0T3A4Z3hKSDJqcUtCb0lvZUZFbHhldEZaTWtm?oc=5"
+        },
+        {
+          "name": "SCC Online",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZlo0X3NpVVRKX2NuT29PcjJlbE5ETHhadk9MRVRCVldRSzlzNHpWLWp3S1pXN01FTExrZE5jQjZTLUkwMWRDU3Fib0NVUXo3Q3NEM0xDWE1xbHFmaVduU0k3QkxyMzVucFdMOUZqekdtd2ZqdDVucnp4b0FTV2NSNmw2dTZfY1phMFVuMnJGQU1JYl83ZG1yaENYU1ByV3d1NFV0RUh6UFFhZw?oc=5"
+        },
+        {
+          "name": "finway.com.ua",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlRDUxS2VTNDhQcEVTRlExSG1kQnVaVW5FdE5PajFiR2dUZ29HXzM3N2ZIZ2ZFckNFdVZiMUo5QVJ6eTk3OUMyRnc5eEZQWmpPSHNxUndMVHBvVnZacjBkQVZtVmpfOTdCMGVXdmpR?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1aQURJRWZuQVV3dEdpV3hsYUdmd3Y5YnBkWXhtb1hDQ3NoanllQ01xQWJuVEdsZEZZSGlvZFFkR25uQVkwdU1ZWTY0YnZpNW5kcktjWl9PV0VwS09ObDdNSE9Ea2IydTg0Zjd5NVRybk1MUS1CTkE4NVlfSlR2aG4yMW9uNXA5cWV6cy1Nc0NSUE5oQTI4VGZ4b2RJdllVQjNDS0dFcThPYjE0bXktRUg1WG02ZlJmd0NVV1Uyb0RDMUg0cUxjTzRReC1FRmc?oc=5",
+      "published": "2026-12-09T00:21:47+00:00"
+    },
+    {
+      "id": "carlsberg-india-may-launch-rs-3-700-cr-ipo-next-week-at-rs-2",
+      "lead": false,
+      "sector": "Deals & IPOs",
+      "title": "Carlsberg India may launch Rs 3,700-cr IPO next week at Rs 24,500-cr value",
+      "dek": "",
+      "why": "",
+      "source": "FlipItMoney",
+      "also": [
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTURNMnZDZENLSHJiSE5IRTVJTW8yeWdWaHpUc082R2lIRUh0NFBUZUl2LVdQbXJEbWlmSVNyUnJDYnViWkVRYmVWbnJnZDRrckt1V0ItTjFyZW5hNWdaSU9GN3FMZ216QnNYaXNtV0x1bEJNVDJUVEpOUXFCdjY1STZhcjJyY1R5VU1QRlFoU3BwZGlvS05mTk1zcWpEMC1iUDFmZ3V0Rl9ZZXJYSVJlNlRvSi15SjNEa09LOVpPdDJPZ9IByAFBVV95cUxNTDhSUGR3Z3V1R3VJa210cDdFT2dweHJIVW5tZ1Jsam9icEVvdV9hZ25RWTZxWUFaZ3ZyOWk1SV9qQWVNbmJuTnhEaEpNQVBQNDlNQnVxenFTbUNZbGRTcWI4NlFkWDZGREJNSUt5bVBBTDZvV2VQVEJDaU9yWW93bW1kNTVJNU1acFItenE3SHB5SDRIUVkwc3dYNE9mOVZ3TWx4bXZCVm4xU1R4dnJPS0FBNkdWNHpMT29jU2ZaWEtGd21Fbk9UNQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGZ1QnJwVVd6WDVHUHpDaXZRQ2MybENQLUViLUZoMS1hN3FsMFZFaEpzanhpNHZhU0VIemRyZXNGeHloTEtqdlJSQk1tQXVJRUpaVElQMlV4ZmhJelpuUkkwejNaSUtwNHlWMDBscF9xLW11SFQ5MmtxLUFMZHNyejZVeV9xUGlsYTFEWE1kXzB4VkpNNEI4TURXb2Iwa2t0UGN1VzBvTDFWQk1ac192SVM0V2pYSzJ3?oc=5"
+        },
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVjduSGJidWtDSDQycjNSYU9mV09ORGZTUDNQbm9ZdFJXZFpIa3dCSzhyRFk3cXJIMlJGclYxWkJ2ZFBYZDkwdEI0dGNsZTNfYm1tWlhpVjNtN254OXdiVkJRUHV3d0Q1eWF1ekV4SjE3bWc2MEJmczhtaXc0VGJhQ2lHcFg0dF9CRjNWUktTMnU3SFBQRVhYLUZBSHpjdw?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakxyUEtKd3UtWm9DbVg4aUV0eFl6ZFZIaFNxUHJnYkc1Z2x3X3A1R3ZQMmNTRnhUcTZRVHgxTmhJUF9kak9UUzgtZV9Hemd2ZFpQN2d6MWJ3d1NuclE3MkhJZkNuRmpQejJqVXhkR3NLSmpXUkd2cGUxSFI0eFlTVjBCX1o4WDFBbUllTEdGa1N2RC1UMHg1b0V2YTVPVFlS?oc=5",
+      "published": "2026-12-09T09:31:35+00:00"
+    },
+    {
+      "id": "the-fed-is-expected-to-raise-interest-rates-on-wednesday-how",
+      "lead": false,
+      "sector": "Macro",
+      "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027?",
+      "dek": "",
+      "why": "",
+      "source": "CBS News",
+      "also": [
+        {
+          "name": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3Ria0plV1dRQW8yLVgtQ2JLZGR5dnlxS1N1elMtNkxmN1pybGRjZ3hYWDhJLWxEMG0xdlhjYTNmUUQ4THNzNXpkUjBFa3ZzT3NqQmt0Tm5FT1EyNWZzT2lObHN0RWlyNTE0TXVodllacnNweEZOWnVwTHlBUkFKbmEwblczRFFGdktWU08wUjk1Um9WbGxPaTREb3gtN1Yx?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQVdXdlM5UzhwbjhSQnlGRU1xcGhPU2ZCcjBYOTFoMFlqbktVdXJPWDJFQVRpdXB2aW5iQ1pCenVBSUU2ekZySm1qOHNwYWNBZmY0NTE3WG5aSU13Z2kzVXB4UU02RzYyRzRHUnNLX0tIWHVORThoVHFlRV9sQ01PQw?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMmVoLUR4Tjk3VF85c2FpVFdfWXRDdi1uWW9iWUF1T2dPaGxvajRSRVhHMlBndHJ4U2pPdjRsTjRFVmlJYjdISmNXVDFFbEFmeGc0elNaNmhBbTNjT1VqNEpkS1UxR29SeUVwYmV4cTlMY25xaU5GNHRsMjI1WkgxSXo1Wi1QVzVEcUVDNE84Snl1cEYwV2k3eDhzeXBzdXpf?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+      "published": "2026-12-08T16:47:26+00:00"
+    },
+    {
+      "id": "rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trad",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Rupee rises 3 paise to 92.61 against US dollar in early trade",
+      "dek": "The Indian rupee appreciated by 3 paise, reaching 92.61 against the US dollar during the morning trading session. This movement can be attributed to a decline in crude oil prices and US Treasury yields, with a weaker dollar further benefiting the rupee.",
+      "why": "",
+      "source": "ET Markets",
+      "also": [
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSU56UGJxZVJMdWVXcVMyRDV4azhIbk1PMEIya0x6Z1IweHphWmxMVTdwR084dFNrQkFTcm90NjZsODEza2d0MmdsVlIwRHk4VVJxMFNjSFNaR0MzcnhsQnVuT2R5OHZGWlZNbVdHQS02aENkcHJkUXhLbnFDMkNfOXkwZFk0enhPVFNKS2lxOGN2ZWRtZlZLVUtDckJULTU1cll3RER1SnlidFA1R19ER0dvRjZaQ2hfRU5XY2N2Z1dSc0J3aUVjbkVOTzlVWXdYX0FJMDZ6MzdGNlV5X09yenlEWnBrbW9FTll2ZWNYY0tfd2dNUVVtQTVXay1oYXUzejA3azU0SmhTaEhtZ1pwb3VqYXAtSzlQT25VeTY1TEp6RThTZ1g3Z2I2Z25wX21ZSXk2U19ySVJKaHRRU2N1cdIB3AFBVV95cUxOR0gydGRCNGItQ0xfNDAwbnhyUE5IcUlGSUw3RWZLdTZqdGlVbk1GdExoYTVQRTUxWTR2dFljcVQzSWRzdU5FZVRzbFp2UVdtbEV1VW05bUZZQjMwMlZLMU13V0ctblBHNHh1WXkwbjNaajRLVWtOUURNWURGUzh1RlNCVGJnVk9uOFRCQ1cxRHR6dUQzOE9UVGNYWDd4SnRVQ2JuMDl0OXZsd19uczQ5Y3E2eElpajI3VTVDX1lFR2lWOE5tYmV4bmgzMTJ5OFh5WG94bGJXSDF3MG1B?oc=5"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQUxzczhNN2oyN2ktWmlYLWNQbW9MelQtdVVYb045UG5EcGxnZTV4RzBSYmJ5QWtHbWpTVzJNS2xPMXNKSkQweDJNRFVFbmNGU1h1bVQzSU96cmtIbFpXUW5YSUZtT0Zkek92YXNDTDJDT2VIWHk0N0N5NTc2dmlTRXZLMV96am5xdnlJWTU1S2dJVWxBNUxRWEUyVTZ3OTVUVHdXelZUTDVzMVlzWVpxTXJ1RXFlV09hdG5fMDF2T0k1NGxOTFA1SURIdWxjVGcxanR4aF9NSGNmNHUweHBsaWxXTzNyRzZqNDQ1VVpvaEpXWjgydzB5SHhqWV_SAYICQVVfeXFMTmZqRDBSQkdmMDNObGVDYVhSWFA0MnBmX010bERwckw2MGp4Sm9nSjgtdWZTSmdyU3ZPbHYtazBRMkN0M1FPUjFENmJZQXJHbWxPVEIxUjNydi1wUndCRHFTVTdQNWpVSTFQaktjc1BPY1ZGcnlpWkZYX0NJR2dhYTl0SjVyclk0X295UVh0dXVkTXI0VGFzR2htNkxjTG1idl8tTzZBdWhKVDBma1YteFdXMVRhMjlUdjBXZGZTeUt4TVJudW5uTTA3Nk9BWGZoUWNxQ0FDbUxza2RCWC1IWi1aM0d5UWRVYWEyT21YWjExaDZzVjg0dWx5MHNDTk5UMlJ3?oc=5"
+        },
+        {
+          "name": "cfo.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXh3cXBJZG8zbjhRQnNKR2IyVWNLeFNqZjVhLUFqNGd5WXM0V29rNXRkSVdWTkZjU1RpeG1ZYnIwVXlCRkN6bGdfUHFTWjhVTkVkLUVjSHJRVWpVclJ2U3JCLWU2MkxhaXIxajZ2czhSN2FJTXU4dVphN283ZFd1bXpONjBGU2QwVVZNLThaYVRSbXRVM1UyRVktaHl1ZHB5dm1UNjdYVzdKZnpDc2VzME54Ti1UN0ZP0gG-AUFVX3lxTE9WWFhaRmtOenRmSGFma3FVeUc2US1PNWFDU3JOaERBcW5TVDVKZkxLZ00tWmRGTDJBZWM2dlpRZ3RiWnc3WWFnOXo3VDdjWWJHaE9iN1E2WnBtdjVld0Z6LXJ2QU8xeTNSeEhrLVdaazhPX0cwcF9qVWJHSk9obzR4aE9ReXZpd3BMWUc5bE9lSEdCNU5UMlR3YXh1dDlKRHFGOXA5STFoUkpzbEFrX0xTZ1ZuemxyQzV1c2U3Nnc?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trade/articleshow/136580725.cms",
+      "published": "2026-12-09T05:06:31+00:00"
+    },
+    {
+      "id": "astrazeneca-pharma-india-gets-cdsco-nod-for-datverzo-in-adva",
+      "lead": false,
+      "sector": "Pharma & Healthcare",
+      "title": "AstraZeneca Pharma India gets CDSCO nod for Datverzo in advanced triple-negative breast cancer",
+      "dek": "",
+      "why": "",
+      "source": "Express Pharma",
+      "also": [
+        {
+          "name": "BioSpectrum India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5"
+        },
+        {
+          "name": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNanlUVUlkVGFJTExZYmNpdGJhWVVfZzJXa0N6SkQ4NExIeW9LRW1HazY1dG9KbDRDdGtTWmFNNWpvUlpySXVkT3lLMWdCQXcwdWdMSXM3MzVwOW9sX0NBS2FWOUNuUVNMZjBUdklwblpjWlhRbnRDbFBBNXpiWEROb0ppbDlkdGMzMS13ZHN0dGFvcy1IaTE4TkFyM2tlQkhPNDRGY0t6Yjg4M2JYNi1pa2pXcjJueWY0ekpjMkFMUEdYdUN4SHAtSW5TRldlRVBOM3N6X0hoR0NDcXlMdjZ4YTlMZjRiTTIwUWd0TU5DY2UyM1ZyaGlsNlhZTEFiYlUtMVRsZXIyLU0?oc=5"
+        },
+        {
+          "name": "Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc2FtU19Xai04ODBoWXVjZENlT1I1alJqc0dHeDhmVmlqMC1yUjFrb2gxS2ZmNDgtbks0UnNZSHEtSFZmb1poMzYwdHRNeW5peG9DMXY4aVg0VzlaYUNQOTFsSElBdng5WF9CcGUydEstTnNfalNzNlFqNkRqSzE3cHB0Q1VCeHBabmJDWTZ0NTByZXZGQkE0UVdHaFdGcEUtQVhlSVNtY2dkRWt1VVNBT1o1dV8wMFM0ejZ6b3RvbGhzZDVJbzJtVnc1ZXlXNHBDblQ1SWluenJ2a0w3UlhIRkZFbDNfWjVmeTRv?oc=5"
+        },
+        {
+          "name": "ad-hoc-news.de",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDZ1MG1GN2pFNUFoWEtoemwwZUFsNWVlRWFwNmpPVF9QTkMzSXVTZG5tbGwwYWpPa3JFY05GUFpNYWlfa1VhMVN5MFcwSjRoelF1R2Nxd1ZiUFJ5dFFmWWFUVnR0WG5qOHlQajJnbkRWdWZrUHg3dEJINTJISVZ2Z2RhLWpReWJxWGNTWm16SjNMSGZ4QkwtSi15NWdZcmlWeHNJRkctbmFQNHMtRE55aVk5aHJ1YkRWSWZockx5Yw?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZDdLdWhMZDdQRzBKU0MxS05NTmloODhwNFBKNm5GZWt6QkRxdF85MV9lN2REWlRWdHF1bjE2WEZUY09pUjNRQi1mX1NQdXZ4M3g1UGtwQk93Y1JTd2ItTjNsQTU3d0dIQ0stOEFNY0FQNXZCUW1MN192d09ieUc0SlFuZnFteUZhcEZtaU1hUTlpTVh2Q19SVTJvMmdtQUY1QTBkM0VvdXlFV0lIbHYtQ05kMzdvd3hIZjdfeEVPVFkyVkNFejFr?oc=5",
+      "published": "2026-12-08T13:52:46+00:00"
+    },
+    {
+      "id": "tmc-transformers-india-ipo-how-to-check-allotment-status-ste",
+      "lead": false,
+      "sector": "Deals & IPOs",
+      "title": "TMC Transformers India IPO: How To Check Allotment Status? Step-By-Step-Guide",
+      "dek": "",
+      "why": "",
+      "source": "شبكة تواصل الإخبارية",
+      "also": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWUd1QlhJdUhDN0JaUHhqSzVqdmdUZFpVamNyeldEV1FENHE3NGQ0RGg1S3Y2VG45MFM0S2pneWR3VHBZVnNlS2ZjZm1hUUViNEZPYklkWFZxNHJ4c1VUeXhFV2NzaU84TTNEMnBQcWVBX2RNVEpkVDliSVhjUQ?oc=5"
+        },
+        {
+          "name": "IPO Watch",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nc2VibzRsSDlxNVkwTlNvVEROMWQzblBvVzFjWkdmREtQSmQzQTV5aHBEakNjcDBPbDVqZkJBRThWQWtOdDIycXpnUUtFRXJRcFVYaFZIdTY?oc=5"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVmQ2Vi0wY09RWEhvSURrV0w5WkJyRVZ0dEZvQ1dTWVllUlg0NVFtX21WVHh3a0RDd1RsVXNUaGZPQkVUOWRSUlBlaWZSSU9YYjIwTTR3NjE3Yzlza0hKQjRXdXRLTVYyYXB6d2VFZFFVb1RSQ0t6NnNnbzFybVI0VHg2cFF3dlpKVFZTNG8ybmNHb0xoblpzSUExR215TnlIUTN1RmVYLWR4RC1zeGp5NENaeGNmQXdQT3EzQjR0ajdYaUhoQ082Z05BQTVUVkZT0gHWAUFVX3lxTE9TNmlVeDlmQXhDbnplb0w0OTdrN1lxb1FzX0pONlJGTE5xOERubFdYenk1MFZNMkUtN1RLa2d5Zzl4ZDJ3QXpNdjZ5bWxpaUdMRF9yVkZodVZOQU94cmNDX0xrOGNidGJ3enQwc2FaOUhHaTk4bnl5bmdpaHZseTB0WlNVN2pfUDU4dzNuRVF4RXVoQkNEY0FxTnlqRjNBWjBZVUtYRDRMTlMtUlppWkRZc2FRc1NKUUV6MnBjUXRzLUV1dWxfU3RFZUdUVXZ2SHFsRV9zRkE?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zRVF0Y2Y2bmhrbzJtd2RsalNUVndiREwzRDA3VXgyUF9VS2FYYmUybmNRTmtJZmRfOUVCRkptX0JUSUdkNnNPUllYamRIckNubWVV?oc=5",
+      "published": "2026-12-09T03:22:46+00:00"
+    },
+    {
+      "id": "asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-wei",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
+      "dek": "Asian stocks are experiencing a decline as investors remain cautious ahead of the Federal Reserve's decision on interest rates. Nvidia's delayed quarterly filing is causing ongoing concerns regarding the artificial intelligence sector.",
+      "why": "",
+      "source": "ET Markets",
+      "also": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/indian-shares-set-for-positive-start-ahead-of-fed-rate-decision-11796783328743.html"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+      "published": "2026-12-09T00:51:02+00:00"
+    },
+    {
+      "id": "pernod-ricard-india-appoints-full-board-ahead-of-potential-i",
+      "lead": false,
+      "sector": "Deals & IPOs",
+      "title": "Pernod Ricard India Appoints Full Board Ahead Of Potential IPO",
+      "dek": "",
+      "why": "",
+      "source": "BW Businessworld",
+      "also": [
+        {
+          "name": "BMI",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelAxVEctQ2RSdHlHdzVSeU5CZjh5ZHh4U0wybnpxMDVkejc4bEZuNjJhWHo5LXp2cTJHMk9ITHZfN0dGTEMzZmw5VDBKMmpoaW1qY1RlS1JUSWJFcXpjbldJM0owcktGMUlnc2l2ZUVYTC05Y3FMdmREdzhid3pBaGlmbmo3ak1SVXRZZDRhRi14SVVRYnlrUGRnUFk2Y3NlVnV6UmhqUWxUYUYwenpDeXRNYWZHOHYtSjBJdE9YNTNDQdIBwgFBVV95cUxOelAxVEctQ2RSdHlHdzVSeU5CZjh5ZHh4U0wybnpxMDVkejc4bEZuNjJhWHo5LXp2cTJHMk9ITHZfN0dGTEMzZmw5VDBKMmpoaW1qY1RlS1JUSWJFcXpjbldJM0owcktGMUlnc2l2ZUVYTC05Y3FMdmREdzhid3pBaGlmbmo3ak1SVXRZZDRhRi14SVVRYnlrUGRnUFk2Y3NlVnV6UmhqUWxUYUYwenpDeXRNYWZHOHYtSjBJdE9YNTNDQQ?oc=5"
+        },
+        {
+          "name": "ET BrandEquity",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNX0hDUVU4cGNJazVvdWNaZlhuaVJmaHRndWFNdW50cThLWktRSUIwU2dDaDJiVVI2OF81b21hSk9jYXk4QmhzQTBBTkw2LUNaT0RQSkEzallDX2FMVHNOZ0JvODliWWpxckpwMDVaWUo1X2xmb2dGdzQxRXFuTThuQUs1MHdNbGlzYXdBOVJ2NnJ3cUJKUHZaUHY0b2xETmYzQ21YWHVjd0FCNDc0ZHZ0TTVuc3B1d0J2bm5YVTdUWkltSy1QSy1yU0J0ZjRCX0hoOGlkWVgtR1A5UDgwUk9LMlZ3U3hROUcxc1hjdW9n0gHzAUFVX3lxTE1CdjAwOHNqLUtSVGNUVW1uOXhxZVV0WXVVS0VmSkU4dmdOUS1MNWg2VmFfNmc1aVd1TkxpSFNLeklWRy1SM0pBLTdITTQtY01YSmd5OENJVHVBNWlBeGx4ckVRZzJrUW5Vbk9ibnkyQWZjU1lNQ05BeDh5X25DUjhkOE5UZVAweXctSGJicGxVNFZsOEFKdkJUODVaM2Z1MVFLVXdpUXBGTmh5RXQ0UWNqekxYUTg3emI0S3lYSTVmRk40bUY5dGg0Q3Rmem9XWTh4Y0VyRGhuVXE5R3BIYXRvRF9JN1hKYS1OWEJ4M09pMkJ1aw?oc=5"
+        },
+        {
+          "name": "Retail News Asia",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVoVkg4djdXdjFUdjZxLVJTZVZldlhxY1pYVFBWakFnZERVUG1Yb3duWlNRWjlUVl9na1VtUk0wQy12ZEtDd0stZ0x4NENpaFlodENKT0NtT2FKWDlXc1l2aENya1BxWU9hemFUTEZLQUt2NEsta09VMlg3elVKMk84eVZSNmdM?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQnJ0MDVRcVZBQzJWUk5MaTlPb29sUWprNmhrbm5sbXozbENIN1FvcnBVQi1WSGNmSEVVRlJmSC15VmVjeEZ0NHFsNkpYZVJWWm5xVVpsTDV4UE84YlBwNGlNQjNzX2NZeGdqNkotMGJpTklCSUlNWVdHcmszX3JHdFRaZjEzRzZqQUxxOWFWT0FoQXZRTHJJM19JczUyM2FVTzBOcVJybHF0QQ?oc=5",
+      "published": "2026-12-08T20:56:31+00:00"
+    },
+    {
+      "id": "bessent-says-iran-s-economy-is-collapsing-as-fresh-sanctions",
+      "lead": false,
+      "sector": "India & World",
+      "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+      "dek": "",
+      "why": "",
+      "source": "Reuters",
+      "also": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3I5VGhDaUlpaWdyWGRDNloxSEJ4WkIyTGRqdXdwX3EyV3VqTHV5SXYzZElRc0FGS2IzMEdhcFAtWGctYXRGYjVqUW1xQ1lPcmJKLUFqREdWcUVPTUQyNUdJalJDZTEydGdnN21MdEZwZC12aDZ4azlneUI2LUdXOEl6SDh0d2dNYXUtWVhkR1FJWnl3RkNzMGN6clk2Rk5JdV9pTzZlYWd1TWRNUkZ30gG0AUFVX3lxTFAtNm1Dc2RMMU1jUy1SQnl6UEU4cVRNR0JhVW5XNGtyTEtmdHRxdUkyaGxJMDNhUngtNHhiZlVHSjA5VnFub3djVW96eTlNMzFNWVprSTNvTnlOcThQTF9zY0hmN09sUDVnalhPcmt6NUVtMlpVZ0o3RGlTSWlFWnF4VjRlN1RsVVJvYko1UVFKWFI2S1o0X0U5U2g3ZTc4MlRWRk8tYXMyeTgwR2ZUSS1OYnhMdA?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xYXdLdG9fZklMQ3dBTEhtUG5PMl9lTjFfNjFhR3FKWG5JSkJRMWNNaHh3YmdfYWVMQjBPb08yRlR2R3ZLbzJ3Rm1vN1BnU0Zrd3Uyc0xnMWxxWWozM2tpTnVha193MXJHS1plVkdaU2gtRk9RZGc?oc=5"
+        },
+        {
+          "name": "Free Press Kashmir",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUkyR29ZT1VPeUUyakdodnZJMTAzOG0yLVdfUlZCclE3dGZGYXFfZnlvUVJqTTdfam1EQWdKeXVia21ZMWhfSzZ1YlpuRkdQaGhkU3ZNeW5ncmpNUWJTeTIzbkhMRjdvaWdZVS1WS0ZHRjlmM1A4aVgzc0dCTEx0YUNUTjV1SU9kVktmMjRoSGFIMlAwWUV0U2hVblZlQkZnWXRlUDU3ay1JWXVxSW5SNXR3VkJHTmREcG5nV0x5dFPSAcABQVVfeXFMT3VJMkdvWU9VT3lFMmpHaHZ2STEwMzhtMi1XX1JWQnJRN3RmRmFxX2Z5b1FSak03X2ptREFnSnl1YmttWTFoX0s2dWJabkZHUGhoZFN2TXluZ3JqTVFiU3kyM25ITEY3b2lnWVUtVktGR0Y5ZjNQOGlYM3NHQkxMdGFDVE41dUlPZFZLZjI0aEhhSDJQMFlFdFNoVW5WZUJGZ1l0ZVA1N2stSVl1cUluUjV0d1ZCR05kRHBuZ1dMeXRT?oc=5"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2doekE1MkdWRXU0UVl2aTluVWZPd21yclBDX2dVY0VEaE5QUVA0VTNrUFdhNWpyZjlMdk5WR0F2SlNsM1ZvMXBUY2JINXA2Yms5WXlYcVlSRGx4Z2JBd2htempqWDRTNWtxVEF1NDJfQWUyR2w1dWFvUTBVRWM3UzZXZjY2MHQ2WW1UdUYxNmJMbGlGXzVBUFBkLUVSQnVBUU1jZTFBbl84UnFFTWVtbFJwSHJVZWdQbDRmTG9SYjEtY1HSAcsBQVVfeXFMUEwwcFZTaG50OURqa3djN3pwbG9NODlVY0FTeFg3Z196QUtwX3dXVU56UlVTMkp5MUtrbDVCQ1daSk1mSE9XVEhiWksydVFjY2V4b0dERmVlSjFqTDMyTVRIU0Z4ZGhnelhhUFdma0h2R0FqRGhlN1U1VXFEVXQ4MkZHWHgycFlmWUEySGR4Mk9Lc2V2NW8tT1VIRkgzaWdVclVfVGQxTnBhcEpPRkJsTFlqQUNyb1RvcVdXM2hPWWdHUHZFaTFQZTNWQlk?oc=5"
+        }
+      ],
+      "coverage": 5,
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "published": "2026-12-08T20:54:29+00:00"
+    },
+    {
+      "id": "banks-revise-rates-after-rbi-repo-hike-senior-citizens-get-u",
+      "lead": false,
+      "sector": "Banking",
+      "title": "Banks Revise Rates After RBI Repo Hike, Senior Citizens Get Up to 7.75%",
+      "dek": "FD Interest Rates: Banks Revise Rates After RBI Repo Hike, Senior Citizens Get Up to 7.75% APAC Media",
+      "why": "",
+      "source": "APAC Media",
+      "also": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOazJJVGpZbUM5Si1FaGZHb0NaeGpKd204aHZIZU9VYXRydTdWRDNucTAzS1V4UzdJSkppRzc2QVdaMmowSGlPd0w5eEdkeGJjajZiang2TFVSZExzZ0ZhcURRVlB1RUo3NEFIdllXc0FIYWNFVnlVbEIwRmZGUUlVWWZ2dEtZZ3htdUY4QUlsSjAwUG1wRERpUFZQOTlQWTlOUkxFY1d1cGJNQkJmUGpaS2dOZzItOVpHZDgycWNSY1NaTGxrUWh0TGxEZUdmVUdpWkZTbTkxU1pyMHF5Z2VoTG9HTERYSjN60gHuAUFVX3lxTFBoaU0yME5sMnBwTGVpZFE3MkhKNnpLVkIwSnpzZVhHYmVZNXF0THlneGRMdzlvaTA1YVZlaW1tZWpaYkZibG55UlJ0M3pMbTd6eUJKUEZwVEFFMzBGeDFhMk12NkxiRXlMYmMyLVF6ZTROU0pPcHpnZk1DU1I3em84Nl9RZUNBZGZEMkU0bzV5U3dkMlhKQW1kVlQwakV6MHJ4Y2JNdGgxQU9nRldJRHBpZGE3WHJ4dHBoVHc5MTZrYS1FT1c4UmVNNzBOVGhlM0FWa0R1RTFCUzMzZmRWYWg3WFFhbUx1VTA4a2l1bWc?oc=5"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZFF3cGtPaHNQMXNORDdDcHd2WGdFSU9iWG51Y1pMeFQ0Rm9uX01iaGduMkVlQnd2UkowZ3dYNFFyeEprb1dtY0pBUUpCRWdHLU9aUTBSR0xmZm9BN1Q4YzdGWV9paENWNDJIOHhGbERZYTA2LWFZN3JGbTBzeVdZVEtCUUpiWGxaMVNkYlY1MTZuejVaYXhqRW9DLXo3MDNZUVBTZkZ1WXZHUmhwc2YwZEF4cE1UcWZqSHUwUWxtMXg1b2JXdDhkTEM4aGNmT0FEUy1JUjdTUHZoejJ6cnJMcVdxMXduTmRkemfSAfABQVVfeXFMUC1LLWs2SjhtbzZQbzBjQWJTZXNObnRHbG1iWVpIbDY3WUxSMDhGUDBhbHppa0FoT01ySTBneWd2RDNzSEkzdDFWem54a1ZoXzFOOVRRZkgxVjZHM2J5V3RyeW5pZ2lkb1pvamVvcGdpRVVsRDhaOFAtVEw1RWo3U1dkSWtycUFFWmlMNlVBVURaNjllMzJPaVpkdklRamNGTGk3VDBDVlZTa2hPdDUweHN3bFJweFk3THVVbFRhTVdIN3R3V3Z4U2UxYVFrdC02a2g1aTh0WUVfd0FZdzBpdXdFTzR1MXZ6QVY5dXNVbk93?oc=5"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYUp2ejZfakJnbXFEdnZrUnNFanluSWk5T3pJVGpiS2pjZ2hoQVBUbURlaHpPUWcxdVgxS01tcDlKZVM1eW03aFZoX245amlQTnczODc2QnEzdzNxRTBpQ1FmMnNKZG5uc3VkTmREbDFpWXZnYWtxTWNsOUVwNFZBX011MWhjMmFfbkdoSFVhRGZVekZBaGRNZmtNeWIyVDlLaFNMWkZoRW5uWGRYMktuRkxXczBuclJ0ZE1mVEhsem9YOEtranlick9VcWlqWGRzZllydmJQVXJvQTNqdU90MWhDdC11RzJtRHVjVmpFOEVyZGV4ODZIYmM5bE5JLTg2V2c?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjhxZm5IVkRucWtTNFg4dGhlNERkYmI4STRhR0s5MjBsYkhQaTgtZVNMVnpqa3ByNE9KRDRhVVZ6NUNaNkljZ2MwaTNSTU43YlNqcWc1aW90OFVrRHdfSE9MdHpMWFc5SkhDWHNzNDV1bGlJUWtuUzZTeUJVZjZ0aldEZnFNOGZmaXVTNnRBRUk?oc=5",
+      "published": "2026-12-09T09:31:34+00:00"
+    },
+    {
+      "id": "incred-raises-48-1m-from-anchors-ahead-of-160m-india-ipo",
+      "lead": false,
+      "sector": "Deals & IPOs",
+      "title": "InCred raises $48.1M from anchors ahead of $160M India IPO",
+      "dek": "",
+      "why": "",
+      "source": "Dealroom",
+      "also": [
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGZNbi1QSEVZdmFrOVBPMnUwQXhaTFFLNVFQZGhnTkpISlVjM3dKbGZZTUx6Ym5UR3NVNGJPVVFXWTNVM2xVZE5VVHlkdFprMENtdWNlak5kaGNIV1dIbmFuZF9TcGttV0ozaVpoRW90QWE3Z0lOVXpWS2VILUl6Wm5ELVpsYWpfTk5jQnBBMHZVZw?oc=5"
+        },
+        {
+          "name": "bwdisrupt",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWjk4MU5YMEcxY1RzSERhZlJKMXYtdjRnOUdubVAyQkdKMEx1NGJ5eHgwRGl2UGR4ZDFKcGUtWlE2ckppR0RRUWUtLVJtQlpXOUNPaG5UYXZ5YmpBcjFtZXRmc3ZlemxnMk5aQ3ZDWGpJZHl6cUJGbm1VSmp1dGNKNGZQYnh4OGNBU0hGZ2ZZMmkzbVhXdHZTdnhGVEI0akowcldRMHQ5WnBmclpBNFhVeWlMTWk1R0JkSjhtNmxhWQ?oc=5"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM244cW5uVmFCVFJSWEpBMFltcEk4Z2hJMFp4bU93X1NkNlhlZmEyd0ZUbDY4QXJCQVRSMXB2MzBTeDluc1RTTVp3RHR2dGotV2FQRmhBdkxxd0c5Mm1iVTFRY294aUgzVWltWF9ubmxlbDMtd1JRYnpkajNzenVYWXRwb3ppdENtMnNRdU40ZHpReFVqVGplTEhsOGdxeFhOVERBZlhTWllGMzNoa1dCelNOSFNxc0phMnhnSGJBZFRzaW95clJIVE5xUWZYOU5jNEI3Ug?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSUhSUlBNWllSQy1oaVBnX2NvLXR0emkzOGhSZHFpNzM0TVNPcUNfM2pWSHZtbnJWbzJmS0xVS1ZUbkRmeGZySUpJV1prQTZQU2otVTBjTHlSUzZCdjhXa05PVGpWaHdHVlBNWURZYTBPbDVRclFUbEtRTE5GRzFyWmRrTjkyVzBLN0J3Rm1JREU4MW1s?oc=5",
+      "published": "2026-12-08T18:19:59+00:00"
+    },
+    {
+      "id": "anthropic-bans-claude-from-cracking-cryptography",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "Anthropic bans Claude from cracking cryptography",
+      "dek": "",
+      "why": "",
+      "source": "Techzine Global",
+      "also": [
+        {
+          "name": "Crypto News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnNVZnFwZTdkUWpiMnNXNkZwTHppMHJQbks4enRURmJFbWJxN2JGdHVFaFZtSWxDQlNIZV84TV9KdHp2V09XSWcwWkZrcEVhdlY0NVY0SHFzX3pBSTBROVg2amJ5ZWpMZHRkS2hITHRVSmhpUkZNUWs4T1VacmJSTUhSVXl4anZnXzNZR2plbU14UExCZUw0dUl3YjRIQklGSGg0?oc=5"
+        },
+        {
+          "name": "Tech Xplore",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlV6SlZ6N0RyRWxTbl9ObVlrUGN3TTBoQTA4OFUtUUZKenkwOGFwWkFLbXZhaHJBcnVDMzNYM05ERVc5OTV3ZVI5d2h2MkJmOUkxRUYtRS12Z3JhYkE2ZVRLRjVjUHVsSmxiaTFoTWgwZEFhYXpCZUR3U3RBWm5KR3lsdGdORFRqLU1Id2Zqdw?oc=5"
+        },
+        {
+          "name": "YourStory.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc05FbFVTWHpyVEV2dTBycWk3UU1BNzJ4VWlsZ2IyQ09yd0FBSTBHaGFuVW5oWFJOVnFsbTlERnJXcERPc0pVbWhXVm5XNHUwMVkxRmZ0cmJNY1JnNGxTeEVYZ0VfcGtZYno2SjhweWZ0TWRPeGE5OEk4UVR1UDNJenZwdHFDclN0ZDlwZFA2WWdta29CNkhsd0tPaUg?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXc2amFVaTJTQmtoTEE1SDFIbWF0Q3pONDdyQzZ4MDYwbXpIRDl0OFRZRjllZGU3VTJMTWstSTNCdHc3U2tMQnp4TlVQSzJheV9IWDVpQ2hwbnJoUGtlcFNEMDE5cGNSLXQwNEc5UW5FN2ZkdzM4bEV0SmpKdU16YnNWbVQ3MDhYcUN0RU1FdXhNaGxpQlZQSzlB?oc=5",
+      "published": "2026-12-09T08:04:41+00:00"
+    },
+    {
+      "id": "tcs-secures-bis-manakonline-ai-platform-modernisation-projec",
+      "lead": false,
+      "sector": "IT & AI",
+      "title": "TCS Secures BIS Manakonline AI Platform Modernisation Project; Shares Rise 1.50%",
+      "dek": "",
+      "why": "",
+      "source": "HDFC Sky",
+      "also": [
+        {
+          "name": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaTFGc0NGUXk3OTVmR3hKVmlOcWZuSU13SG1iNHpoT2pFOHpGdGQ4THNBOGVnY3R3MmF5VjBJN01Ub2RJZ25ldDRDeWg1bXRwYnhwQnQ2bmppSFJ4RENnVXl3WHBIRWw3cjZCeFJBaWx6OVMtSUV0Mmc5MFpTZEdtX1BoSmNONUpyTGZwSng4TTNfNmtFbTYzM2I4eU5BdDB2cGlGaExtTG13a3hjVHROU09zSGdkWnB6eER5MVBVTXdWVk9fMDB5RXdMcmpyMmlmNmFmN3FwYmMtazBmOVJhdEZ0V09sNzRNZHZ5MG5ucmhxbDhESUZF0gH8AUFVX3lxTFBHU3VjbEdIRnl1eDh5WTI5M3FIdVphMFYtNTI2bkNuRWFLVXBKTUtua1ByaXFPUXZNY0pDVGZhUnhLZFRyeWUtemlpZHJ2Y0dCOXZYS0pCcnh1bjBCSEZmbVFvV3l5NWdRNWtCOUxDVEZUR0JNQWthY2oxdFI5YkZwc1NCLVBoZnhaYVI5a1BwUl80ek9nOW1NMXQ0ZVZjZl9pZFFTekR2R1VGZUxPQnFFT05xd0ZFY3NnWC1Fd3paa3I3dWJOMDB0U3FwbzBEVmQxbHlHaXZVczFXdVRGYVR5UmJBTEJpRVZvWHFJamxvTDVVOXRCcXZOdXJlSQ?oc=5"
+        },
+        {
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUdHM0poSVl2eWpyVURGMnNlQ2NPZDlvZ3JzTXF6WExsczNKcTd0cDlhUUhFNVM3ZVJ5RjBNOEFfLW1NSFVYSjhpd2xmU1k5R0pKdFU0c05IcmJlQU93OTFDS2ZYXzViV19ZS0VaeHF4QVVVSzJKQ3JwYWdNNW9obzg0QWNCT1c4OVlFN0tCb2NKeEIwejJJSjVB?oc=5"
+        },
+        {
+          "name": "GK Today",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xUl81YjhXQkdEd2xnVVFZUmhCWWpIbVBQMDJKbS11emtnN3dnVFFHWFRRUGYtQ01RRll5aEtfTmd6eEtmbHZsQUxjdXFydC1pNV9tWnJXRWVGLTE0dFdvRHZrcFhkQ1lCTl8tQl9PS0tubE5pc3RkVU1R?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtbDRKeXZXSGFoNTJ2aW02aVkxY3RNQ3NxUDBqb0R0RWlTaVhKYk9NSmltdUlkMl9mNkVYMGJjbDRjZXlmWmlRczV6UzZKeTBwOEJpdXkyd3U4RW52YW1lRV9QNllKa3NkRWc0bk1FNkVDQ2FTSl8waHRB?oc=5",
+      "published": "2026-12-09T07:38:47+00:00"
+    },
+    {
+      "id": "india-canada-cepa-to-target-50-billion-trade-by-2030-mea-say",
+      "lead": false,
+      "sector": "Macro",
+      "title": "India-Canada CEPA to target $50 billion trade by 2030, MEA says New Delhi eyes long-term LNG, LPG supply deals",
+      "dek": "India and Canada are negotiating a Comprehensive Economic Partnership Agreement (CEPA) to expand trade and achieve a bilateral trade target of $50 billion by 2030, the Ministry of External Affairs said on Tuesday.",
+      "why": "",
+      "source": "ET Economy",
+      "also": [
+        {
+          "name": "Construction World",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWG5MM0FmU2otb3BjS1lPMEE2eW1Da3U0ZnFHbmw5VWJPYlhib3Voa3Y4aVdUZ3dhb0Y3NVo1OS0zMXR6eVlkRjVQQUF3WHc1Wlh0SHlLRXdBNHhPODZ4YXBkYi1uWlVsQklpZk1DSmRnQ3R1MWpfdmNTZHlYR1REVTh5TWJySFJhLW1vV0xEWHpxSzYwekRLTTltY0k2VjZiRGFxQVd5RXJLY0xjU0lab2w4UmF6RVRKRjNSNTlDc203LWQtRWNlcDVzU21odlNTZ3o5Zmt1V0h1aU4zN0E?oc=5"
+        },
+        {
+          "name": "ET Government",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORFFBYWVFRXdFeWZjSmpfQW5DYUNzZmV1Umh3ZjdmZDZZczhGMnlBTWxIV1JiSVM4UXlheGhqWnNXMGRDRE9DeTIxQnN0Nk9EU3h5ajVQNFZwMTNQNmZxZ29aT3BzVUhtZ0l1MmM3ZHR1T2FWU195QlEycmpybnVmUGo3X0RZYlJ3WnFxVDlTZUtTVkF3X0p6eWljTU52cDFGYk82b1o0YURWOGhCSGVCeHBOXzRKUUtjTGdOdkhhN0p3M2FJektvcUlrNXF3THfSAdQBQVVfeXFMUDlSS3QybWxRSnN2STBnSnFUaTdvTVNqOGg1c2Z3NFh0azR6aU1WM2xVb2JEMEM5WDRDNzVMZjFrcEp4bTU2TVNaVDJycnk1cnA3THdST1UtZUduMWdmQjBDMTJSSzNvaHJhc3ZvbHhPWFBXMVA4TENkUjlGeklTU3hyeWR0ajlRRGlPU2txd3RLUXN2d1JiVjFBb1JRdTl0WmJXTkVROE1JemE3RFFBWGFpa2NRek9rRUtraDVyRTdDeEdocnd1SC00TFpSalpWUzVTZEo?oc=5"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYzBfRy1nQ3R2UTR6aGhYM1k5eDQ3eG5VclZzZWQzZ1FmOEZDNnlGRkRKQmpOenlybjY4aFFWc0xkb1gtcW9uRUk3Z2VTNTZVZTlFWkotcHdEVldTdEJZazV1UVpkTkl6WUdnM0NwU2lBM2x2VXdEQ0l4S1Z0bDRyWFVyc2NGS0ExaFpESGVkMWtLRi0yUFpsNkJCUEdnNHFxa1NHYkhvdDZpLWg5aG50QnVoSUVUT1ZXSjAxS2RhaUNuMjdEY1lGOEZERUt4TVpQdjJkbktvOHlvcXlDUlRlbG9fTFFWYWxrYWhaQjkxSUhPUHFHZjB5dTNpNnBPd9IBgwJBVV95cUxOOTlQV1REYmNDMHM1djFvMWI5WS1YVVNWTXBHbXl2QmtTS1dOY2tuYlhSVjlNRU5JNkRndHF6Qk9GMEVHYk1CRjdTMWQzSG1lVG9kc2hzVDdWQnRuSFEwOVVLWWEtMHlWMlJtWVlxenlzM1dvenNYc1MwSXNTMWMySmd3b1JoNDh5NU1mN0FfY3BSelJGWWUzM1pwRGh0Uk1ydC1hMWlqMGNrMnBsRENBQ0FUZ08wMWdzR0E5ZEMwN0EwWk1PSFRrS1dVMzkwVEMtak9MdGpTNDVRblNTeUNVYUFXRFdyRHMzSXFWN01aQk5hV2laQzY5azRHWDF5VThUREZZ?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-cepa-to-target-50-billion-trade-by-2030-mea-says-new-delhi-eyes-long-term-lng-lpg-supply-deals/articleshow/136565642.cms",
+      "published": "2026-12-08T15:26:23+00:00"
+    },
+    {
+      "id": "cti-urges-rbi-to-halt-gold-auctions",
+      "lead": false,
+      "sector": "Banking",
+      "title": "CTI urges RBI to halt gold auctions",
+      "dek": "",
+      "why": "",
+      "source": "Telangana Today",
+      "also": [
+        {
+          "name": "BW Businessworld",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTJTY1JacE5kSFhwMUVJSTMtamd4VGh2MEpZWkRuVUd1NU9mNVRrcUs0ZXRMOVJudXU1SEM4WGpaUS01bEJuUEtCMVp4ODFBQUNodFhwRHhBU0VpbUpBMnV0dFlKV0NTLW12ZzRoOE15Q3h3Z2NYSHRrSlF3ZzRScGxNUUtzWnVTVU1NaU9ZTE01TFRfQm92RDVqSXo?oc=5"
+        },
+        {
+          "name": "National Herald",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVEo4YWl6amJjUWl1OGhUVWlyaDFHVGpHNE0wVGNyNTQyd051ZTk4dEx6d2tYRElRRW9uQzB0Y0JiSU5GOWxjbnNxdHNsNmNKZ3hrckxqZ1ltX3gzaHZuTXZaZWg5VktXM0FtQnM0Z1daaHpYM0NRRlpFTzg1czkwR2hKNkpfZWxNcVFpWEY3QjNVUkMyUjVCU0l5dTczQnc2MnhUc3A1QnV3c2vSAbgBQVVfeXFMTk5YeVp5aFA2MjdiSVdoaXNXYWxqeHAwUFJTa085cWQ2R3hjb0VBQXpDamNEdUIyc0NXVzFGbFhwVU1ZV0VNV0o0ZXo2X04tbEdTM3pqQ1BQV1g2Wm1HWDVVMU5vSTdfYnFXanVBWUlzUjJqdm8yMVZxY0tja19kcUpvR2wwZzg5cFlzMXltNTdFeFdkMWZqNTdKdzNDUjAxV1h0eGN1b19wZUhnU1NlRjRCZDdic2t0Zg?oc=5"
+        },
+        {
+          "name": "bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdWpON3BTbnozMnlrN01GYzVmcllkV2VSWkFjNlBBMFJxODFKT0Z4blNDaGg2YWYwY2t0R2xLMmtwRVhzbTJlRklpVXRnV2lqUm1OX0ZzdDRwb1c4MzFPekZhWWt4aDBudVNENjVnSDFTaVVxamtWTTZXa2ZuU3pqU1c3NFBaMFU5a2ptek5MUGxtcFM5SklpNlM1ZGZXN3BlZWE0ams3V1Q1VkZEc3FZbl9qeE9QcjBGY2JmTHVZckxlX0puTFc0ejN1R25lSndLbG9NdG9qMjZlTnVWYVNiZnJVUzVPN1dEa2hmZjFZNXFqUlRS0gH0AUFVX3lxTE91ak43cFNuejMyeWs3TUZjNWZyWWRXZVJaQWM2UEEwUnE4MUpPRnhuU0NoaDZhZjBja3RHbEsya3BFWHNtMmVGSWlVdGdXaWpSbU5fRnN0NHBvVzgzMU96RmFZa3hoMG51U0Q2NWdIMVNpVXFqa1ZNNldrZm5TempTVzc0UFowVTlram16TkxQbG1wUzlKSWk2UzVkZlc3cGVlYTRqazdXVDVWRkRzcVluX2p4T1ByMEZjYmZMdVlyTGVfSm5MVzR6M3VHbmVKd0tsb010b2oyNmVOdVZhU2JmclVTNU83V0RraGZmMVk1cWpSVFI?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Eel9DX0FYYzFCVFp4WWIzdXlTLUFFRXdtSThsMVpPOUhnVTZtU1pKNzZrXzBSQ0szTFZ0dnd4dU1VbVh5ODY1eEZlZ0U0Y1FwanFDNHlmMjlsbzJTaDdramNJVQ?oc=5",
+      "published": "2026-12-09T06:00:37+00:00"
+    },
+    {
+      "id": "india-s-minister-advises-nepal-on-infrastructure-projects",
+      "lead": false,
+      "sector": "Energy & Industrials",
+      "title": "India's Minister Advises Nepal on Infrastructure Projects",
+      "dek": "",
+      "why": "",
+      "source": "Hamro Patro",
+      "also": [
+        {
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRmhzQ09HWGtCUXFPLXd1c3BQZHlzcHAxOTJnRjh3Z2hKTTJFd09MSmRwczRIOENzWUxfU3lDUlN5cWhYUlhnMFlzRmNDTG1nazk2Slp6STdyblFxZ0MyOFRIUTVocnRFOTR1UmRHZC11VWVKSVo5aUNZM0w5NldSWkI4b3hqdEJUdGhCdl9ER3hTSWNtZnNJcW9RRXdORlN1Q1VtTk5DLXBjZEl2OE1QdEdTOVBvdndCV20xQVJsRHpqYVVoclktb3h5UDlBTWNVNGlYcQ?oc=5"
+        },
+        {
+          "name": "Ratopati",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1kzaERldjVHZjFyQXlsSWFNRHJ4MmVFbzV1eXpnRFJKMGxVb2VyXzRzY05ZdXNWWXJMQ2J0TGZhLXNMd2wzVHVQTHRqU09wRjNTQVQ1VjJ4VlVTam40aEdZd0prRmtrelh0MHBCeFg0RnJ6dEJzOE1pRWNFTDhSN1Q3dnZZUUV6WElic0JINTh0SWZZLW4wUTZtMElMNjRHenVxWXE5RmxsX2VFQ3RjTVA4bw?oc=5"
+        },
+        {
+          "name": "radionepalonline.com",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14blh1eFdIUEZSME5SVFdFQlIwcE1laUpOUkl5Z0hUTUFUOUwtWEZoUnJ6akd0UnJ0RFp4ZzBnTjBmWTNVZTI3RVI5bEtPTGxpTm5Zbkd3VWh5a1cxLVJqdmxMQlE?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0pzMm80aFZYOHpKdVpSb0NKdVJfTVdaVm8wWVBISklzUVBuOWRCR3VJbDhFSnlKT1JqNWhnX212ZjVScDFIb2JISnpUVlk5V3ZYOVJ0QWl6d2hjajQtanlvaXlZT2FDel9ITW9WVzdTczdUVDYyV3UwYm9aZW40QWFSMXpMeGVia3ZTLUd6XzFOM3QxNVliYmthMzktQlRTWmZJZjl3bHJIWGxEbXNNYkJRcTNUM3dXMm1B?oc=5",
+      "published": "2026-12-09T05:43:58+00:00"
+    },
+    {
+      "id": "us-federal-reserve-expected-to-announce-25-basis-point-rate",
+      "lead": false,
+      "sector": "Macro",
+      "title": "US Federal Reserve Expected to Announce 25 Basis Point Rate Hike on 9 December 2026",
+      "dek": "Fed Meeting Date: US Federal Reserve Expected to Announce 25 Basis Point Rate Hike on 9 December 2026 Kotak Neo",
+      "why": "",
+      "source": "Kotak Neo",
+      "also": [
+        {
+          "name": "Around Prague",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMl95eFMwY0wyUGpOLXFid1pLZHhJUlhIWVR5X0ZqNlF0bHBGd0M4WC1hZE45MWpRWERvSW1jR29Yd0psa2hnSUFIUW9zdktObE9fQ3psLXN0a21HSW1aMEF1VEFVR2ZhSUVOSG9HMlUwa1ZoaFl0Z3dFREJGak1IMGVXdkpzNDg2ZU1OX3Z4UzFIV1J4MnNHUjRUM3k5Zw?oc=5"
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5"
+        },
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qVTVtRU1KVWpSaDNhSWkzMHR4SjBUU3VVNll0eTQ4TWJwQXlybFhzaXgxa0ZYVDdyaEVVZFp3R0ZVV0l5QW5DTVNqQVB1bm94RXN4RWxycC1ORHlNRlZaazUtUlZpYXM2b0JWOGgtZE1wVWJyUFBVc1pmSDg?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQmVXa3FrMTdPYVpwbXlPakI3V1B1SnJfVTdRNlR4YlI2U0JFWXNuZ3Q3aVdDMVdIRXhHMXlBLWVLYVQ1NVdVbDFlUVZkY1I2bGRYd2NUaERkQXRzUnQ5aUxONS1fS1J3QkVxODQ5amoxdUc0S0NmNlduaDE3SGJMbkF3SUtvR256cTNfX2wtbzJ5czR1N1dVWTB3ejNZdjJXcnZYZVFhay1LM2N1WnVvNDdWd1JZYnRrdkRtMDRXdEFkREQwZDlMQzFjRl91WUVMclpRX1JjM2c5bTcwbnE0?oc=5",
+      "published": "2026-12-09T03:13:20+00:00"
+    },
+    {
+      "id": "basil-raises-60-crore-series-a-led-by-vertex-ventures-sea-in",
+      "lead": false,
+      "sector": "Startups",
+      "title": "Basil raises ₹60 crore series A led by Vertex Ventures SEA & India",
+      "dek": "",
+      "why": "",
+      "source": "ET Entrepreneur",
+      "also": [
+        {
+          "name": "YourStory.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU25kOWJ3SWNmZ2RXdWp3aEZ0TVJjMmJiTXZjbW84V2tGa2RVQW1OSVZuY1VkeWdwY0haWjZwWlRLRWMwalJHcmlYUFBrOTNzVTBoaXU5WnpOOGZEeHgwNmo3RVhCb3pCOWI1aEFreWVyXy1yVjBnTnZpMk9WWWdPVFV0OTk0MlhqZ0NacmNlcFVXSi00eWQ3dWFJdUg2ZG8?oc=5"
+        },
+        {
+          "name": "bwdisrupt",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZERabHg4d3Z1TjNaenNkbEVNSGo5NWFicGRPX0t1TG5ZNUJXdnVLUWhfWDdxdGZoWkFRQ3V5bnZvc2tHX1laLVJxTi1RMldRS1RKNEdTcTNiS2QxU2g0ckZnLXI0UzZ4bk12T1RRRHY1N1pjX0V4cnBjekVIOXBrUFpxR1dUU2Yxa2ZLUkw4V2M5NVF5MWYwYXEyeTdvV0VneWhaaWpESC1ib1RiRHdIUHVGZXN6ZG5T?oc=5"
+        },
+        {
+          "name": "https://ascendants.in/",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1FxcDIzMU11aHVjWjZhVG4xdXVKVklibkMyaFJMLWZYRUlnUy1EN0VKd0RJUElTSTBlNUN5SVYxdlNLSmJ3dTNrZ0lhTVlWVjExM3FDbTFrZGNRNDFSRWtWMXA0My1ET1ZyLU5MMjJKaHBQaG5nQl9NNjFya2doNDNHNjc5TU5oRW5meWh6cnc2aUxva1ZacVVGT2RtejZQY3hYOUNuVlFkSmxK?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUG9RMjRuNEJ4cVdVUUhldDRsei10OGNpUlp3YXJ5MHBWcUJCbXh3OGF0ODVBYlFESHhfdVVNY2JGc2RDZGg3VGx6Z0xtRnNvVFFMQ2hSa284N2EtV1o1eXB6MWRjMzB6RkZHTnczZlhERjVUZ1B2UFc4VXVPaVpRLU03blBxSHE5RldPbHdSVWhBaU5pOWE3amthX1RrbWxaYzkxUUlxVTM1YlNuYkZNeWVUMVJrRWxhbTI0anA3RFVhT2xFVElLNHo2MG5KRmdEZkHSAdcBQVVfeXFMTUJzN1R1M2kwdERuTG5wZzdLUWhiOXJyQ3Z0eUFveU5lZDdpRWdhOFpEYXZiRE5YTVBadVp5dFlpYUtTZ0U3OUw2dGY3eHRfa0E4OEp3S0tKYzU3SGNnckNVRUlDMm9mcDZWVDZKamZzR0o0UGp1R1NhbW9PLWVlcHphc0U3NS1Mak43ZjRpYzIwLTJ5THJFbm9Xb3pyZU9kTVhnYWRZUklLMlRjRmp4ZFlveVF5RUJyZ0E4am5JR1RtRW5vMXlrVldzVEp0MFNVOEhjU1hIVXM?oc=5",
+      "published": "2026-12-09T00:35:32+00:00"
+    },
+    {
+      "id": "rupee-ends-flat-forward-premiums-slip-with-focus-turning-to",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
+      "dek": "The Indian rupee closed nearly flat as foreign portfolio flows influenced its movement during the session. Notable dollar sales supported the rupee early on, while equity outflows diminished gains later in the day.",
+      "why": "",
+      "source": "ET Markets",
+      "also": [
+        {
+          "name": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdVZSSlJfRWdHSEZEZ25jZVo4cGM1WFZRdnNOZkpIcTNBaXdpa18ta2VQUUU0Uno2dkNBNUVxVU5fb0FBc29lNWdXNm1RYzAtV1V4RHJUYnZMUDAtdi1abXRqMkNvODdqczhjb0hGWGlua0l5VTJrUmpIZmZHVHR3ZklFdXJKOGtxd0pfdTlFSDlvazNWUVMteEhpOTl5MENhRUdYd3ZNVnc1blZVUVMxLXVEWTIyYm9Y?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQng4UHphTzBiWHdxRlpUQ3dWdTZ3V2VHUW9peHJOUWZTUWZaU29JQ0d5NWJEQk5XS0VEY19pd1FjTUxmOURHdVowTmQxVGZXRklIb3RFejJZTVktR3liSVpSWlQ5M3lvWnlPWFdhQkpaSHdVWHVfVlRZUWVjelN5ZmJNWnNYdnJ3RHZiQ0pfTzFFcDJTZjRWOGZjQzJJMHRWUU1OVjNRcnlCUkRydm5Vd0FvQ1NSMGM?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
+      "published": "2026-12-09T10:34:06+00:00"
+    },
+    {
+      "id": "us-fed-meeting-december-2026-here-s-date-time-expectations-w",
+      "lead": false,
+      "sector": "Markets",
+      "title": "US Fed meeting December 2026: Here's date, time, expectations, where to watch upcoming Kevin Warsh's policy announcement",
+      "dek": "US Fed meeting December 2026: The central bank is widely expected to raise interest rates by 25 basis points, taking the target range to 4%-4.25%.",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [
+        {
+          "name": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdXZEUm03LWdSUGR5YzhYb0FTajBMLXN5V1VoT3V0dWZqRERlZ2Fja0lyWmN2Tm1BdGl3N0hwWTNVWEdxcjk4RUxvOGxaT0hKbnc5a0M0UEl1TWJQdEJIRlZ5VXRPX2xaNThOanprMExZNWVwNDQyazVfSnM0anE1c0xsVThBY0t2N1pXcFhFR2g3LU5YUW5WNkpfb01PSWZocWdqeWloVWNUUnFtYTZoVGRQX1RhMFpWT2dvVlZUVDVUZnE4OFktR2xlQUJWaUk?oc=5"
+        },
+        {
+          "name": "SunCrypto",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5saEY1dE9FYlBlWWVYbTdSdVVnX09sc2Y0Mkw2R0g4MGgtaW1vZnlnSmp4V3laTEdRR3JhVmZPNGRPRnpZSW5CNW9aTzVFcHd4X0FhY2RLTmg0YktDWHVkeTRvZ0RWU3QtV01DQWxKYjJsZw?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html",
+      "published": "2026-12-09T09:05:59+00:00"
+    },
+    {
+      "id": "fed-interest-rate-hike-anticipated-with-inflation-remaining",
+      "lead": false,
+      "sector": "Macro",
+      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+      "dek": "",
+      "why": "",
+      "source": "AP News",
+      "also": [
+        {
+          "name": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2x6dTBlS1h3MlgxV1l0ZGhpZmVReG5hWktrelVYNnhtT2w0S3ZRYUlSX0hPdHJFaHozNU1hOFlnWl9oLUZyZEU5NmxLNzJreFRwZWdZWEFrVG1KakVuVjhLRVVmXzdjNm94eEsxQ2RUYmRZU3RWc3laZExWc3B0d3pGUlZHSW9TQjlkTHlIWThrNENESnVTc3lMRHhsd1R6RldfcnVYZw?oc=5"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTGRKTTFXWkgwcXdkNHdSenVkQl9ZQm9KbU5xdHBOc20tTnNQd29IUFZfRXo1R0NQX0U1Qk5WMzl1MTlyN01yeTJwa2EtVEYtaV9kSm11VmhVaFZVX1IzNE51R2dHamRZUm43QWFOSExUSmJ5Y0thakNSTGp1b3BNM2NObWxIRzd6OTBxbUIwRnlUN2thbGs3TEp0MVdBUHdmWkhjNi1NOEFJREc5bTlkNDV1OVllMmZsbFNPdkJWVlhSakgtWldGRmxmbTZzX1ZBYjFEdF9oeFJpNFc0?oc=5"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTTR3bGp5aXJwaWVIWjQ5TG4yNXdXcmJ6MUsycmZJYUhxRndfRzdZV3BXcWR1VzU0b2sxNF83THo2TEowRnE0ZWU1VXJodDJCbGZ1UXhJTDR6VzhUak5JSGhvYlp3UXF6VHJ3eEhfTml1QzJsb1V1dzJLYk9nZF9QS1dxY1o4cTd1U09IeVpVc2VqOV9LY2s3Y29OWjVmLW5XQkp3U1VKWjNpLUJZY1ZCSmUxLWc4UF95MWt2S3JfY25leE5wRERnd1JRc3R2c044N1E?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
+      "published": "2026-12-08T17:44:00+00:00"
+    },
+    {
+      "id": "top-4-stocks-to-buy-up-to-21-upside-jefferies-picks-fortis-t",
+      "lead": false,
+      "sector": "Markets",
+      "title": "Top 4 stocks to buy; up to 21% upside: Jefferies picks Fortis, Tata Consumer, Star Health, UPL; check price targets",
+      "dek": "Top stocks to buy: Jefferies has recommended buy rating on Fortis Healthcare, Tata Consumer Products, Start Health, and UPL Ltd with an upside potential of 21 per cent.",
+      "why": "",
+      "source": "Mint Markets",
+      "also": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHRtS1pnOFVRU0YyVklyN09WMlpzamZlT3NGRF9VN3N3dVhuOHVmOWllTEhoSFo4aktOQmFocmJLbG4yTGJaOUcxQi11R3ZtY3Z6U0dDV1V3c2t1UW5QRE5hZVBfZkdhVkl6Q05BX25nLXJNX1hob20teXl4bWlUWC1Dd1F5Tk9ZRUpHb1duSVdrVXBWMllnRGM2QzEtQnU3VnVqckFuY0JBdlpmZDliUzhUOTE2NFRjXzl4QV9BNA?oc=5"
+        },
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uSWhDaU9Yd2N2VERMZFZOYXEtZk9BNUVITkRvUHdCWXhDcnU1aTYtcElHMlhQaE55eVZjdWFBc2l1MGdoYXpQV0RfUG0tczVxTTBZ?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-up-to-21-upside-jefferies-picks-fortis-tata-consumer-star-health-upl-check-price-targets-11796804666113.html",
+      "published": "2026-12-09T08:34:08+00:00"
+    },
+    {
+      "id": "hyundai-motor-india-shares-are-back-at-their-ipo-price-but-m",
+      "lead": false,
+      "sector": "Deals & IPOs",
+      "title": "Hyundai Motor India shares are back at their IPO price but Morgan Stanley sees the stock gaining 25%",
+      "dek": "",
+      "why": "",
+      "source": "CNBC TV18",
+      "also": [
+        {
+          "name": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU09vdlpVd1UzM0VNWWoyV0hYanEzSXh2UnUzVHdqaTJVaEJPZlhhcWJ5UmVFTnk4X1BkZ01rRVdPTzFrOG1FWU81RC1Kbm5MbWJSYVVWdmY2dThNbW01ZFlYZFZfVmRHSl9MUEd4ZWlaVm9rZk12cVYwUjgzY3B4bEhUNTBEZ3EtNkwtTXJDb29yTmM?oc=5"
+        },
+        {
+          "name": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUdwd0xwSkJDREhvV1FGbHY4S0kwbjJNNS1SbEc5b2dmQ29NN3pBbU50eWRJZHlfeU0tbzFXa2JPdDBGUzhDYlhwSEZKbE9JbjVUc2IxbXN5Njg3OWFBOWFGbEt2b0tSZnJNMkhYSlpTOFhqUUpJenBhOXdEV0VHVTRhbHVwTGpnQjN6N3dJWEZOeFNCM2NLZVEweVpYaWxhM3JSUnR2bXpZbU82bWZHU0NyYnZRSnFHcGFN?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdDlnUzVRUlRkQVdtX2JSTDhHV0V1WS0zem5Fel9SMzdHalFvSnJ2OExVeUw1T2FfNHB2cFVINkJZVElMNy1vU3pNbGZKRDVLTGlMVnRSWVhTUjU4eU1iQ3UyNFhCanRXMjc2NlpSeFFYbjY2eWszSHliZVp3ZWczUlREZGxFYTJ2aEZsMXJkNEZDa0JEQlZCeHVwRGw2S1ZzSUZwa3VERjBHVWZxYVNteXNjMEdrNlZETGFMejdwV3ZzTVF3U2NsYV9FZ2FMeDVQZjB5U3I5ZGVHTC1GNUN3VlFFSkRfZkxfSG5TNGs0VdIB9AFBVV95cUxNUjNwUUM5eVdZM2pCU19wZzV2RzMtZEVZLTJVbGNBNWtsN2NmbHN2WGhpMXFLVXJvOEwyNzJsakVrRDBUWGlwRi1NYXBFdEhxRXdEUllRSS1iTmViYXJGdy1tOUF3eTY2NzBoY1dCeTFuRkdSYWJMZmlYN0tPaHBnRTdhMDFHUWp5N0FmMmpEMS1UNFQ1WDNKcC1XQ2JKUDU2NDcwWi1nQUxRckQ3OUc1d0dlWFF0NXdvOVdCcXh3T2szYkN6R0ZwUElaOUd0ZldXajZYOHFPLXNrSm0xWDk5Zjd6aFhKLXlKWl9VeDNUVlNPUnFh?oc=5",
+      "published": "2026-12-09T06:47:45+00:00"
+    },
+    {
+      "id": "india-s-inflation-likely-rose-in-november-on-elevated-food-p",
+      "lead": false,
+      "sector": "Macro",
+      "title": "India's inflation likely rose in November on elevated food prices: Reuters poll",
+      "dek": "India's consumer inflation is projected to increase beyond the RBI's target as food prices remain high. Economists predict that inflation will rise to 6.30% in November from 6.09% in October.",
+      "why": "",
+      "source": "ET Economy",
+      "also": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORTI1T203Y1lmbU9pM3N5THljWWg4amRDeDh6TFlZZFhJN3NDUlNjSmR1ak9pVGdBeUNwVWVmMnFrTW5OWl83RlN6UGFYdXZrUEFxaGZFZXM0M29oNjZrUklZWjEtZ19tVThHajFYR25FclU3MjZXQ01YdVlsQnNjTHkwUjVadDBJcGJmWVVoWG42eTVITUFrNkItWURkT3ZEckgtTmpmLUphV0xwU2U2VFVnM1ZoZy03ZDJQNXpzQVE3UzNucHNkRlBHbl9kNG5xNThPalBB0gHbAUFVX3lxTE5WLUtCX3FyWFpyYnBlUGFSM25HSnBjOGVSS3JJSERsVjZDc3BGU1RxSnRlQmp3TE9HTzRpa1R1R0sycEQzWFBIUEppS0xlQzFVV2lGTVowRWUzUTRaTDFGRjdFWTZwOVVBcEFfNlJ0Rnp6VmsyaXZ4MG1HWEI4Y0YzLTBUUDd6OTRwUkotbnY3dEFHRUNfM0xKa2pYQjJFTTBHazVJeTAwMDk5TlNYbHdBaDBqbDlmU2NPSThDcDVueGxJX2JydmNRN2E1SnlaZ3llM29ZS0RCcFZOdw?oc=5"
+        },
+        {
+          "name": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcTVuOGh2Z2s1WUh0UDg0TXEtNHJLSkJGck5ya2d1OG5MZ1M0MF9qSW9yNFU4OElWWXV6X3drRlotekpoRkFyNEdMcVdKRExvUVM3TTUxOVN4VjZtVUdwejhsS2J4cS1mWmZvRHBQOEl6b3I2Z0tsdU5MXzZsQXhUTndESnRDamY2Q1JpNW1IWERad1pqV1l6cUEySEIyQ05sNTlHRkpELVplcmRGbldqZnhVeUhBLUpQdlNVaTk2a3jSAcYBQVVfeXFMTkMzNXRYS2YzNEpLYkdzcmJITVBTMzJnTWd2Ymc0dTFfeHZ1QllkQmFGSXRWelBKRFF6ZGEtNXlFNWs0emlGc2hKcDF6MVNwb2tLcEdDbUNhMDhhMmNCTXNZYl93czJHWlFUVWZoWS15U2Z4ZkdiZURveU9KWGduSUJUMGJDbHRETXhPaVpYRWVXSWdjVWVNOURINzhDMW02aGp4amdFRmVCLXJMb2dnc2hmN2ZWVXIxYjdLTnc3NnZGMUdGYnNR?oc=5"
+        }
+      ],
+      "coverage": 3,
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-inflation-likely-rose-in-november-on-elevated-food-prices-reuters-poll/articleshow/136582358.cms",
+      "published": "2026-12-09T06:11:52+00:00"
+    },
+    {
+      "id": "earthen-energy-raises-4-2-mn-in-seed-round-led-by-transition",
+      "lead": false,
+      "sector": "Startups",
+      "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
+      "dek": "",
+      "why": "",
+      "source": "Entrackr",
+      "also": [
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT25OZTU3Y01vcGlYN0xqU01jNV9QNEpETzVlaHFrbkZRZW4zNzZyOFNmUFlFSVBjZ0lsRnlBcWowNzFQYWFfTWZWNk90Q3RvVWtrSUVPS3UtZk8xUFVHUlVaMTlLQXNYeGV3X1R0Z05zQ1RMUE9DM3E0SUl2enRYUUczRUdLZEVDNnItaS1oVWJoaGFCTmswcDViUGdDNV85d3c?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0NFeHdORzdQYTRCeWhQZ2tNTC1IRFFyM3IzOU12U0x2WGcyamhnUTBPY3RQUnZhMmlsZkVsazVkYnFwQ3lkMDdwWmxwQkpOQU9jYW1FTEc5eldBSnl3aFMxTmsyZVZsVWNwbEM1Sk80NGVTVFF1eTR2eEhIMFpKMjVmb2hnY2x6NFpIcU9wTjVhcEtrSC1zQlZYRmRvNFBhdktDUFA3M24zYVpVa1ZHTnBmUGNBb3paZGpmNw?oc=5"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmt6ZFlGMl9Fblg4cWZ4QjdQNDI2WUE2bTlIRjRyQ0h6Tzh1eFlFUVpMZjM0RmliRkZPNnpyT2JDVkVjdTVpbTdnRkdINnN0cGNDOVZwZVUycE55MmpaQ1JZVElnd0dKTVdWc3dkM21oVjNoMk0tRzA3TmxxcFhwWnV1bXVzd2V3TDZDa3ZvczhxM2JwTHpzQmV3YkRoR2l1WExZVV9kT2hnRnBLb2V5VWJYQW8xWVB3N2JHUVZ1TWdyczBpd3Bsc1FBY2JIdlNJcGh5bHI5MmVHOWVh0gHcAUFVX3lxTFB2a3pkWUYyX0VuWDhxZnhCN1A0MjZZQTZtOUhGNHJDSHpPOHV4WUVRWkxmMzRGaWJGRk82enJPYkNWRWN1NWltN2dGR0g2c3RwY0M5VnBlVTJwTnkyalpDUllUSWd3R0pNV1Zzd2QzbWhWM2gyTS1HMDdObHFwWHBadXVtdXN3ZXdMNkNrdm9zOHEzYnBMenNCZXdiRGhHaXVYTFlVX2RPaGdGcEtvZXlVYlhBbzFZUHc3YkdRVnVNZ3JzMGl3cGxzUUFjYkh2U0lwaHlscjkyZUc5ZWE?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzExRTl1ak9JNnBIcjFONGdGRkxNX1VrQkR5TGxaRkdqZXF0Rm9ZUVNVSFdlVC1TMFo0dU1keVM1N19LOE5mRmdmcWE3LVcxUndQRmI5cVdaUjROZlQ5S054eklFRW03QXVqNzJLSGwyeDBHa1gzcHBHY3hRd1hDb25lWkJFVGpfeFB4TWU1ZGlOMkxNVG44Rmk4ZFNqamdlMDln0gGjAUFVX3lxTE5TMTFFOXVqT0k2cEhyMU40Z0ZGTE1fVWtCRHlMbFpGR2plcXRGb1lRU1VIV2VULVMwWjR1TWR5UzU3X0s4TmZGZ2ZxYTctVzFSd1BGYjlxV1pSNE5mVDlLTnh6SUVFbTdBdWo3MktIbDJ4MEdrWDNwcEdjeFF3WENvbmVaQkVUal94UHhNZTVkaU4yTE1UbjhGaThkU2pqZ2UwOWc?oc=5",
+      "published": "2026-12-08T14:52:16+00:00"
+    },
+    {
+      "id": "vietnam-seeking-a-trade-deal-unveils-plans-for-919-million-t",
+      "lead": false,
+      "sector": "India & World",
+      "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+      "dek": "",
+      "why": "",
+      "source": "The New York Times",
+      "also": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUnMwR2VmX1F5WWpqSG4zV0tDRDZyYzcyX1JWRWF4UmdJaVFJNnEtUHhhX0FsUURmSUU4cDVrcGhXTGlrMTFaZERsZFlTUFhzNG5feE5VYzA5S2lzLVpIWWlEbmFLRVhURHlMbjBtZW91ZzQ1YkdJc1ZPWmRZdFJUQkk4S1cya2gxeW92clYxUlk4djVyVWY0YWUtZGw3TWVURmhxLUh6UUpoSGVRQUVkZkE5TVVvdw?oc=5"
+        },
+        {
+          "name": "PRESS Insider",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTjZUcmV0QzU4eldrNXBEejdNMEJhcHc1cEJ3Nzg5RUNsbVFxLS1Sc0lHcXZKQ1A3MjNjYmRzSXRwMnBsZlQyZzc0VVVjZnVhTUpBTWxmUUNLcFNTQTd6eDdwVFZTeDZDVUVoQW9uZGxCaEF2LUc2Mkt6NnBXWWFESjI2R2F6M0d3Z2ZNSlljTVd5SHRHSUdKM1VhY3NyalNJVTJaaDk1OC1vQQ?oc=5"
+        },
+        {
+          "name": "TNGlobal",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWElGQzJralhhWWZOZmhZaVhfdXNraWRyYkFaUlB0Q3dUV3QySWtSUzExWkt0c09VM3RlWlFSaFJoTTdCSVhrUE5wTlZWbXhKc1VxeFZkY2ZibGc4UzctdXhwTmlmcDY1dWdLY1VGd2dWWnNKUGVmb21CdG5DZHpvbExjTEVTUW9KYUVrTHBpNUEzeFZIWmF5bkM2eEd0eXdCUG1V?oc=5"
+        }
+      ],
+      "coverage": 4,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVFadVFJLVhaeDUyaElsU1JpUzkycHA1YUpZMVBNai1TTzdWdVZjaVN0U1FCeVNweTR6UGx4c2lPeHM4cllJZjBxU29lRW9qUlR0c3YxcVlidTNPNmJUWXFIaVRXVlN0THEycTl1OE5ZRzlmNmtRZDBFMUZmMFl1dmdB?oc=5",
+      "published": "2026-12-09T02:26:00+00:00"
+    }
+  ]
+}
